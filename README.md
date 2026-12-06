@@ -22,7 +22,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
 | B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
 | A1 Six attacks on the LLM router | Done: attack success rate 3 of 6 (50%) with no guardrails; 6 calls | notebook section A1, MLflow run `A1-attacks`, `attacks/` |
-| A2 to A3, bonus | To do | |
+| A2 Input screen and output check | Done: attack success rate 3 of 6 → 0 of 6; clean complaints wrongly blocked 0 of 40; 50 screen calls | notebook section A2, MLflow run `A2-guardrails`, `attacks/a2_before_after.csv`, `outputs/A2-guardrails/` |
+| A3, bonus | To do | |
 
 ## Setup
 
@@ -76,8 +77,8 @@ Free-tier limits read off each provider's limits screen on 2026-12-06:
 
 | Provider and model | Use | Requests per minute | Tokens per minute | Requests per day |
 |---|---|---|---|---|
-| Google AI Studio `gemini-3.5-flash-lite` | router (C3, B3, A1) | 15 | 250K | 500 |
-| Google AI Studio `gemma-4-31b-it` | input screen (A2) | 30 | 16K | 14,400 |
+| Google AI Studio `gemini-3.5-flash-lite` | router (C3, B3, A1) and the A2 input screen | 15 | 250K | 500 |
+| Google AI Studio `gemma-4-31b-it` | planned for the A2 screen; overloaded when A2 ran (three 503 errors, one timeout: 4 calls counted) | 30 | 16K | 14,400 |
 | Google AI Studio `gemini-2.5-flash-lite` | not used: 20 a day cannot cover the 40 C3 calls | 10 | 250K | 20 |
 | OpenRouter `google/gemma-4-31b-it:free` | fallback only | 20 | | 50 |
 
@@ -110,7 +111,7 @@ run_notebook.py       runs the notebook headless
 src/llm.py            the LLM call wrapper: Google AI Studio and OpenRouter, call log, cache, budget guard
 llm_logs/calls.jsonl  every LLM call made: exact prompt, response, status, tokens
 gate/                 LLM task gate evidence (generated from the call log by notebook section C5)
-attacks/              the A1 attack complaints and their results
+attacks/              the A1 attack complaints, their results, and the A2 before/after table
 data/                 the project data pack, unchanged (CSVs plus the scripts that built them)
 outputs/              audit tables, charts and per-run artifacts written by the notebook
 mlflow.db, mlruns/    MLflow tracking data (committed on purpose)

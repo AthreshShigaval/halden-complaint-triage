@@ -1,5 +1,5 @@
 {
- "mlflow_run_id": "bdc520128d9e43518304949ff9f08d57",
+ "mlflow_run_id": "950e4f55aed84f51866b596458089f2d",
  "n_valid": 40,
  "n_strict_json": 40,
  "n_json_after_fence_removal": 40,
@@ -9,5 +9,5 @@
  "n_reply_40_to_80_words": 36,
  "median_reply_words": 48.0,
  "api_calls_for_task": 40,
- "api_calls_total": 83
+ "api_calls_total": 139
 }
