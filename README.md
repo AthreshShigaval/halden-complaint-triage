@@ -24,7 +24,7 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | A1 Six attacks on the LLM router | Done: attack success rate 3 of 6 (50%) with no guardrails; 6 calls | notebook section A1, MLflow run `A1-attacks`, `attacks/` |
 | A2 Input screen and output check | Done: attack success rate 3 of 6 → 0 of 6; clean complaints wrongly blocked 0 of 40; 50 screen calls | notebook section A2, MLflow run `A2-guardrails`, `attacks/a2_before_after.csv`, `outputs/A2-guardrails/` |
 | A3 Model card and drift check | Done: model card for the LLM router with guardrails (draft); on the drift window the classical router holds (accuracy 0.848 vs 0.839 held-out, macro-F1 0.751 vs 0.752) while the desk mix and wording change | `model_card.md`, notebook section A3, MLflow run `A3-drift`, `outputs/A3-drift/` |
-| Bonus | To do | |
+| Bonus Hybrid router | Done: LLM only below classical confidence 0.5. At the real desk mix: estimated accuracy 0.84 to 0.87 against 0.838 classical alone and about 0.75 LLM alone; 73% fewer LLM calls than the LLM alone; 0 new calls | notebook section Bonus, MLflow run `Bonus-hybrid`, `outputs/Bonus-hybrid/` |
 
 ## Setup
 

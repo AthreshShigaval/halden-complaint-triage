@@ -1,0 +1,22 @@
+{
+ "mlflow_run_id": "8c05fa681de646428eb1385293018d83",
+ "threshold": 0.5,
+ "eval40_either_router_right": 31,
+ "eval40_hybrid_accuracy": 0.775,
+ "eval40_classical_accuracy": 0.725,
+ "eval40_llm_accuracy": 0.75,
+ "heldout_share_sent_to_llm": 0.2655,
+ "heldout_accuracy_sure": 0.9193328795098706,
+ "heldout_accuracy_unsure_classical": 0.6148775894538606,
+ "eval40_n_unsure": 16,
+ "eval40_llm_accuracy_unsure": 0.625,
+ "realmix_accuracy_classical": 0.8385,
+ "realmix_accuracy_llm_estimate": 0.74746,
+ "realmix_accuracy_hybrid_a": 0.8411875,
+ "realmix_accuracy_hybrid_b": 0.8716875,
+ "realmix_accuracy_classical_plus_coordinator": 0.94075,
+ "llm_calls_saved_vs_llm_alone_share": 0.7344999999999999,
+ "attacks_succeeding_hybrid_no_guardrails": 0,
+ "attacks_succeeding_hybrid_guardrails": 0,
+ "new_api_calls": 0
+}

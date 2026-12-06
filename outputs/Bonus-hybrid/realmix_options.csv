@@ -1,0 +1,6 @@
+,option,accuracy,how known,"LLM routes per 1,000","API calls per 1,000 (screen + router)","coordinator reads per 1,000","misroutes per 1,000",complaints a day on 500 free requests
+0,classical alone,0.8385,"measured, held-out",0,0,0,161.0,no API calls
+1,LLM alone (guarded),0.74746,"estimate, eval-40 reweighted by desk (C4)",1000,2000,0,253.0,250
+2,"hybrid, threshold 0.5, assumption (a)",0.8411875,"estimate, range 0.778 to 0.892",266,531,0,159.0,941
+3,"hybrid, threshold 0.5, assumption (b)",0.8716875,estimate,266,531,0,128.0,941
+4,"classical, coordinator below 0.5",0.94075,"estimate, if coordinators are right",0,0,266,59.0,no API calls
