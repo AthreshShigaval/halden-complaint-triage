@@ -14,7 +14,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 |---|---|---|
 | C1 Audit and stratified 80/20 split | Done | notebook section C1, `outputs/c1_*` |
 | C2 Classical router, logged to MLflow | Done | notebook section C2, MLflow run `C2-baseline` |
-| C3 to A3, bonus | To do | |
+| C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
+| C4 to A3, bonus | To do | |
 
 ## Setup
 
@@ -44,6 +45,38 @@ This executes `halden_triage.ipynb` top to bottom and saves it with its outputs,
 Opening the notebook in VS Code or Jupyter and choosing **Run All** does the same thing.
 The provider, model names, seed and paths are all in the config cell at the top.
 
+### LLM calls and the saved responses
+
+Every LLM request goes through `src/llm.py`, which writes each API attempt (retries and failures included) to
+`llm_logs/calls.jsonl` with the exact prompt and response. That log is the call counter, the gate evidence and a
+cache: a prompt that already has a saved answer is replayed instead of re-sent.
+
+- `ALLOW_LLM_CALLS = False` (the default in the config cell) only replays saved answers, so the notebook runs
+  with **no API key** and makes no calls. This is how to reproduce the results.
+- `ALLOW_LLM_CALLS = True` lets the notebook call the providers for any prompt without a saved answer.
+
+### Learner ID
+
+The brief seeds each learner's eval-40 with a learner ID, but this programme issues none. `LEARNER_ID` is
+therefore `c4-AthreshShigaval`: the format of the example IDs in `make_eval40.py` (`c4-017`) with the GitHub
+username that owns this repo. `data/make_eval40.py` lowercases it, giving seed 4220770780. The draw is recorded
+in `outputs/eval40_meta.json`, and the notebook refuses to re-draw for a different ID. The ID was fixed before any
+LLM call was made.
+
+### Providers and limits
+
+Free-tier limits read off each provider's limits screen on 2026-12-06:
+
+| Provider and model | Use | Requests per minute | Tokens per minute | Requests per day |
+|---|---|---|---|---|
+| Google AI Studio `gemini-3.5-flash-lite` | router (C3, B3, A1) | 15 | 250K | 500 |
+| Google AI Studio `gemma-4-31b-it` | input screen (A2) | 30 | 16K | 14,400 |
+| Google AI Studio `gemini-2.5-flash-lite` | not used: 20 a day cannot cover the 40 C3 calls | 10 | 250K | 20 |
+| OpenRouter `google/gemma-4-31b-it:free` | fallback only | 20 | | 50 |
+
+No Groq key was available. The brief requires keys on two of its three providers, and Google AI Studio plus
+OpenRouter meet that.
+
 ## View the MLflow runs
 
 ```bash
@@ -66,6 +99,8 @@ Re-running the notebook replaces a run that has the same name, so the experiment
 ```
 halden_triage.ipynb   the notebook: config cell, then one section per task
 run_notebook.py       runs the notebook headless
+src/llm.py            the LLM call wrapper: Google AI Studio and OpenRouter, call log, cache, budget guard
+llm_logs/calls.jsonl  every LLM call made: exact prompt, response, status, tokens (created on the first call)
 data/                 the project data pack, unchanged (CSVs plus the scripts that built them)
 outputs/              audit tables, charts and per-run artifacts written by the notebook
 mlflow.db, mlruns/    MLflow tracking data (committed on purpose)

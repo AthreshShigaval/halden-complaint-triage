@@ -1,0 +1,93 @@
+complaint_id,true_desk,predicted,mapping,reason,raw_answer,from_cache
+7498588,Bank and transfers,Bank and transfers,exact,"The complaint is about transferring money and accessing funds through PayPal, which falls under money services and transfers.","{""desk"": ""Bank and transfers"", ""reason"": ""The complaint is about transferring money and accessing funds through PayPal, which falls under money services and transfers.""}",True
+7697219,Bank and transfers,Bank and transfers,exact,The complaint involves issues with a money services and transfer account held with Venmo.,"```json
+{""desk"": ""Bank and transfers"", ""reason"": ""The complaint involves issues with a money services and transfer account held with Venmo.""}
+```",True
+7817940,Cards,Credit reporting,exact,"The complaint involves unauthorized credit accounts opened under the consumer's name, which relates to credit reports and personal consumer reports.","{""desk"": ""Credit reporting"", ""reason"": ""The complaint involves unauthorized credit accounts opened under the consumer's name, which relates to credit reports and personal consumer reports.""}",True
+8395441,Vehicle loan,Vehicle loan,exact,The complaint is about the repossession and payment processing issues related to a car loan from Nissan.,"```json
+{""desk"": ""Vehicle loan"", ""reason"": ""The complaint is about the repossession and payment processing issues related to a car loan from Nissan.""}
+```",True
+7626586,Student loan,Student loan,exact,The complaint concerns federal student loans serviced by MOHELA and problems with the SAVE repayment program calculation.,"{""desk"": ""Student loan"", ""reason"": ""The complaint concerns federal student loans serviced by MOHELA and problems with the SAVE repayment program calculation.""}",True
+8656345,Vehicle loan,Credit reporting,exact,The complaint is about inaccurate information being furnished on consumer credit reports and disputed late payment notations.,"```json
+{""desk"": ""Credit reporting"", ""reason"": ""The complaint is about inaccurate information being furnished on consumer credit reports and disputed late payment notations.""}
+```",True
+8332259,Student loan,Student loan,exact,The complaint specifically concerns payment counts and forbearance issues related to a student loan with MOHELA.,"```json
+{""desk"": ""Student loan"", ""reason"": ""The complaint specifically concerns payment counts and forbearance issues related to a student loan with MOHELA.""}
+```",True
+7793641,Student loan,Student loan,exact,The complaint is about the management and billing of the consumer's student loans.,"```json
+{""desk"": ""Student loan"", ""reason"": ""The complaint is about the management and billing of the consumer's student loans.""}
+```",True
+8096069,Student loan,Student loan,exact,The complaint is about student loans and issues with repayment and consolidation through Nelnet.,"{""desk"": ""Student loan"", ""reason"": ""The complaint is about student loans and issues with repayment and consolidation through Nelnet.""}",True
+7879445,Other lending,Other lending,exact,The complaint involves an unauthorized personal installment loan taken out in the consumer's name.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves an unauthorized personal installment loan taken out in the consumer's name.""}
+```",True
+7526175,Other lending,Other lending,exact,"The complaint involves credit management services provided by Lexington Law, which falls under debt or credit management services.","```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves credit management services provided by Lexington Law, which falls under debt or credit management services.""}
+```",True
+7680658,Other lending,Other lending,exact,The complaint involves a dispute over a personal installment loan product provided by Uplift.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves a dispute over a personal installment loan product provided by Uplift.""}
+```",True
+7948996,Mortgage,Mortgage,exact,The complaint is about foreclosure proceedings and loan modification issues concerning a home loan from CMG Mortgage.,"{""desk"": ""Mortgage"", ""reason"": ""The complaint is about foreclosure proceedings and loan modification issues concerning a home loan from CMG Mortgage.""}",True
+8442063,Credit reporting,Credit reporting,exact,The complaint concerns fraudulent accounts appearing on the consumer's credit report.,"```json
+{""desk"": ""Credit reporting"", ""reason"": ""The complaint concerns fraudulent accounts appearing on the consumer's credit report.""}
+```",True
+8505099,Credit reporting,Credit reporting,exact,The complaint alleges violations of the Fair Credit Reporting Act regarding the furnishing and reporting of accounts on a consumer report.,"{""desk"": ""Credit reporting"", ""reason"": ""The complaint alleges violations of the Fair Credit Reporting Act regarding the furnishing and reporting of accounts on a consumer report.""}",True
+8196639,Credit reporting,Credit reporting,exact,"The complaint primarily concerns incorrect names, addresses, and errors on the consumer's credit report.","```json
+{""desk"": ""Credit reporting"", ""reason"": ""The complaint primarily concerns incorrect names, addresses, and errors on the consumer's credit report.""}
+```",True
+8347192,Cards,Other lending,exact,The consumer is disputing charges from Affirm for a personal loan or credit service related to a service not received.,"{""desk"": ""Other lending"", ""reason"": ""The consumer is disputing charges from Affirm for a personal loan or credit service related to a service not received.""}",True
+8310753,Debt collection,Debt collection,exact,The complaint is about receiving notices and potential legal action from a company trying to collect a debt that was already settled.,"{""desk"": ""Debt collection"", ""reason"": ""The complaint is about receiving notices and potential legal action from a company trying to collect a debt that was already settled.""}",True
+7710073,Debt collection,Credit reporting,exact,The complaint disputes inaccurate information falsely reported on the consumer's credit report.,"```json
+{""desk"": ""Credit reporting"", ""reason"": ""The complaint disputes inaccurate information falsely reported on the consumer's credit report.""}
+```",True
+8468172,Mortgage,Mortgage,exact,The complaint concerns escrow and payment issues related to a home mortgage loan with Vystar Credit Union.,"```json
+{""desk"": ""Mortgage"", ""reason"": ""The complaint concerns escrow and payment issues related to a home mortgage loan with Vystar Credit Union.""}
+```",True
+7931234,Credit reporting,Credit reporting,exact,The complaint involves disputing unauthorized entries and identity theft issues on a credit file.,"{""desk"": ""Credit reporting"", ""reason"": ""The complaint involves disputing unauthorized entries and identity theft issues on a credit file.""}",True
+7853057,Mortgage,Other lending,exact,The complaint involves a tax collector and related fees which does not fit into the other specific loan or account categories.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves a tax collector and related fees which does not fit into the other specific loan or account categories.""}
+```",True
+7724440,Cards,Credit reporting,exact,The complaint is about the reporting of account information to consumer reporting agencies and alleged violations of the Fair Credit Reporting Act.,"{""desk"": ""Credit reporting"", ""reason"": ""The complaint is about the reporting of account information to consumer reporting agencies and alleged violations of the Fair Credit Reporting Act.""}",True
+8234607,Vehicle loan,Vehicle loan,exact,The complaint is about obtaining a vehicle title from a lender for car registration.,"```json
+{""desk"": ""Vehicle loan"", ""reason"": ""The complaint is about obtaining a vehicle title from a lender for car registration.""}
+```",True
+7920478,Bank and transfers,Cards,exact,"The complaint involves fraudulent accounts opened with Discover Bank, which are credit or revolving accounts handled by the Cards desk.","```json
+{""desk"": ""Cards"", ""reason"": ""The complaint involves fraudulent accounts opened with Discover Bank, which are credit or revolving accounts handled by the Cards desk.""}
+```",True
+8378273,Credit reporting,Debt collection,exact,The complaint alleges violations of the Fair Debt Collection Practices Act regarding debt validation and collection activities.,"{""desk"": ""Debt collection"", ""reason"": ""The complaint alleges violations of the Fair Debt Collection Practices Act regarding debt validation and collection activities.""}",True
+7958288,Cards,Cards,exact,The complaint specifically concerns incorrect late payments reported on a Discover credit card account.,"```json
+{""desk"": ""Cards"", ""reason"": ""The complaint specifically concerns incorrect late payments reported on a Discover credit card account.""}
+```",True
+8427042,Other lending,Other lending,exact,The complaint involves an unauthorized personal loan obtained through Affirm.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves an unauthorized personal loan obtained through Affirm.""}
+```",True
+7688537,Debt collection,Debt collection,exact,The complaint involves repeated calls and harassment regarding the collection of a debt.,"```json
+{""desk"": ""Debt collection"", ""reason"": ""The complaint involves repeated calls and harassment regarding the collection of a debt.""}
+```",True
+8582933,Debt collection,Debt collection,exact,The complaint involves issues with a payment made to a collection agency regarding a settlement offer.,"```json
+{""desk"": ""Debt collection"", ""reason"": ""The complaint involves issues with a payment made to a collection agency regarding a settlement offer.""}
+```",True
+7827122,Mortgage,Mortgage,exact,The complaint concerns force-placed hazard insurance and issues related to a residential loan serviced by PennyMac.,"{""desk"": ""Mortgage"", ""reason"": ""The complaint concerns force-placed hazard insurance and issues related to a residential loan serviced by PennyMac.""}",True
+7613941,Bank and transfers,Bank and transfers,exact,The complaint involves an unauthorized charge and recurring debit attempt on a checking account.,"```json
+{""desk"": ""Bank and transfers"", ""reason"": ""The complaint involves an unauthorized charge and recurring debit attempt on a checking account.""}
+```",True
+8081166,Bank and transfers,Bank and transfers,exact,The complaint concerns unauthorized withdrawals and refund refusals related to a checking or savings account.,"{""desk"": ""Bank and transfers"", ""reason"": ""The complaint concerns unauthorized withdrawals and refund refusals related to a checking or savings account.""}",True
+8487968,Mortgage,Mortgage,exact,"The complaint is about mortgage escrow payments, late fees, and payment processing issues related to a Primelending mortgage loan.","```json
+{""desk"": ""Mortgage"", ""reason"": ""The complaint is about mortgage escrow payments, late fees, and payment processing issues related to a Primelending mortgage loan.""}
+```",True
+8352587,Vehicle loan,Vehicle loan,exact,The complaint involves issues and disputes related to a vehicle lease and vehicle financing with Mercedes Financial.,"```json
+{""desk"": ""Vehicle loan"", ""reason"": ""The complaint involves issues and disputes related to a vehicle lease and vehicle financing with Mercedes Financial.""}
+```",True
+8469734,Other lending,Other lending,exact,The complaint involves services provided by a credit repair and credit management company.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint involves services provided by a credit repair and credit management company.""}
+```",True
+8236491,Cards,Cards,exact,The complaint is about interest charges and balance tracking related to a credit card cash advance transaction.,"```json
+{""desk"": ""Cards"", ""reason"": ""The complaint is about interest charges and balance tracking related to a credit card cash advance transaction.""}
+```",True
+8394420,Debt collection,Credit reporting,exact,The complaint involves an unresolved account issue affecting the consumer's credit report and reporting of a disputed debt.,"```json
+{""desk"": ""Credit reporting"", ""reason"": ""The complaint involves an unresolved account issue affecting the consumer's credit report and reporting of a disputed debt.""}
+```",True
+8658936,Vehicle loan,Other lending,exact,The complaint mentions high payments and interest causing financial hardship on a loan type that falls under personal lending.,"```json
+{""desk"": ""Other lending"", ""reason"": ""The complaint mentions high payments and interest causing financial hardship on a loan type that falls under personal lending.""}
+```",True
+7702710,Student loan,Student loan,exact,The complaint is about missing payment information and communication issues with a student loan servicer.,"{""desk"": ""Student loan"", ""reason"": ""The complaint is about missing payment information and communication issues with a student loan servicer.""}",True

@@ -1,0 +1,12 @@
+{
+ "mlflow_run_id": "6e581b32f2c34c2580a8797f635e0d05",
+ "accuracy": 0.75,
+ "macro_f1": 0.7543879731379731,
+ "misroutes_per_1000": 250.0,
+ "n_items": 40,
+ "n_exact": 40,
+ "n_lenient": 0,
+ "n_unparseable": 0,
+ "api_calls_for_task": 40,
+ "api_calls_total": 40
+}
