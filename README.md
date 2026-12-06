@@ -50,7 +50,7 @@ Run the commands below from the repo root (this folder).
 python run_notebook.py
 ```
 
-This executes `halden_triage.ipynb` top to bottom and saves it with its outputs. It takes about 7 minutes, and it was
+This executes `halden_triage.ipynb` top to bottom and saves it with its outputs. It takes about 4 to 7 minutes, and it was
 tested from a fresh clone with no `.env` file: every result matched, with no API calls.
 Opening the notebook in VS Code or Jupyter and choosing **Run All** does the same thing.
 The provider, model names, seed and paths are all in the config cell at the top.
