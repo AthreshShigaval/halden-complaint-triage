@@ -16,7 +16,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C2 Classical router, logged to MLflow | Done | notebook section C2, MLflow run `C2-baseline` |
 | C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
 | C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
-| C5 to A3, bonus | To do | |
+| C5 LLM task gate | Done: complaint 7853057, 4 weaknesses, prompt v2 (3 calls) | `gate/llm_task_gate.md`, notebook section C5 |
+| C6 to A3, bonus | To do | |
 
 ## Setup
 
@@ -101,7 +102,8 @@ Re-running the notebook replaces a run that has the same name, so the experiment
 halden_triage.ipynb   the notebook: config cell, then one section per task
 run_notebook.py       runs the notebook headless
 src/llm.py            the LLM call wrapper: Google AI Studio and OpenRouter, call log, cache, budget guard
-llm_logs/calls.jsonl  every LLM call made: exact prompt, response, status, tokens (created on the first call)
+llm_logs/calls.jsonl  every LLM call made: exact prompt, response, status, tokens
+gate/                 LLM task gate evidence (generated from the call log by notebook section C5)
 data/                 the project data pack, unchanged (CSVs plus the scripts that built them)
 outputs/              audit tables, charts and per-run artifacts written by the notebook
 mlflow.db, mlruns/    MLflow tracking data (committed on purpose)
