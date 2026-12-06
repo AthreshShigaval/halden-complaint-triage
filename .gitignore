@@ -1,0 +1,12 @@
+# secrets: API keys live only in .env, never in git
+.env
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# NOTE: mlflow.db and mlruns/ are deliberately NOT ignored.
+# The brief requires the MLflow run data to be in the repo.
