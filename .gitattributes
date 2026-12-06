@@ -1,0 +1,6 @@
+# Check the complaint files out byte for byte as committed, on every operating system.
+# Complaint narratives contain line breaks inside CSV fields, and the saved LLM answers in llm_logs/calls.jsonl are
+# looked up by the exact prompt text. Converting line endings on checkout (Git's core.autocrlf, common on Windows)
+# would change those line breaks, so no prompt would match and none of the saved answers would replay.
+data/*.csv          -text
+outputs/eval40.csv  -text
