@@ -17,7 +17,7 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
 | C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
 | C5 LLM task gate | Done: complaint 7853057, 4 weaknesses, prompt v2 (3 calls) | `gate/llm_task_gate.md`, notebook section C5 |
-| C6 Memo | Scaffold in place: headings, comparison table and facts; prose still to be written | `memo.md` |
+| C6 Memo | Scaffold: the six headings, the comparison table, and every supporting fact in hidden notes; the prose is the author's to write | `memo.md` |
 | B1 Tuning: four runs, one change each | Done: winner `B1-balanced-weights`, macro-F1 0.752 (baseline 0.680) | notebook section B1, `outputs/b1_tuning.csv`, MLflow tag `change_vs_baseline` |
 | B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
 | B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
@@ -50,7 +50,8 @@ Run the commands below from the repo root (this folder).
 python run_notebook.py
 ```
 
-This executes `halden_triage.ipynb` top to bottom and saves it with its outputs, about 1 minute so far.
+This executes `halden_triage.ipynb` top to bottom and saves it with its outputs. It takes about 7 minutes, and it was
+tested from a fresh clone with no `.env` file: every result matched, with no API calls.
 Opening the notebook in VS Code or Jupyter and choosing **Run All** does the same thing.
 The provider, model names, seed and paths are all in the config cell at the top.
 
@@ -92,11 +93,15 @@ OpenRouter meet that.
 mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 
-Then open http://127.0.0.1:5000 and select the experiment `halden-classical-router`.
+Then open http://127.0.0.1:5000. There are two experiments:
 
-MLflow stores artifact paths as absolute paths on the machine that logged them, so on another machine the artifact
-files (confusion-matrix image, CSVs) may not open in the UI. Parameters and metrics are unaffected. Two copies make
-the results readable anywhere:
+- `halden-classical-router`: C2, the B1 tuning runs, the B2 grouped re-split and the A3 drift check;
+- `halden-llm-router`: C3, B3, A1, A2 and the bonus hybrid router.
+
+MLflow stores artifact paths as absolute paths on the machine that logged them. The notebook's setup cell re-points
+them at your copy of the repo, so after one run of the notebook, new runs log into this folder and the UI opens the
+artifact files. Before that, on another machine, the artifact files (confusion-matrix image, CSVs) may not open in
+the UI; parameters and metrics are unaffected. Two copies make the results readable anywhere:
 
 - each run's confusion matrix is also stored as the run tag `confusion_matrix`;
 - every run's artifacts are copied to `outputs/<run name>/`.
@@ -118,6 +123,7 @@ data/                 the project data pack, unchanged (CSVs plus the scripts th
 outputs/              audit tables, charts and per-run artifacts written by the notebook
 mlflow.db, mlruns/    MLflow tracking data (committed on purpose)
 requirements.txt      pinned package versions
+.gitattributes        keeps the complaint CSVs byte for byte on checkout, so the saved LLM answers replay
 .env.example          template for API keys
 ```
 
