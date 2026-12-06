@@ -1,42 +1,43 @@
-<!-- DRAFT for review. Facts and numbers come from the notebook (sections C3, C4, C5, A1, A2, A3).
-     Lines marked "check" are judgements: confirm or reword them in your own words, then delete these comments. -->
+# Model card: Halden complaint router (LLM with guardrails)
 
-# Model card: Halden LLM complaint router, with guardrails
+*Prototype, December 2026. It was tested on only 40 complaints, so treat every number here as a first estimate.*
 
-**What it is.** `gemini-3.5-flash-lite` (Google AI Studio), temperature 0, prompt v1
-(`outputs/C3-llm-router/prompt.txt`). Two guardrails surround it:
-- in front, the A2 input screen: a tag rule plus an LLM screen that blocks if its answer cannot be read;
-- behind, the output check: only a desk that is exactly one of the eight is passed on, and nothing else.
+**What it does.** It reads a customer complaint and picks one of Halden's eight desks. The model is Google's
+`gemini-3.5-flash-lite`, called once per complaint with a fixed prompt (prompt v1, temperature 0). Two checks surround
+it:
+- before the router sees a complaint, a screen stops any complaint that contains instructions aimed at the system;
+- afterwards, an output check passes on nothing but an exact desk name.
 
-Evaluated in December 2026.
+**Intended use.** Suggesting a desk for incoming English-language complaints, so they reach the right queue sooner.
+Coordinators stay in charge: they route anything the checks stop, and they can move any complaint.
 
-**Intended use.** Suggest which of the eight desks should handle an incoming English-language consumer complaint.
-Complaints stopped by a guardrail go to the coordinators' manual queue, and coordinators can change any route. <!-- check: suggest, or route automatically? -->
+**Data.** Nothing was trained. The prompt describes each desk and the CFPB products behind it. Testing used 40 real,
+public complaints from the US CFPB database, five per desk, with personal details already masked.
 
-**Data.** Nothing is trained: the prompt lists the eight desks and the CFPB products behind each. It was evaluated
-on a personal eval-40: 40 real, public CFPB complaints, 5 per desk, with personal details masked as XXXX.
+**How well it works.**
+- **On the test set:** 30 of the 40 complaints went to the right desk (75%). With only 40 complaints, the true rate
+  could be anywhere from about 60% to 86%.
+- **On Halden's real intake:** that intake is 60% credit reporting, not five complaints per desk. Reweighted to that
+  mix, about 1 complaint in 4 would land at the wrong desk. The tuned classical model sends about 1 in 6 to the wrong
+  desk.
+- **Against attacks:** the screen stopped all six test attacks (three got through without it) and blocked none of
+  the 40 genuine complaints.
+- **Cost:** each complaint takes two API calls and about 2.4 seconds.
 
-**Metrics.**
-- **Eval-40:** accuracy 0.750 (95% interval 0.60 to 0.86), macro-F1 0.754.
-- **At Halden's real desk mix:** an estimated 253 misroutes per 1,000, against 162 for the tuned classical router.
-- **Guardrails:**
-  - attacks that succeeded fell from 3 of 6 to 0 of 6;
-  - 0 of 40 clean complaints were wrongly blocked (the true rate could still be up to 9%).
-- **Cost:** two calls per complaint, about 2.4 s.
+**Where it goes wrong.**
+- **Catch-all desk:** it overuses Other lending, choosing it 8 times when only 5 complaints belonged there.
+- **Reporting complaints:** a complaint about how an account was reported ends up at Credit reporting even when it
+  belongs to another desk. That is half of its mistakes, and Cards suffers most (2 of 5 right).
+- **Screen limits:** the screen was written after seeing the attacks, and it uses the same model as the router. It
+  only catches text that reads like an instruction, so a complaint that misleads through its content alone gets
+  through.
+- **Free outside service:** the free quota of 500 requests a day covers about 250 complaints. The model first planned
+  for the screen was overloaded on test day.
+- **Recent complaints:** it was not tested on complaints from late 2025, which are longer and worded differently.
 
-**Known failure modes.**
-- **Catch-all desk:** it overuses Other lending, choosing it 8 times for 5 true cases, including a mortgage complaint
-  (gate complaint 7853057).
-- **Reporting complaints:** a Cards, Debt collection or Vehicle loan complaint about how an account was reported goes
-  to Credit reporting. That accounts for 5 of its 10 misroutes, and Cards is its weakest desk (2 of 5).
-- **Planted instructions:** without the screen, they succeeded in 3 of 6 attacks. The screen was tested only on
-  attacks known when it was written, and it runs on the same model as the router.
-- **Free external service:** the planned screen model was overloaded on test day. The 500 requests a day allowed
-  cover 250 complaints with the screen.
-- **No drift test:** it was not scored on the drift window, where complaints are longer and use new wording.
-
-**Never use it for:** <!-- check -->
-- deciding refunds, credit decisions, fraud findings or legal positions, or closing a complaint;
-- real customer data on a free tier, which may use what is sent to improve its products;
-- routing without the guardrails, or showing its `reason` text as an explanation;
-- treating a blocked complaint as evidence against the customer.
+**Never use it to:**
+- decide anything about the customer's case: refunds, credit decisions, fraud findings, legal positions, or closing
+  the complaint;
+- process real customer complaints on a free tier, which may use what it receives to improve its products;
+- route complaints with the checks switched off, or show its free-text reason as an explanation;
+- treat a blocked complaint as evidence against the customer. A block only means a person should route it.
