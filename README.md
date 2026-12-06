@@ -17,7 +17,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
 | C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
 | C5 LLM task gate | Done: complaint 7853057, 4 weaknesses, prompt v2 (3 calls) | `gate/llm_task_gate.md`, notebook section C5 |
-| C6 to A3, bonus | To do | |
+| C6 Memo | Scaffold in place: headings, comparison table and facts; prose still to be written | `memo.md` |
+| B1 to A3, bonus | To do | |
 
 ## Setup
 
@@ -99,6 +100,7 @@ Re-running the notebook replaces a run that has the same name, so the experiment
 ## Repo layout
 
 ```
+memo.md               one-page case-study memo (Situation, What I built, Results, What I would deploy, Risks, What I would monitor)
 halden_triage.ipynb   the notebook: config cell, then one section per task
 run_notebook.py       runs the notebook headless
 src/llm.py            the LLM call wrapper: Google AI Studio and OpenRouter, call log, cache, budget guard
