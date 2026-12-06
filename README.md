@@ -18,7 +18,9 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
 | C5 LLM task gate | Done: complaint 7853057, 4 weaknesses, prompt v2 (3 calls) | `gate/llm_task_gate.md`, notebook section C5 |
 | C6 Memo | Scaffold in place: headings, comparison table and facts; prose still to be written | `memo.md` |
-| B1 to A3, bonus | To do | |
+| B1 Tuning: four runs, one change each | Done: winner `B1-balanced-weights`, macro-F1 0.752 (baseline 0.680) | notebook section B1, `outputs/b1_tuning.csv`, MLflow tag `change_vs_baseline` |
+| B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
+| B3 to A3, bonus | To do | |
 
 ## Setup
 

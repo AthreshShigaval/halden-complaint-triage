@@ -1,0 +1,4001 @@
+complaint_id,desk,predicted,confidence
+8257805,Credit reporting,Credit reporting,0.8721
+7748667,Bank and transfers,Bank and transfers,0.5301
+8449739,Debt collection,Debt collection,0.7561
+7909685,Credit reporting,Credit reporting,0.6595
+8156032,Credit reporting,Credit reporting,0.9998
+7872691,Bank and transfers,Bank and transfers,0.9663
+7648075,Debt collection,Credit reporting,0.7103
+8105475,Cards,Cards,0.9612
+7736653,Credit reporting,Mortgage,0.2992
+7960001,Debt collection,Debt collection,0.606
+8276337,Bank and transfers,Bank and transfers,0.6888
+7557767,Credit reporting,Credit reporting,0.9497
+8626752,Credit reporting,Credit reporting,0.9945
+7651744,Credit reporting,Credit reporting,0.9869
+8537940,Cards,Cards,0.8683
+8435324,Cards,Cards,0.9938
+7648013,Credit reporting,Credit reporting,0.9954
+7919884,Credit reporting,Credit reporting,0.6071
+7493879,Credit reporting,Credit reporting,0.9576
+7553492,Vehicle loan,Vehicle loan,0.7113
+8053307,Credit reporting,Credit reporting,0.9748
+8459606,Credit reporting,Credit reporting,0.9844
+7670617,Credit reporting,Credit reporting,0.9891
+8023375,Credit reporting,Credit reporting,0.9984
+8414727,Credit reporting,Credit reporting,0.9806
+7989361,Cards,Cards,0.9344
+7695906,Bank and transfers,Bank and transfers,0.2473
+7941449,Mortgage,Mortgage,0.955
+8402622,Credit reporting,Credit reporting,0.9951
+8460581,Credit reporting,Debt collection,0.391
+7519558,Student loan,Student loan,0.8852
+7739480,Credit reporting,Credit reporting,0.9993
+7933022,Credit reporting,Credit reporting,0.9861
+7552933,Bank and transfers,Bank and transfers,0.9266
+8299949,Debt collection,Debt collection,0.8512
+8516831,Credit reporting,Debt collection,0.7053
+7569845,Credit reporting,Credit reporting,0.9984
+8360991,Debt collection,Debt collection,0.929
+7783378,Credit reporting,Credit reporting,0.999
+8299353,Credit reporting,Credit reporting,0.4989
+7646551,Credit reporting,Credit reporting,0.9771
+7576636,Credit reporting,Credit reporting,0.9996
+7896137,Credit reporting,Credit reporting,0.9932
+7912848,Student loan,Student loan,0.4499
+7849690,Credit reporting,Credit reporting,0.9983
+7801183,Credit reporting,Credit reporting,0.9954
+7645882,Credit reporting,Credit reporting,0.5696
+7621881,Credit reporting,Credit reporting,0.9902
+7562061,Credit reporting,Credit reporting,0.5694
+8398423,Credit reporting,Credit reporting,0.9889
+8641029,Credit reporting,Credit reporting,0.9948
+8547700,Credit reporting,Credit reporting,0.9989
+8007497,Credit reporting,Credit reporting,0.9808
+8394870,Student loan,Student loan,0.9861
+8147029,Debt collection,Bank and transfers,0.3421
+8183055,Other lending,Student loan,0.2702
+7873157,Credit reporting,Credit reporting,0.9958
+7657930,Bank and transfers,Bank and transfers,0.919
+7596451,Credit reporting,Credit reporting,0.9976
+7662665,Credit reporting,Credit reporting,1.0
+8249605,Credit reporting,Credit reporting,0.9996
+8325412,Credit reporting,Credit reporting,0.9817
+7719547,Credit reporting,Credit reporting,0.9726
+8524811,Credit reporting,Credit reporting,0.9881
+7778616,Credit reporting,Credit reporting,0.9995
+8550684,Bank and transfers,Bank and transfers,0.5354
+8632465,Credit reporting,Credit reporting,0.9952
+7596857,Credit reporting,Credit reporting,0.9746
+8450698,Debt collection,Credit reporting,0.6311
+8160757,Credit reporting,Credit reporting,0.999
+8271417,Credit reporting,Credit reporting,0.9612
+8354407,Credit reporting,Credit reporting,0.9181
+8186549,Vehicle loan,Credit reporting,0.9582
+8458532,Debt collection,Debt collection,0.8503
+8013377,Bank and transfers,Bank and transfers,0.9315
+7583677,Credit reporting,Debt collection,0.7187
+7734163,Debt collection,Debt collection,0.7102
+7583114,Credit reporting,Credit reporting,0.9995
+8320188,Debt collection,Debt collection,0.8365
+8253673,Bank and transfers,Bank and transfers,0.4689
+7596892,Credit reporting,Credit reporting,0.657
+8406618,Credit reporting,Credit reporting,0.9998
+8610751,Credit reporting,Credit reporting,0.9924
+7640993,Cards,Cards,0.92
+7989080,Credit reporting,Credit reporting,0.9997
+8098982,Credit reporting,Credit reporting,0.9902
+7928819,Debt collection,Credit reporting,0.8314
+7838875,Mortgage,Mortgage,0.9027
+8499925,Mortgage,Mortgage,0.9717
+8497733,Credit reporting,Credit reporting,0.7975
+7609926,Bank and transfers,Bank and transfers,0.7705
+7621796,Credit reporting,Credit reporting,0.9005
+7978635,Credit reporting,Credit reporting,0.9699
+8589878,Bank and transfers,Bank and transfers,0.9802
+7820072,Debt collection,Debt collection,0.2781
+7588139,Cards,Debt collection,0.8399
+8429500,Mortgage,Mortgage,0.8656
+7818346,Credit reporting,Credit reporting,0.9891
+8442079,Credit reporting,Credit reporting,0.869
+8208573,Credit reporting,Credit reporting,0.982
+7828602,Credit reporting,Credit reporting,0.9971
+8153959,Credit reporting,Credit reporting,0.9939
+7737374,Bank and transfers,Bank and transfers,0.844
+8193043,Vehicle loan,Vehicle loan,0.4885
+7896297,Credit reporting,Credit reporting,0.9984
+7625879,Credit reporting,Credit reporting,0.9586
+8518962,Credit reporting,Credit reporting,0.9956
+7787613,Credit reporting,Credit reporting,0.9327
+8644468,Credit reporting,Credit reporting,0.9974
+8203825,Credit reporting,Credit reporting,0.7617
+8562194,Credit reporting,Credit reporting,0.911
+8415751,Credit reporting,Credit reporting,0.9898
+8365114,Debt collection,Debt collection,0.9678
+8088563,Credit reporting,Credit reporting,0.9844
+7750285,Credit reporting,Credit reporting,0.9998
+8233021,Credit reporting,Credit reporting,0.7278
+7735354,Credit reporting,Credit reporting,0.9919
+7538892,Credit reporting,Credit reporting,0.9996
+7864286,Credit reporting,Credit reporting,0.9966
+8238912,Credit reporting,Credit reporting,0.9984
+7605887,Credit reporting,Credit reporting,0.997
+8664937,Credit reporting,Credit reporting,0.9355
+8456433,Credit reporting,Credit reporting,0.9297
+8406526,Bank and transfers,Bank and transfers,0.7933
+8360032,Cards,Cards,0.9302
+8183072,Credit reporting,Credit reporting,0.987
+7602984,Bank and transfers,Bank and transfers,0.375
+7494092,Credit reporting,Credit reporting,0.8007
+7713585,Credit reporting,Credit reporting,0.6079
+7640775,Credit reporting,Credit reporting,0.8723
+8112750,Credit reporting,Credit reporting,0.9986
+7530637,Credit reporting,Credit reporting,0.9972
+8649550,Credit reporting,Credit reporting,0.9715
+7843485,Credit reporting,Credit reporting,0.985
+7929249,Debt collection,Debt collection,0.9854
+7505339,Cards,Cards,0.8571
+8222980,Debt collection,Debt collection,0.5906
+7852603,Credit reporting,Credit reporting,0.9688
+8111606,Cards,Bank and transfers,0.7946
+7744668,Credit reporting,Credit reporting,0.9941
+7720280,Credit reporting,Credit reporting,0.989
+7796448,Bank and transfers,Bank and transfers,0.9656
+7591977,Mortgage,Mortgage,0.8693
+8406609,Cards,Cards,0.5244
+8413470,Student loan,Student loan,0.9108
+8124880,Credit reporting,Credit reporting,0.9967
+7647214,Bank and transfers,Bank and transfers,0.9898
+8640811,Debt collection,Debt collection,0.9746
+7520671,Credit reporting,Credit reporting,0.9483
+7623206,Credit reporting,Credit reporting,0.9998
+7988283,Credit reporting,Credit reporting,0.9021
+7873252,Credit reporting,Credit reporting,0.9045
+7609624,Mortgage,Bank and transfers,0.3478
+7677268,Credit reporting,Credit reporting,0.9583
+8407969,Student loan,Student loan,0.5531
+7929499,Cards,Bank and transfers,0.3203
+7560048,Credit reporting,Credit reporting,0.9995
+8632943,Debt collection,Credit reporting,0.3175
+7765334,Credit reporting,Credit reporting,0.9866
+7755032,Credit reporting,Credit reporting,0.9796
+8251592,Bank and transfers,Bank and transfers,0.9967
+8133982,Credit reporting,Credit reporting,0.9739
+8612360,Credit reporting,Credit reporting,0.9869
+7620224,Credit reporting,Credit reporting,0.9996
+7605151,Credit reporting,Credit reporting,0.9974
+8225095,Credit reporting,Credit reporting,0.5022
+8505056,Debt collection,Debt collection,0.9836
+7698522,Credit reporting,Debt collection,0.4023
+7663008,Credit reporting,Credit reporting,0.7234
+8251665,Credit reporting,Credit reporting,0.9957
+8628499,Credit reporting,Credit reporting,0.9968
+8154527,Other lending,Debt collection,0.9524
+8054813,Cards,Cards,0.9762
+8459996,Cards,Cards,0.815
+7791545,Bank and transfers,Bank and transfers,0.7467
+8520661,Credit reporting,Credit reporting,0.9783
+8554001,Credit reporting,Credit reporting,0.9948
+8589818,Bank and transfers,Bank and transfers,0.9703
+8131761,Credit reporting,Credit reporting,0.8077
+7528822,Bank and transfers,Bank and transfers,0.9752
+8403647,Credit reporting,Credit reporting,0.9987
+7726566,Credit reporting,Credit reporting,0.9968
+7867520,Cards,Cards,0.6671
+7626987,Cards,Cards,0.6281
+8258021,Credit reporting,Credit reporting,0.9994
+7491690,Credit reporting,Credit reporting,0.6027
+8549110,Credit reporting,Credit reporting,0.9673
+7857690,Debt collection,Debt collection,0.8425
+7994955,Credit reporting,Credit reporting,0.9594
+8001407,Debt collection,Credit reporting,0.7539
+8141590,Credit reporting,Credit reporting,0.9883
+8610892,Credit reporting,Credit reporting,0.9988
+7832906,Cards,Cards,0.9768
+8302722,Credit reporting,Credit reporting,0.913
+7909292,Credit reporting,Cards,0.472
+7641060,Credit reporting,Credit reporting,0.8374
+7660875,Debt collection,Debt collection,0.7751
+8263183,Credit reporting,Credit reporting,0.9991
+7562954,Cards,Cards,0.5322
+7664993,Credit reporting,Credit reporting,0.987
+7769294,Credit reporting,Credit reporting,0.9454
+7507035,Credit reporting,Credit reporting,0.9983
+7762453,Credit reporting,Credit reporting,0.9322
+8579350,Credit reporting,Credit reporting,0.9239
+8504863,Credit reporting,Credit reporting,0.9772
+8608142,Student loan,Student loan,0.8115
+7754999,Cards,Credit reporting,0.6714
+8225952,Cards,Cards,0.8851
+7850115,Credit reporting,Credit reporting,0.999
+8496993,Credit reporting,Credit reporting,0.9976
+8293507,Cards,Credit reporting,0.504
+8200259,Debt collection,Debt collection,0.9384
+8438877,Credit reporting,Credit reporting,0.9992
+7819445,Cards,Cards,0.9774
+7980354,Debt collection,Debt collection,0.3622
+8061920,Credit reporting,Credit reporting,0.8033
+7582216,Credit reporting,Credit reporting,0.9712
+8511611,Credit reporting,Credit reporting,0.7006
+7783835,Mortgage,Mortgage,0.8396
+8236317,Credit reporting,Mortgage,0.9441
+8153552,Credit reporting,Credit reporting,0.8493
+7781145,Credit reporting,Credit reporting,0.6206
+8269105,Student loan,Student loan,0.9551
+7602327,Bank and transfers,Bank and transfers,0.7307
+7535722,Credit reporting,Credit reporting,0.9756
+7832437,Credit reporting,Credit reporting,0.9829
+8389106,Credit reporting,Credit reporting,0.9847
+7987674,Credit reporting,Credit reporting,0.9546
+7971533,Credit reporting,Credit reporting,0.9947
+8042338,Cards,Bank and transfers,0.7659
+8639131,Credit reporting,Credit reporting,0.9982
+8595537,Debt collection,Credit reporting,0.9861
+7691683,Credit reporting,Credit reporting,0.9234
+7828664,Credit reporting,Credit reporting,0.9991
+8233866,Credit reporting,Credit reporting,0.9741
+7804532,Credit reporting,Credit reporting,0.9709
+7916298,Credit reporting,Credit reporting,0.9549
+7881588,Debt collection,Credit reporting,0.7598
+8043444,Credit reporting,Credit reporting,0.9696
+8273377,Mortgage,Credit reporting,0.8775
+8114640,Credit reporting,Credit reporting,0.9969
+8385786,Credit reporting,Credit reporting,0.999
+8571542,Credit reporting,Credit reporting,0.9983
+7554066,Credit reporting,Credit reporting,0.998
+8489735,Credit reporting,Credit reporting,0.8516
+7879140,Vehicle loan,Credit reporting,0.7315
+7932915,Credit reporting,Credit reporting,0.9983
+8182667,Other lending,Cards,0.2869
+7902398,Vehicle loan,Vehicle loan,0.6354
+8196965,Cards,Cards,0.8016
+8325824,Credit reporting,Credit reporting,0.9963
+7560368,Cards,Credit reporting,0.9042
+8124164,Credit reporting,Credit reporting,0.985
+8162308,Credit reporting,Credit reporting,0.9375
+7956915,Credit reporting,Credit reporting,0.9974
+8203701,Credit reporting,Credit reporting,0.9989
+8276798,Debt collection,Debt collection,0.979
+7614880,Credit reporting,Credit reporting,0.9084
+7713631,Credit reporting,Credit reporting,0.9991
+7899589,Credit reporting,Credit reporting,0.9557
+8416026,Other lending,Debt collection,0.2309
+7848258,Credit reporting,Credit reporting,0.9701
+8526975,Credit reporting,Credit reporting,0.9569
+8015010,Credit reporting,Credit reporting,0.9813
+7597325,Credit reporting,Credit reporting,0.999
+8264843,Debt collection,Debt collection,0.8255
+8555604,Credit reporting,Credit reporting,0.9978
+7948460,Credit reporting,Credit reporting,0.9876
+7955554,Mortgage,Mortgage,0.9442
+8029750,Cards,Cards,0.4741
+7730804,Credit reporting,Debt collection,0.8364
+8021904,Credit reporting,Credit reporting,0.9923
+7667538,Debt collection,Credit reporting,0.8901
+7944716,Credit reporting,Credit reporting,0.9486
+8623617,Bank and transfers,Bank and transfers,0.9385
+8572354,Credit reporting,Credit reporting,0.9471
+8409123,Credit reporting,Credit reporting,0.9836
+7969942,Credit reporting,Credit reporting,0.9757
+8355095,Credit reporting,Credit reporting,0.9944
+8267913,Credit reporting,Credit reporting,0.9898
+7667307,Credit reporting,Credit reporting,0.6879
+8647527,Credit reporting,Credit reporting,0.9998
+8355054,Debt collection,Debt collection,0.9691
+8066268,Credit reporting,Credit reporting,0.993
+7868496,Vehicle loan,Cards,0.2958
+7941117,Bank and transfers,Cards,0.6814
+8429856,Bank and transfers,Cards,0.4884
+8067177,Credit reporting,Credit reporting,0.9898
+7773425,Credit reporting,Credit reporting,0.9949
+7824772,Credit reporting,Credit reporting,0.9992
+7533992,Cards,Credit reporting,0.678
+8534747,Credit reporting,Credit reporting,0.9937
+7698168,Credit reporting,Credit reporting,0.9808
+7993269,Credit reporting,Credit reporting,0.9924
+8281357,Credit reporting,Credit reporting,0.7004
+8418297,Credit reporting,Credit reporting,0.9321
+8066346,Bank and transfers,Bank and transfers,0.8871
+7499276,Debt collection,Credit reporting,0.7633
+8318039,Debt collection,Debt collection,0.4336
+8305250,Credit reporting,Credit reporting,0.984
+7638991,Credit reporting,Credit reporting,0.9808
+8571196,Mortgage,Credit reporting,0.4023
+7984207,Credit reporting,Credit reporting,0.9949
+8200069,Credit reporting,Credit reporting,0.9543
+7804782,Credit reporting,Credit reporting,0.9897
+7923097,Credit reporting,Debt collection,0.5164
+7870516,Credit reporting,Credit reporting,0.9716
+8311759,Cards,Cards,0.8936
+8573410,Debt collection,Debt collection,0.8974
+8031661,Credit reporting,Credit reporting,0.9983
+7705616,Bank and transfers,Bank and transfers,0.9606
+8320737,Credit reporting,Credit reporting,0.9998
+7671076,Credit reporting,Credit reporting,0.9613
+8650753,Debt collection,Debt collection,0.909
+8087185,Student loan,Student loan,0.8591
+8488259,Credit reporting,Credit reporting,0.9578
+7519631,Credit reporting,Credit reporting,0.9962
+8373269,Credit reporting,Credit reporting,0.9579
+8175876,Cards,Cards,0.6756
+8252971,Credit reporting,Credit reporting,0.9829
+7737379,Debt collection,Debt collection,0.8706
+8555001,Credit reporting,Credit reporting,0.9925
+8633361,Credit reporting,Credit reporting,0.9184
+7591952,Credit reporting,Cards,0.5259
+8164490,Credit reporting,Credit reporting,0.9966
+8500916,Credit reporting,Credit reporting,0.8557
+8513159,Credit reporting,Credit reporting,0.9979
+8280966,Credit reporting,Credit reporting,0.8625
+7801409,Cards,Cards,0.3947
+8378765,Credit reporting,Credit reporting,0.9093
+8227464,Credit reporting,Credit reporting,0.9499
+8054022,Credit reporting,Credit reporting,0.9629
+7698872,Credit reporting,Credit reporting,0.667
+7765088,Credit reporting,Credit reporting,0.9971
+7920137,Student loan,Student loan,0.9286
+8352168,Mortgage,Mortgage,0.8438
+7704279,Credit reporting,Credit reporting,0.9781
+8588461,Debt collection,Credit reporting,0.5434
+8035357,Bank and transfers,Bank and transfers,0.9487
+8179668,Credit reporting,Credit reporting,0.5197
+7802410,Credit reporting,Debt collection,0.8185
+8469746,Credit reporting,Credit reporting,0.9957
+7520480,Credit reporting,Credit reporting,0.9475
+8370938,Credit reporting,Credit reporting,0.9946
+8406314,Credit reporting,Credit reporting,0.9965
+8359292,Credit reporting,Credit reporting,0.9988
+8421289,Credit reporting,Credit reporting,0.9936
+8468809,Credit reporting,Credit reporting,0.9972
+7562918,Credit reporting,Credit reporting,0.8949
+8276859,Credit reporting,Debt collection,0.8283
+7532431,Credit reporting,Credit reporting,0.9991
+7829822,Credit reporting,Credit reporting,0.9988
+7822017,Bank and transfers,Bank and transfers,0.9847
+8130147,Credit reporting,Credit reporting,0.5873
+7869332,Credit reporting,Credit reporting,0.9475
+7952040,Credit reporting,Credit reporting,0.9797
+8328088,Cards,Cards,0.5738
+8086036,Student loan,Student loan,0.5951
+7525500,Credit reporting,Credit reporting,0.9706
+8095944,Cards,Cards,0.9287
+8192526,Credit reporting,Credit reporting,0.983
+7837698,Vehicle loan,Credit reporting,0.9563
+7979770,Credit reporting,Credit reporting,0.9927
+8090841,Credit reporting,Credit reporting,0.8847
+8461185,Credit reporting,Credit reporting,0.9913
+7515205,Credit reporting,Credit reporting,0.9903
+8277878,Other lending,Credit reporting,0.7151
+7609244,Bank and transfers,Bank and transfers,0.8976
+8289125,Credit reporting,Credit reporting,0.9996
+7756150,Credit reporting,Credit reporting,0.9935
+7832676,Student loan,Student loan,0.9605
+8467414,Debt collection,Debt collection,0.9916
+8228477,Debt collection,Debt collection,0.4723
+8084647,Debt collection,Debt collection,0.4099
+8368060,Credit reporting,Credit reporting,0.9846
+8341202,Credit reporting,Credit reporting,0.9151
+8294473,Bank and transfers,Bank and transfers,0.7056
+7610700,Credit reporting,Credit reporting,0.9693
+8225873,Credit reporting,Credit reporting,0.9994
+8064576,Bank and transfers,Bank and transfers,0.965
+8375081,Credit reporting,Credit reporting,0.9937
+7742775,Student loan,Student loan,0.8987
+7525295,Debt collection,Debt collection,0.6465
+8219601,Cards,Cards,0.7159
+8286278,Credit reporting,Credit reporting,0.977
+7704539,Credit reporting,Credit reporting,0.9823
+8540885,Cards,Cards,0.5149
+8200933,Credit reporting,Credit reporting,0.9733
+7943812,Credit reporting,Credit reporting,0.8172
+7583262,Credit reporting,Credit reporting,0.9885
+7783247,Cards,Credit reporting,0.8277
+8649009,Cards,Cards,0.9454
+8140691,Credit reporting,Credit reporting,0.9571
+7548714,Credit reporting,Credit reporting,0.9316
+7528005,Credit reporting,Credit reporting,0.987
+7981163,Credit reporting,Credit reporting,0.8652
+7899702,Credit reporting,Credit reporting,0.8852
+8155834,Credit reporting,Credit reporting,0.5949
+7499214,Credit reporting,Credit reporting,0.7968
+8566661,Debt collection,Credit reporting,0.9529
+7988043,Credit reporting,Credit reporting,0.9983
+7494521,Credit reporting,Credit reporting,0.992
+7988892,Credit reporting,Credit reporting,0.9948
+8019679,Debt collection,Debt collection,0.6975
+8238517,Credit reporting,Bank and transfers,0.4617
+7547312,Bank and transfers,Bank and transfers,0.8529
+8509613,Credit reporting,Credit reporting,0.9955
+8117046,Cards,Cards,0.9718
+7612883,Credit reporting,Credit reporting,0.3218
+7710358,Credit reporting,Credit reporting,0.9738
+8218880,Credit reporting,Credit reporting,0.9293
+8139562,Credit reporting,Student loan,0.7254
+8135308,Credit reporting,Credit reporting,0.9997
+8024003,Cards,Cards,0.5906
+8087597,Credit reporting,Credit reporting,0.9928
+7888907,Debt collection,Debt collection,0.9513
+7857144,Credit reporting,Credit reporting,0.9983
+8585039,Student loan,Bank and transfers,0.3399
+7618129,Credit reporting,Credit reporting,0.86
+8317231,Cards,Cards,0.8828
+7709373,Credit reporting,Credit reporting,0.971
+7810864,Credit reporting,Credit reporting,0.9982
+8528124,Cards,Credit reporting,0.39
+8442626,Credit reporting,Credit reporting,0.9912
+7558394,Credit reporting,Cards,0.8892
+7934469,Credit reporting,Credit reporting,0.9416
+8353511,Credit reporting,Credit reporting,0.8923
+8615939,Credit reporting,Credit reporting,0.9986
+8195445,Credit reporting,Credit reporting,0.9727
+8214144,Credit reporting,Credit reporting,0.9989
+8459195,Debt collection,Debt collection,0.6908
+7791278,Credit reporting,Credit reporting,0.9848
+8441937,Credit reporting,Credit reporting,0.9839
+7803108,Credit reporting,Credit reporting,0.9674
+7618237,Cards,Cards,0.997
+7609365,Credit reporting,Credit reporting,0.9997
+7576105,Bank and transfers,Cards,0.5875
+8486960,Credit reporting,Credit reporting,0.9963
+8121085,Credit reporting,Credit reporting,0.9985
+7804441,Credit reporting,Credit reporting,0.6609
+8422002,Debt collection,Debt collection,0.5098
+8211133,Credit reporting,Credit reporting,0.9663
+8156502,Credit reporting,Credit reporting,0.996
+7782695,Bank and transfers,Bank and transfers,0.9833
+7760215,Bank and transfers,Bank and transfers,0.9947
+8483071,Debt collection,Credit reporting,0.9049
+8632282,Bank and transfers,Bank and transfers,0.9865
+8335892,Debt collection,Debt collection,0.9236
+8383384,Credit reporting,Credit reporting,0.9953
+7941212,Credit reporting,Credit reporting,0.9898
+7920590,Credit reporting,Credit reporting,0.9225
+7874997,Credit reporting,Credit reporting,0.9934
+8206955,Credit reporting,Cards,0.9248
+7666306,Credit reporting,Credit reporting,0.9993
+8225893,Credit reporting,Credit reporting,0.9972
+8627583,Debt collection,Credit reporting,0.6771
+8417899,Debt collection,Debt collection,0.8154
+8576799,Credit reporting,Credit reporting,0.8528
+8264832,Credit reporting,Credit reporting,0.931
+7580115,Credit reporting,Credit reporting,0.9894
+8044802,Cards,Cards,0.9573
+7764441,Credit reporting,Credit reporting,0.9759
+8068691,Debt collection,Debt collection,0.9287
+7551916,Debt collection,Credit reporting,0.6163
+7654156,Credit reporting,Credit reporting,0.9918
+8636748,Credit reporting,Credit reporting,0.9934
+8376009,Debt collection,Debt collection,0.9803
+8638854,Cards,Cards,0.9701
+7901222,Credit reporting,Credit reporting,0.8653
+8638113,Debt collection,Debt collection,0.9753
+7880565,Credit reporting,Credit reporting,0.9229
+7797637,Credit reporting,Credit reporting,0.9949
+7653192,Cards,Credit reporting,0.4558
+8256937,Credit reporting,Credit reporting,0.9945
+7959260,Vehicle loan,Credit reporting,0.9499
+7805582,Credit reporting,Credit reporting,0.8103
+8572027,Credit reporting,Mortgage,0.4813
+8483878,Student loan,Student loan,0.4869
+8108765,Credit reporting,Credit reporting,0.9628
+8172666,Credit reporting,Credit reporting,0.8416
+7651124,Bank and transfers,Bank and transfers,0.941
+7980301,Credit reporting,Credit reporting,0.9944
+8243015,Credit reporting,Credit reporting,0.9878
+8403684,Bank and transfers,Bank and transfers,0.9688
+8623283,Credit reporting,Credit reporting,0.7382
+8537339,Bank and transfers,Bank and transfers,0.9083
+7658601,Credit reporting,Credit reporting,0.966
+8648155,Cards,Cards,0.9286
+7989472,Debt collection,Debt collection,0.9192
+7747449,Debt collection,Credit reporting,0.7021
+7811379,Debt collection,Debt collection,0.9774
+8415448,Credit reporting,Credit reporting,0.5705
+8500595,Credit reporting,Credit reporting,0.8262
+8511786,Credit reporting,Credit reporting,0.9747
+7931215,Credit reporting,Credit reporting,0.9994
+8535591,Credit reporting,Credit reporting,0.9906
+8079497,Credit reporting,Credit reporting,0.9888
+8049199,Credit reporting,Credit reporting,0.9983
+8106980,Bank and transfers,Bank and transfers,0.9872
+8363465,Credit reporting,Credit reporting,0.9368
+7654631,Credit reporting,Credit reporting,0.9983
+8568471,Credit reporting,Credit reporting,0.9967
+8430743,Credit reporting,Credit reporting,0.9971
+8130877,Credit reporting,Credit reporting,0.9661
+7616098,Credit reporting,Credit reporting,0.9994
+8083249,Mortgage,Other lending,0.3976
+8513911,Credit reporting,Credit reporting,0.9921
+8335699,Credit reporting,Credit reporting,0.9407
+8405845,Credit reporting,Credit reporting,0.9881
+8576626,Credit reporting,Credit reporting,0.987
+8484438,Credit reporting,Credit reporting,0.96
+7776951,Bank and transfers,Bank and transfers,0.9206
+7644551,Debt collection,Cards,0.4023
+8278690,Student loan,Student loan,0.4293
+7948528,Credit reporting,Debt collection,0.6015
+7803989,Cards,Credit reporting,0.7699
+7941118,Credit reporting,Credit reporting,0.999
+7936770,Credit reporting,Credit reporting,0.7079
+8266966,Credit reporting,Credit reporting,0.9949
+8363456,Bank and transfers,Bank and transfers,0.9869
+7922357,Credit reporting,Credit reporting,0.848
+7748787,Mortgage,Credit reporting,0.5213
+8211300,Bank and transfers,Bank and transfers,0.4093
+8183396,Bank and transfers,Bank and transfers,0.9915
+8107130,Credit reporting,Credit reporting,0.9523
+8524290,Credit reporting,Credit reporting,0.9671
+8026578,Credit reporting,Credit reporting,0.9948
+8510500,Cards,Credit reporting,0.9925
+8259715,Mortgage,Mortgage,0.874
+7816493,Bank and transfers,Bank and transfers,0.5661
+7543100,Bank and transfers,Bank and transfers,0.9967
+8322956,Bank and transfers,Bank and transfers,0.7097
+7988873,Credit reporting,Credit reporting,0.9996
+7670512,Credit reporting,Credit reporting,0.9992
+8537303,Debt collection,Credit reporting,0.5628
+7743078,Credit reporting,Credit reporting,0.9968
+8049643,Vehicle loan,Credit reporting,0.5323
+7549229,Credit reporting,Credit reporting,0.8404
+7867768,Cards,Cards,0.6684
+8140568,Credit reporting,Credit reporting,0.999
+8450822,Credit reporting,Credit reporting,0.9957
+8398272,Debt collection,Debt collection,0.582
+7905716,Other lending,Cards,0.2304
+8640422,Credit reporting,Credit reporting,0.9854
+8452568,Credit reporting,Credit reporting,0.98
+7931603,Cards,Cards,0.6637
+7704411,Credit reporting,Credit reporting,0.9988
+7832804,Mortgage,Credit reporting,0.5645
+8470013,Credit reporting,Credit reporting,0.9449
+8250008,Credit reporting,Credit reporting,0.9969
+8399990,Bank and transfers,Bank and transfers,0.8225
+8665293,Cards,Cards,0.4028
+7893740,Cards,Bank and transfers,0.6045
+8306424,Credit reporting,Credit reporting,0.999
+8225482,Cards,Cards,0.6611
+8036210,Vehicle loan,Credit reporting,0.7033
+8306508,Credit reporting,Credit reporting,0.9951
+8412785,Credit reporting,Credit reporting,0.9989
+8327967,Credit reporting,Credit reporting,0.9869
+8267759,Debt collection,Mortgage,0.9362
+8261599,Debt collection,Debt collection,0.5751
+8573240,Mortgage,Mortgage,0.3299
+8335197,Credit reporting,Credit reporting,0.9968
+7676833,Credit reporting,Credit reporting,0.9121
+8483650,Credit reporting,Credit reporting,0.9986
+7774471,Credit reporting,Credit reporting,0.6842
+8436676,Credit reporting,Credit reporting,0.9679
+7597334,Credit reporting,Credit reporting,0.9887
+7929327,Credit reporting,Credit reporting,0.9908
+8607245,Credit reporting,Credit reporting,0.921
+8130888,Credit reporting,Credit reporting,0.9591
+7809624,Credit reporting,Credit reporting,0.9943
+8549190,Bank and transfers,Credit reporting,0.4588
+8245628,Credit reporting,Credit reporting,0.9299
+8150215,Bank and transfers,Bank and transfers,0.8023
+8155799,Other lending,Other lending,0.5929
+8447240,Credit reporting,Credit reporting,0.9792
+7632586,Credit reporting,Credit reporting,0.9993
+8446839,Debt collection,Debt collection,0.9747
+8164035,Student loan,Credit reporting,0.9742
+8252977,Credit reporting,Credit reporting,0.9943
+8012683,Cards,Bank and transfers,0.4242
+7551630,Credit reporting,Credit reporting,0.997
+8494213,Credit reporting,Credit reporting,0.9979
+8577646,Credit reporting,Credit reporting,0.9924
+7994349,Cards,Cards,0.4771
+7923434,Cards,Cards,0.8645
+8617394,Credit reporting,Credit reporting,0.9973
+7808660,Other lending,Credit reporting,0.4818
+7705629,Credit reporting,Credit reporting,0.9981
+7833347,Credit reporting,Credit reporting,0.8117
+8348846,Credit reporting,Credit reporting,0.9345
+7738453,Credit reporting,Credit reporting,0.9967
+8569899,Credit reporting,Credit reporting,0.9824
+8143645,Cards,Cards,0.9324
+8195094,Debt collection,Debt collection,0.9901
+8127821,Credit reporting,Credit reporting,0.9716
+8025919,Bank and transfers,Bank and transfers,0.5763
+8582239,Credit reporting,Credit reporting,0.885
+8196352,Credit reporting,Credit reporting,0.9965
+7522207,Debt collection,Debt collection,0.7241
+8578277,Credit reporting,Credit reporting,0.4893
+8000910,Mortgage,Mortgage,0.7796
+8631100,Credit reporting,Credit reporting,0.9768
+7976756,Bank and transfers,Bank and transfers,0.5139
+8565524,Credit reporting,Credit reporting,0.9653
+8456237,Debt collection,Debt collection,0.6232
+7692896,Debt collection,Debt collection,0.8373
+7743770,Credit reporting,Credit reporting,0.9972
+8133661,Credit reporting,Credit reporting,0.9876
+8209679,Cards,Cards,0.8824
+7591092,Cards,Bank and transfers,0.7778
+7526127,Mortgage,Credit reporting,0.349
+8375662,Credit reporting,Credit reporting,0.9999
+7504674,Credit reporting,Credit reporting,0.9982
+8626238,Credit reporting,Mortgage,0.5476
+8173400,Debt collection,Debt collection,0.6339
+8265126,Credit reporting,Credit reporting,0.9998
+7592773,Credit reporting,Credit reporting,0.9935
+7564219,Credit reporting,Credit reporting,0.9796
+7748526,Vehicle loan,Bank and transfers,0.3636
+7502853,Credit reporting,Credit reporting,0.9999
+7719491,Cards,Bank and transfers,0.7478
+7939305,Credit reporting,Credit reporting,0.9967
+7703402,Credit reporting,Credit reporting,0.9978
+7913675,Debt collection,Debt collection,0.9605
+7523680,Credit reporting,Credit reporting,0.9959
+8613801,Credit reporting,Credit reporting,0.9947
+8657485,Cards,Cards,0.9966
+8406613,Credit reporting,Credit reporting,0.3878
+7629266,Debt collection,Debt collection,0.8539
+7923654,Credit reporting,Credit reporting,0.9883
+8429921,Cards,Cards,0.9738
+8223042,Bank and transfers,Bank and transfers,0.9089
+7825594,Debt collection,Debt collection,0.8868
+8495224,Credit reporting,Credit reporting,0.8855
+7791440,Debt collection,Debt collection,0.9706
+8362181,Bank and transfers,Bank and transfers,0.5996
+7655879,Credit reporting,Credit reporting,0.9918
+8308052,Cards,Cards,0.7229
+8265872,Credit reporting,Credit reporting,0.9996
+7895625,Credit reporting,Credit reporting,0.9972
+7656917,Credit reporting,Credit reporting,0.9683
+7492044,Credit reporting,Credit reporting,0.9915
+7631426,Student loan,Student loan,0.9956
+7544049,Credit reporting,Credit reporting,0.9954
+8062089,Credit reporting,Credit reporting,0.9819
+7580868,Credit reporting,Credit reporting,0.5387
+8551979,Credit reporting,Credit reporting,0.9851
+8613304,Credit reporting,Credit reporting,0.9977
+8309381,Credit reporting,Credit reporting,0.997
+8050524,Credit reporting,Credit reporting,0.9989
+8511826,Credit reporting,Credit reporting,0.9906
+8218542,Bank and transfers,Cards,0.5258
+7806659,Debt collection,Cards,0.6356
+8555202,Debt collection,Debt collection,0.5449
+8073006,Mortgage,Mortgage,0.9884
+8540983,Cards,Cards,0.8574
+8277309,Credit reporting,Credit reporting,0.9921
+7750795,Student loan,Student loan,0.9544
+8557833,Credit reporting,Cards,0.6431
+7789368,Credit reporting,Credit reporting,0.9914
+8074169,Cards,Cards,0.9772
+8273922,Debt collection,Debt collection,0.5202
+8228834,Bank and transfers,Bank and transfers,0.2976
+7672133,Credit reporting,Credit reporting,0.9972
+8416802,Debt collection,Debt collection,0.7941
+8184815,Credit reporting,Credit reporting,0.9262
+8010969,Debt collection,Debt collection,0.6416
+8422818,Credit reporting,Credit reporting,0.4351
+7560878,Credit reporting,Credit reporting,0.6324
+8631833,Credit reporting,Credit reporting,0.9992
+7830672,Cards,Cards,0.7567
+7902017,Credit reporting,Credit reporting,0.9785
+7487508,Credit reporting,Credit reporting,0.9626
+8460631,Credit reporting,Credit reporting,0.9996
+8069161,Debt collection,Debt collection,0.7167
+8335818,Bank and transfers,Bank and transfers,0.8026
+7735468,Credit reporting,Credit reporting,0.9229
+8274102,Credit reporting,Credit reporting,0.9854
+8252534,Credit reporting,Credit reporting,0.9764
+7992910,Credit reporting,Credit reporting,0.9913
+8629382,Credit reporting,Credit reporting,0.9937
+8040836,Cards,Cards,0.4408
+7815881,Mortgage,Mortgage,0.8337
+7992544,Credit reporting,Credit reporting,0.988
+8643181,Credit reporting,Credit reporting,0.9691
+8482111,Cards,Credit reporting,0.9686
+8627536,Credit reporting,Credit reporting,0.7954
+7709266,Credit reporting,Credit reporting,0.9979
+8558049,Credit reporting,Credit reporting,0.9661
+8159142,Credit reporting,Credit reporting,0.6469
+7553609,Credit reporting,Credit reporting,0.5654
+8434529,Credit reporting,Credit reporting,0.9984
+7533128,Bank and transfers,Bank and transfers,0.9032
+7578868,Cards,Cards,0.4884
+7705992,Credit reporting,Credit reporting,0.4155
+7756715,Credit reporting,Credit reporting,0.8704
+8590288,Credit reporting,Mortgage,0.5153
+8488854,Credit reporting,Credit reporting,0.991
+7914595,Credit reporting,Credit reporting,0.9818
+8348542,Debt collection,Debt collection,0.5704
+8548182,Credit reporting,Credit reporting,0.9407
+7922530,Credit reporting,Credit reporting,0.9602
+8550303,Credit reporting,Credit reporting,0.9937
+8467976,Bank and transfers,Bank and transfers,0.739
+8578198,Mortgage,Mortgage,0.9619
+8255430,Cards,Cards,0.6533
+8620178,Cards,Cards,0.7684
+8459341,Credit reporting,Credit reporting,0.7379
+8195426,Credit reporting,Credit reporting,0.9979
+7544039,Credit reporting,Credit reporting,0.5712
+7493314,Credit reporting,Credit reporting,0.9746
+8559939,Credit reporting,Credit reporting,0.9977
+7840981,Cards,Credit reporting,0.7355
+7901730,Credit reporting,Credit reporting,0.9926
+8633049,Debt collection,Debt collection,0.8936
+7687636,Credit reporting,Credit reporting,0.7468
+7690811,Debt collection,Credit reporting,0.683
+8225722,Credit reporting,Credit reporting,0.9775
+8008129,Vehicle loan,Vehicle loan,0.6088
+8281611,Cards,Credit reporting,0.9918
+8535617,Other lending,Bank and transfers,0.3643
+8023820,Credit reporting,Credit reporting,0.965
+8528042,Credit reporting,Credit reporting,0.967
+8588620,Debt collection,Credit reporting,0.922
+8454891,Credit reporting,Credit reporting,0.8972
+7867909,Credit reporting,Credit reporting,0.9886
+8624538,Debt collection,Debt collection,0.9383
+7517675,Cards,Cards,0.9015
+7906789,Credit reporting,Credit reporting,0.9219
+7532536,Bank and transfers,Bank and transfers,0.9446
+7905534,Debt collection,Debt collection,0.804
+7587468,Credit reporting,Credit reporting,0.82
+7987845,Credit reporting,Credit reporting,0.5425
+7533121,Credit reporting,Credit reporting,0.999
+7616854,Bank and transfers,Bank and transfers,0.884
+8035601,Credit reporting,Credit reporting,0.9448
+7626786,Credit reporting,Credit reporting,0.9955
+7570165,Debt collection,Credit reporting,0.6048
+7881388,Credit reporting,Credit reporting,0.9982
+7783816,Credit reporting,Credit reporting,0.9755
+8263251,Cards,Credit reporting,0.8095
+7728186,Vehicle loan,Vehicle loan,0.5196
+7607092,Credit reporting,Credit reporting,0.9998
+8094505,Student loan,Student loan,0.8141
+7611837,Credit reporting,Credit reporting,0.9868
+7620221,Credit reporting,Credit reporting,0.9995
+8032745,Debt collection,Debt collection,0.9866
+7521374,Bank and transfers,Bank and transfers,0.9376
+8526251,Credit reporting,Credit reporting,0.9265
+8004606,Mortgage,Mortgage,0.8749
+7852037,Credit reporting,Credit reporting,0.9657
+8225377,Credit reporting,Credit reporting,0.9897
+8290752,Credit reporting,Credit reporting,0.9984
+8425071,Credit reporting,Credit reporting,0.8191
+7949852,Credit reporting,Credit reporting,0.9604
+7815893,Bank and transfers,Bank and transfers,0.3881
+7795058,Credit reporting,Credit reporting,0.9573
+8081026,Student loan,Student loan,0.388
+8288930,Credit reporting,Credit reporting,0.9973
+7865187,Credit reporting,Credit reporting,0.9394
+8152558,Credit reporting,Credit reporting,0.9197
+8599257,Bank and transfers,Bank and transfers,0.9094
+8601749,Student loan,Credit reporting,0.6942
+8439954,Debt collection,Debt collection,0.5915
+8041881,Debt collection,Debt collection,0.8167
+7933949,Credit reporting,Credit reporting,0.9513
+8645825,Debt collection,Debt collection,0.977
+8026400,Credit reporting,Credit reporting,0.987
+8339467,Cards,Cards,0.6251
+7893901,Credit reporting,Cards,0.9883
+8067954,Credit reporting,Credit reporting,0.9961
+7948651,Cards,Cards,0.9274
+7727559,Credit reporting,Student loan,0.5625
+8043064,Credit reporting,Credit reporting,0.9682
+8088134,Credit reporting,Credit reporting,0.9787
+8348744,Cards,Credit reporting,0.3771
+7815307,Bank and transfers,Bank and transfers,0.8878
+7688362,Credit reporting,Credit reporting,0.9788
+8164711,Cards,Cards,0.9646
+7928969,Debt collection,Debt collection,0.4162
+7672671,Bank and transfers,Bank and transfers,0.9766
+8018907,Credit reporting,Credit reporting,0.9601
+8446853,Debt collection,Debt collection,0.4432
+7832864,Credit reporting,Credit reporting,0.9721
+7988281,Credit reporting,Credit reporting,0.9528
+8359171,Credit reporting,Credit reporting,0.5298
+7756716,Credit reporting,Credit reporting,0.9676
+8410540,Credit reporting,Credit reporting,0.8623
+8406032,Credit reporting,Credit reporting,0.9931
+7646428,Credit reporting,Credit reporting,0.966
+7682494,Cards,Credit reporting,0.9076
+8107884,Credit reporting,Credit reporting,0.9673
+7781677,Credit reporting,Credit reporting,0.994
+8655411,Debt collection,Debt collection,0.9856
+7789154,Credit reporting,Credit reporting,0.9514
+8331069,Cards,Cards,0.9125
+7507980,Credit reporting,Credit reporting,0.9994
+8488692,Credit reporting,Credit reporting,0.9961
+7891514,Mortgage,Mortgage,0.9633
+7814911,Bank and transfers,Bank and transfers,0.9186
+8519629,Bank and transfers,Bank and transfers,0.9875
+7531180,Bank and transfers,Bank and transfers,0.9909
+7688095,Credit reporting,Credit reporting,0.997
+7565354,Credit reporting,Credit reporting,0.9999
+8499446,Student loan,Student loan,0.6994
+7858548,Other lending,Other lending,0.4684
+7543973,Credit reporting,Credit reporting,0.9989
+8482627,Credit reporting,Credit reporting,0.9652
+8016748,Credit reporting,Credit reporting,0.9989
+7576609,Credit reporting,Credit reporting,0.979
+7626901,Credit reporting,Credit reporting,0.9898
+7789674,Debt collection,Debt collection,0.7814
+8613497,Cards,Cards,0.8258
+8140704,Debt collection,Debt collection,0.7878
+8007531,Mortgage,Credit reporting,0.7569
+7742930,Student loan,Student loan,0.5133
+8487087,Bank and transfers,Bank and transfers,0.8497
+8386777,Cards,Cards,0.5156
+8286833,Credit reporting,Credit reporting,0.9679
+8182191,Other lending,Mortgage,0.217
+7727197,Cards,Cards,0.7989
+8126823,Other lending,Debt collection,0.8095
+7976088,Vehicle loan,Vehicle loan,0.482
+8423477,Bank and transfers,Bank and transfers,0.751
+8656561,Credit reporting,Credit reporting,0.9715
+7940428,Credit reporting,Credit reporting,0.9764
+7701037,Bank and transfers,Bank and transfers,0.9716
+7683967,Credit reporting,Credit reporting,0.9175
+8585102,Credit reporting,Credit reporting,0.9986
+8050487,Credit reporting,Credit reporting,0.9952
+8072608,Credit reporting,Credit reporting,0.614
+7797742,Credit reporting,Credit reporting,0.999
+7680603,Debt collection,Debt collection,0.9691
+7780134,Credit reporting,Credit reporting,0.9839
+8389506,Credit reporting,Credit reporting,0.9496
+7976925,Debt collection,Debt collection,0.9618
+8203189,Cards,Credit reporting,0.984
+8088926,Student loan,Student loan,0.8089
+7507717,Mortgage,Mortgage,0.7247
+7846599,Debt collection,Credit reporting,0.7421
+7910787,Bank and transfers,Bank and transfers,0.9815
+8265908,Student loan,Student loan,0.6636
+7603532,Bank and transfers,Bank and transfers,0.8296
+8002084,Credit reporting,Credit reporting,0.9993
+8001368,Credit reporting,Credit reporting,0.9756
+7618065,Credit reporting,Credit reporting,0.7678
+7532391,Credit reporting,Credit reporting,0.6434
+8030358,Credit reporting,Credit reporting,0.9983
+7720845,Debt collection,Debt collection,0.7901
+7922306,Bank and transfers,Bank and transfers,0.6635
+7991026,Cards,Cards,0.6712
+8483423,Credit reporting,Debt collection,0.5024
+7551083,Credit reporting,Credit reporting,0.9626
+7629037,Credit reporting,Credit reporting,0.9882
+7566918,Credit reporting,Credit reporting,0.8366
+8261928,Credit reporting,Credit reporting,0.9466
+8192813,Bank and transfers,Bank and transfers,0.9565
+7783705,Credit reporting,Credit reporting,0.9587
+8145376,Credit reporting,Credit reporting,0.7851
+7659606,Bank and transfers,Bank and transfers,0.3403
+7498614,Credit reporting,Credit reporting,0.9633
+8071110,Vehicle loan,Vehicle loan,0.2455
+7802518,Credit reporting,Credit reporting,0.993
+8176886,Cards,Cards,0.9233
+7688248,Student loan,Student loan,0.7688
+8311205,Credit reporting,Credit reporting,0.3803
+7636845,Debt collection,Debt collection,0.8718
+7983426,Student loan,Student loan,0.7196
+8352979,Credit reporting,Credit reporting,0.9954
+7897845,Credit reporting,Credit reporting,0.9764
+7888373,Credit reporting,Credit reporting,0.9988
+8067007,Credit reporting,Credit reporting,0.9874
+7490621,Credit reporting,Credit reporting,0.9994
+7578517,Credit reporting,Credit reporting,0.9998
+8243127,Credit reporting,Credit reporting,0.6974
+8032849,Credit reporting,Credit reporting,0.9982
+8661402,Bank and transfers,Bank and transfers,0.9779
+8283931,Credit reporting,Credit reporting,0.9077
+7940320,Credit reporting,Credit reporting,0.974
+7601430,Bank and transfers,Bank and transfers,0.9808
+7638318,Credit reporting,Credit reporting,0.9933
+8589750,Bank and transfers,Bank and transfers,0.6908
+8314083,Bank and transfers,Bank and transfers,0.9111
+8285676,Credit reporting,Credit reporting,0.9922
+7601978,Bank and transfers,Bank and transfers,0.8399
+7664686,Credit reporting,Credit reporting,0.9984
+7685676,Debt collection,Debt collection,0.6995
+7817410,Debt collection,Debt collection,0.5123
+8067829,Debt collection,Debt collection,0.3993
+8177637,Debt collection,Debt collection,0.809
+7930900,Cards,Credit reporting,0.3982
+7555991,Credit reporting,Credit reporting,0.9989
+7637593,Credit reporting,Credit reporting,0.647
+7787495,Bank and transfers,Bank and transfers,0.4649
+7539987,Debt collection,Debt collection,0.9695
+7695378,Credit reporting,Credit reporting,0.9974
+8298239,Credit reporting,Credit reporting,0.993
+8293555,Debt collection,Debt collection,0.9058
+8415989,Credit reporting,Credit reporting,0.9963
+8090492,Debt collection,Cards,0.5115
+7841385,Credit reporting,Credit reporting,0.9937
+7756864,Cards,Debt collection,0.6868
+8623971,Credit reporting,Credit reporting,0.9786
+8054424,Credit reporting,Credit reporting,0.9939
+8287838,Debt collection,Credit reporting,0.7637
+8312783,Credit reporting,Credit reporting,0.9439
+7962994,Credit reporting,Credit reporting,0.9895
+8656058,Bank and transfers,Bank and transfers,0.9692
+7925110,Credit reporting,Credit reporting,0.895
+8161955,Credit reporting,Credit reporting,0.9761
+7660311,Credit reporting,Credit reporting,0.8722
+7577358,Cards,Cards,0.5649
+7571097,Credit reporting,Credit reporting,0.9964
+7657719,Vehicle loan,Vehicle loan,0.9077
+8106167,Credit reporting,Credit reporting,0.9965
+8030700,Credit reporting,Credit reporting,0.9998
+8393671,Cards,Cards,0.8749
+7889429,Other lending,Cards,0.3542
+8009578,Credit reporting,Credit reporting,0.5985
+7487276,Credit reporting,Credit reporting,0.9704
+7907760,Debt collection,Credit reporting,0.2928
+8664709,Credit reporting,Credit reporting,0.9612
+8388227,Credit reporting,Credit reporting,0.6491
+7757989,Credit reporting,Credit reporting,0.9912
+8182808,Cards,Cards,0.8727
+8011598,Credit reporting,Cards,0.2607
+7566256,Credit reporting,Credit reporting,0.8127
+7625668,Debt collection,Credit reporting,0.9559
+8423636,Other lending,Cards,0.2721
+8478726,Debt collection,Debt collection,0.9586
+7997466,Debt collection,Debt collection,0.9513
+8651478,Credit reporting,Credit reporting,0.9996
+7999438,Credit reporting,Credit reporting,0.9889
+8613800,Credit reporting,Credit reporting,0.9926
+7682460,Cards,Cards,0.5618
+7545726,Debt collection,Credit reporting,0.6138
+8027069,Credit reporting,Credit reporting,0.4838
+8503719,Credit reporting,Credit reporting,0.9218
+7617451,Credit reporting,Credit reporting,0.9941
+7487274,Credit reporting,Credit reporting,0.9475
+8474106,Credit reporting,Credit reporting,0.9992
+8148632,Cards,Credit reporting,0.5974
+8367059,Bank and transfers,Bank and transfers,0.9728
+7567529,Bank and transfers,Bank and transfers,0.6465
+8063095,Credit reporting,Credit reporting,0.9934
+8411365,Bank and transfers,Bank and transfers,0.9811
+7913621,Bank and transfers,Bank and transfers,0.9176
+7518763,Credit reporting,Credit reporting,0.9996
+8611427,Credit reporting,Credit reporting,0.9991
+8625196,Cards,Debt collection,0.5647
+7842324,Bank and transfers,Bank and transfers,0.4974
+7564508,Credit reporting,Credit reporting,0.9959
+8223717,Credit reporting,Credit reporting,0.9979
+7571554,Credit reporting,Credit reporting,0.9812
+7939916,Bank and transfers,Bank and transfers,0.9835
+8535092,Debt collection,Credit reporting,0.5449
+7938580,Credit reporting,Credit reporting,0.9674
+7669653,Cards,Credit reporting,0.4423
+7625810,Cards,Cards,0.9314
+8094924,Credit reporting,Credit reporting,0.9062
+8066717,Credit reporting,Credit reporting,0.9997
+7700158,Credit reporting,Credit reporting,0.8408
+8001153,Mortgage,Credit reporting,0.3339
+7525552,Credit reporting,Credit reporting,0.9426
+8503599,Credit reporting,Credit reporting,0.9959
+8186634,Credit reporting,Credit reporting,0.7634
+8593842,Credit reporting,Credit reporting,0.969
+7757869,Credit reporting,Credit reporting,0.9903
+8274939,Credit reporting,Credit reporting,0.9977
+8593468,Credit reporting,Credit reporting,0.9899
+8471512,Credit reporting,Credit reporting,0.9591
+8348040,Credit reporting,Credit reporting,0.9988
+8470704,Credit reporting,Credit reporting,0.9994
+8107113,Credit reporting,Credit reporting,0.8513
+8354621,Credit reporting,Credit reporting,0.9985
+7834086,Other lending,Debt collection,0.7122
+8280217,Debt collection,Debt collection,0.9448
+7622080,Student loan,Student loan,0.8646
+8563477,Credit reporting,Credit reporting,0.9931
+8489508,Credit reporting,Credit reporting,0.6153
+7664144,Credit reporting,Credit reporting,0.9829
+7494294,Student loan,Student loan,0.3975
+7625761,Debt collection,Debt collection,0.788
+8119174,Bank and transfers,Bank and transfers,0.9997
+7616030,Credit reporting,Credit reporting,0.791
+7784576,Credit reporting,Credit reporting,0.9731
+8359637,Credit reporting,Credit reporting,0.999
+7744736,Cards,Cards,0.9217
+8439091,Cards,Cards,0.8069
+8454046,Credit reporting,Credit reporting,0.9889
+7720407,Credit reporting,Credit reporting,0.9623
+7621823,Credit reporting,Credit reporting,0.9672
+8521138,Other lending,Other lending,0.3291
+8319275,Bank and transfers,Bank and transfers,0.8341
+8551892,Credit reporting,Credit reporting,0.9806
+8447981,Credit reporting,Credit reporting,0.9964
+8197760,Cards,Cards,0.9945
+8645866,Credit reporting,Credit reporting,0.8081
+8519105,Debt collection,Bank and transfers,0.3248
+8515648,Credit reporting,Credit reporting,0.993
+8154667,Credit reporting,Credit reporting,0.9782
+8548652,Bank and transfers,Bank and transfers,0.9883
+7724253,Bank and transfers,Bank and transfers,0.9578
+8094478,Debt collection,Credit reporting,0.543
+8637777,Credit reporting,Credit reporting,0.9965
+8058346,Credit reporting,Credit reporting,0.9999
+7651135,Bank and transfers,Credit reporting,0.3882
+8218811,Debt collection,Debt collection,0.9745
+8420752,Credit reporting,Credit reporting,0.997
+7728199,Bank and transfers,Bank and transfers,0.9726
+8190041,Credit reporting,Credit reporting,0.8942
+7625629,Credit reporting,Credit reporting,0.9596
+7731550,Bank and transfers,Bank and transfers,0.529
+7659902,Credit reporting,Credit reporting,0.9982
+8614749,Credit reporting,Credit reporting,0.9248
+7871611,Credit reporting,Credit reporting,0.9208
+8103679,Credit reporting,Credit reporting,0.9166
+8489303,Credit reporting,Credit reporting,0.91
+8325638,Credit reporting,Credit reporting,0.9867
+8257648,Mortgage,Mortgage,0.9952
+7751045,Bank and transfers,Bank and transfers,0.9589
+8020380,Debt collection,Credit reporting,0.5417
+8512208,Credit reporting,Credit reporting,0.9959
+8479264,Credit reporting,Credit reporting,0.9601
+8163059,Credit reporting,Credit reporting,0.9874
+8415157,Debt collection,Credit reporting,0.8997
+7868327,Debt collection,Debt collection,0.7214
+8391055,Bank and transfers,Bank and transfers,0.8703
+8389762,Debt collection,Debt collection,0.9581
+7699775,Credit reporting,Mortgage,0.7075
+7883045,Credit reporting,Credit reporting,0.9946
+8527289,Debt collection,Debt collection,0.726
+7987739,Credit reporting,Credit reporting,0.9935
+7534276,Credit reporting,Credit reporting,0.6598
+7669754,Cards,Cards,0.9947
+8158022,Credit reporting,Credit reporting,0.8786
+8185563,Bank and transfers,Bank and transfers,0.9237
+7551641,Credit reporting,Credit reporting,0.8683
+7852031,Credit reporting,Credit reporting,0.9991
+7541179,Bank and transfers,Bank and transfers,0.9818
+8053494,Cards,Cards,0.8135
+8625519,Credit reporting,Credit reporting,0.9937
+7710455,Credit reporting,Credit reporting,0.9488
+8074216,Credit reporting,Credit reporting,0.996
+8338835,Cards,Cards,0.9651
+7950184,Cards,Cards,0.9787
+7911226,Credit reporting,Credit reporting,0.9988
+8419534,Other lending,Cards,0.2849
+8484244,Debt collection,Debt collection,0.3675
+8541213,Bank and transfers,Bank and transfers,0.9647
+8037654,Cards,Debt collection,0.9602
+7643887,Credit reporting,Credit reporting,0.9083
+7693621,Vehicle loan,Vehicle loan,0.4815
+7869282,Credit reporting,Credit reporting,0.9678
+7924066,Debt collection,Credit reporting,0.9768
+8180358,Credit reporting,Credit reporting,0.7694
+8006941,Bank and transfers,Bank and transfers,0.8521
+7759461,Credit reporting,Credit reporting,0.998
+8593588,Credit reporting,Credit reporting,0.9958
+8469077,Student loan,Student loan,0.8603
+8165280,Cards,Credit reporting,0.6165
+8227183,Credit reporting,Credit reporting,0.9938
+8505043,Mortgage,Mortgage,0.5781
+7888325,Credit reporting,Credit reporting,0.999
+7913804,Credit reporting,Credit reporting,0.999
+8426539,Credit reporting,Credit reporting,0.8394
+7700559,Bank and transfers,Cards,0.4132
+7883242,Credit reporting,Credit reporting,0.9985
+8171627,Credit reporting,Credit reporting,0.7988
+8255186,Mortgage,Mortgage,0.9861
+8568466,Bank and transfers,Bank and transfers,0.9498
+7557924,Bank and transfers,Bank and transfers,0.6753
+7807906,Credit reporting,Cards,0.9828
+7824142,Credit reporting,Debt collection,0.578
+8325201,Credit reporting,Credit reporting,0.9976
+7784928,Cards,Cards,0.993
+8459926,Credit reporting,Credit reporting,0.9319
+8399632,Credit reporting,Credit reporting,0.9281
+7501463,Cards,Cards,0.6866
+7528022,Credit reporting,Credit reporting,0.9551
+7853019,Credit reporting,Cards,0.581
+8000090,Bank and transfers,Cards,0.3263
+7851711,Credit reporting,Credit reporting,0.9997
+8423639,Bank and transfers,Bank and transfers,0.8422
+8440158,Cards,Bank and transfers,0.6521
+8282988,Credit reporting,Credit reporting,0.9876
+7851319,Cards,Vehicle loan,0.336
+8213950,Credit reporting,Credit reporting,0.9976
+7624556,Student loan,Student loan,0.6388
+7843079,Bank and transfers,Bank and transfers,0.9606
+8249938,Credit reporting,Credit reporting,0.9972
+8224320,Credit reporting,Credit reporting,0.9851
+7549294,Credit reporting,Credit reporting,0.9369
+7704573,Vehicle loan,Credit reporting,0.3186
+7940451,Credit reporting,Credit reporting,0.9891
+8145707,Credit reporting,Credit reporting,0.978
+8145995,Credit reporting,Credit reporting,0.9392
+8643823,Credit reporting,Credit reporting,0.996
+8279919,Credit reporting,Credit reporting,0.9535
+8210703,Credit reporting,Credit reporting,0.8763
+8220741,Debt collection,Credit reporting,0.9605
+8472535,Credit reporting,Credit reporting,0.9878
+8533223,Vehicle loan,Credit reporting,0.4498
+8512746,Debt collection,Debt collection,0.8637
+7851414,Cards,Cards,0.8215
+8548011,Credit reporting,Credit reporting,0.9928
+7596530,Cards,Cards,0.8473
+8535315,Credit reporting,Credit reporting,0.9918
+7708565,Credit reporting,Credit reporting,0.9968
+8489354,Bank and transfers,Bank and transfers,0.3912
+7806352,Bank and transfers,Bank and transfers,0.9969
+8090916,Student loan,Student loan,0.9363
+8039745,Credit reporting,Credit reporting,0.9956
+8660433,Credit reporting,Credit reporting,0.4592
+8046126,Credit reporting,Student loan,0.6571
+8649998,Credit reporting,Credit reporting,0.997
+8603588,Debt collection,Credit reporting,0.9874
+7705940,Mortgage,Mortgage,0.3049
+7760175,Cards,Cards,0.8273
+7804241,Debt collection,Debt collection,0.7369
+7836148,Credit reporting,Credit reporting,0.9894
+8267205,Credit reporting,Credit reporting,0.996
+7647931,Cards,Cards,0.535
+8622299,Cards,Cards,0.944
+7960010,Bank and transfers,Bank and transfers,0.9918
+8339661,Credit reporting,Credit reporting,0.9984
+8621920,Debt collection,Debt collection,0.8538
+8654457,Credit reporting,Credit reporting,0.996
+8376778,Debt collection,Credit reporting,0.9414
+7664630,Bank and transfers,Bank and transfers,0.9133
+8361749,Debt collection,Mortgage,0.6988
+8015832,Credit reporting,Credit reporting,0.999
+8506801,Credit reporting,Credit reporting,0.8005
+8155855,Credit reporting,Credit reporting,0.9962
+7923187,Bank and transfers,Bank and transfers,0.41
+7499652,Credit reporting,Credit reporting,0.9992
+7865228,Bank and transfers,Bank and transfers,0.6552
+8344608,Credit reporting,Credit reporting,0.9893
+7769624,Credit reporting,Credit reporting,0.9955
+8517420,Mortgage,Mortgage,0.6356
+7800648,Debt collection,Debt collection,0.2763
+7560084,Bank and transfers,Bank and transfers,0.8775
+8154294,Credit reporting,Credit reporting,0.964
+7875404,Credit reporting,Credit reporting,0.7363
+8234991,Mortgage,Mortgage,0.6863
+8078732,Bank and transfers,Bank and transfers,0.9588
+8632670,Credit reporting,Credit reporting,0.9976
+7819458,Mortgage,Credit reporting,0.8008
+8541505,Credit reporting,Credit reporting,0.9966
+7509168,Credit reporting,Credit reporting,0.9759
+7821701,Credit reporting,Credit reporting,0.9995
+8652572,Bank and transfers,Bank and transfers,0.8482
+7753121,Credit reporting,Credit reporting,0.7519
+7728092,Credit reporting,Credit reporting,0.9962
+7713676,Credit reporting,Credit reporting,0.9994
+8497624,Debt collection,Debt collection,0.8461
+8182853,Bank and transfers,Bank and transfers,0.9506
+8357755,Credit reporting,Credit reporting,0.9979
+8165165,Credit reporting,Credit reporting,0.9684
+8606631,Student loan,Student loan,0.9804
+7629049,Credit reporting,Credit reporting,0.9973
+8104314,Cards,Cards,0.8288
+8290570,Credit reporting,Credit reporting,0.9798
+8200264,Mortgage,Mortgage,0.5353
+7522089,Credit reporting,Credit reporting,0.9775
+8225060,Credit reporting,Credit reporting,0.9883
+7972487,Bank and transfers,Bank and transfers,0.6173
+7515122,Credit reporting,Credit reporting,0.9996
+8327340,Credit reporting,Credit reporting,0.9994
+8605302,Credit reporting,Credit reporting,0.6136
+8032452,Bank and transfers,Bank and transfers,0.7839
+8020362,Credit reporting,Credit reporting,0.9979
+8116226,Credit reporting,Credit reporting,0.9631
+7795479,Credit reporting,Credit reporting,0.9914
+8656562,Credit reporting,Credit reporting,0.9946
+7705592,Credit reporting,Credit reporting,0.9793
+8416475,Credit reporting,Debt collection,0.5975
+7903119,Credit reporting,Credit reporting,0.9889
+8343443,Vehicle loan,Bank and transfers,0.6611
+8236171,Credit reporting,Credit reporting,0.825
+8565917,Student loan,Student loan,0.9411
+8368211,Credit reporting,Credit reporting,0.9933
+8515329,Credit reporting,Credit reporting,0.9945
+8500557,Debt collection,Debt collection,0.7617
+8619324,Credit reporting,Credit reporting,0.9869
+7939547,Credit reporting,Credit reporting,0.9945
+8263405,Mortgage,Mortgage,0.9142
+7507603,Credit reporting,Credit reporting,0.967
+7793442,Credit reporting,Credit reporting,0.9915
+7590046,Credit reporting,Credit reporting,0.9989
+8442145,Cards,Bank and transfers,0.5596
+8320802,Credit reporting,Credit reporting,0.9995
+8652710,Student loan,Student loan,0.9883
+8646615,Debt collection,Debt collection,0.9632
+7968982,Credit reporting,Credit reporting,0.9922
+7650922,Credit reporting,Credit reporting,0.9714
+7590205,Credit reporting,Credit reporting,0.9902
+8091891,Credit reporting,Credit reporting,0.9953
+7589105,Credit reporting,Credit reporting,0.9977
+8538831,Credit reporting,Cards,0.5473
+8094985,Credit reporting,Credit reporting,0.9981
+7989425,Credit reporting,Credit reporting,0.9952
+7607241,Credit reporting,Credit reporting,0.6667
+7636636,Credit reporting,Credit reporting,0.9902
+8392752,Credit reporting,Credit reporting,0.995
+7721102,Debt collection,Credit reporting,0.9697
+8629966,Credit reporting,Credit reporting,0.8429
+7657825,Credit reporting,Credit reporting,0.9444
+8009617,Credit reporting,Credit reporting,0.9968
+7748767,Student loan,Student loan,0.6474
+7523079,Mortgage,Mortgage,0.8442
+8592124,Student loan,Student loan,0.9718
+7529753,Credit reporting,Credit reporting,0.9992
+7883410,Credit reporting,Credit reporting,0.8794
+8523635,Credit reporting,Credit reporting,0.9978
+8609097,Cards,Cards,0.969
+7917344,Credit reporting,Credit reporting,0.9876
+7556566,Credit reporting,Credit reporting,0.9949
+8190491,Credit reporting,Credit reporting,0.9976
+7649450,Credit reporting,Credit reporting,0.9965
+8503394,Credit reporting,Credit reporting,0.6699
+8661182,Mortgage,Mortgage,0.9842
+7721604,Cards,Cards,0.6099
+8551721,Credit reporting,Credit reporting,0.9958
+8094596,Bank and transfers,Bank and transfers,0.8653
+7777357,Credit reporting,Credit reporting,0.9799
+7919730,Credit reporting,Credit reporting,0.9817
+7875925,Bank and transfers,Bank and transfers,0.95
+7583855,Credit reporting,Credit reporting,0.7663
+7518388,Bank and transfers,Bank and transfers,0.5644
+7480464,Other lending,Debt collection,0.7349
+8268286,Credit reporting,Credit reporting,0.9846
+7622065,Mortgage,Mortgage,0.5135
+8267161,Credit reporting,Credit reporting,0.9947
+8323533,Cards,Cards,0.6979
+7664002,Credit reporting,Credit reporting,0.901
+7604762,Credit reporting,Credit reporting,0.9963
+7968388,Mortgage,Mortgage,0.9524
+7601066,Credit reporting,Credit reporting,0.9863
+8264126,Credit reporting,Credit reporting,0.9995
+8284788,Cards,Credit reporting,0.3058
+8515228,Credit reporting,Credit reporting,0.9988
+8545309,Credit reporting,Credit reporting,0.9992
+8426598,Cards,Cards,0.9067
+8568091,Credit reporting,Credit reporting,0.9897
+8309140,Credit reporting,Credit reporting,0.9994
+7809892,Credit reporting,Credit reporting,0.8456
+7960917,Credit reporting,Credit reporting,0.7337
+7951840,Credit reporting,Credit reporting,0.9911
+7712053,Debt collection,Debt collection,0.8481
+7518252,Bank and transfers,Bank and transfers,0.9768
+8214080,Credit reporting,Credit reporting,0.9986
+8011215,Credit reporting,Credit reporting,0.6667
+7508383,Credit reporting,Debt collection,0.5623
+8426116,Credit reporting,Credit reporting,0.8274
+7493399,Credit reporting,Credit reporting,0.9984
+8375238,Credit reporting,Credit reporting,0.8725
+8130152,Credit reporting,Vehicle loan,0.4576
+7546903,Cards,Debt collection,0.8938
+8261865,Bank and transfers,Bank and transfers,0.5017
+7714454,Credit reporting,Credit reporting,0.997
+7481909,Credit reporting,Credit reporting,0.998
+8348513,Credit reporting,Credit reporting,0.986
+7903761,Credit reporting,Mortgage,0.6513
+8486757,Student loan,Credit reporting,0.4181
+7608996,Credit reporting,Credit reporting,0.9988
+7673373,Debt collection,Debt collection,0.9435
+7733433,Student loan,Student loan,0.7194
+7827017,Credit reporting,Bank and transfers,0.2994
+7907626,Bank and transfers,Cards,0.6327
+8637831,Credit reporting,Credit reporting,0.9691
+8327760,Credit reporting,Credit reporting,0.9986
+8123530,Mortgage,Mortgage,0.9396
+8545763,Bank and transfers,Bank and transfers,0.94
+7920479,Cards,Credit reporting,0.948
+8512795,Mortgage,Mortgage,0.8511
+8572216,Credit reporting,Credit reporting,0.9873
+7525055,Credit reporting,Credit reporting,0.9791
+7799801,Credit reporting,Credit reporting,0.9909
+8394228,Debt collection,Debt collection,0.4552
+7768855,Debt collection,Debt collection,0.9956
+8260566,Debt collection,Debt collection,0.7008
+7498186,Credit reporting,Credit reporting,0.9747
+8091447,Credit reporting,Credit reporting,0.9999
+8411192,Bank and transfers,Credit reporting,0.3479
+8550774,Debt collection,Cards,0.4857
+7481785,Credit reporting,Credit reporting,0.9993
+8523118,Bank and transfers,Bank and transfers,0.5876
+8114595,Credit reporting,Credit reporting,0.9892
+7958967,Mortgage,Credit reporting,0.3371
+7739983,Credit reporting,Credit reporting,0.958
+7501176,Credit reporting,Credit reporting,0.9997
+8563418,Credit reporting,Credit reporting,0.8107
+8126603,Credit reporting,Credit reporting,0.9828
+8534734,Credit reporting,Credit reporting,0.9609
+8519556,Credit reporting,Credit reporting,0.9297
+8299596,Credit reporting,Credit reporting,0.9893
+8576723,Debt collection,Credit reporting,0.4174
+8547982,Credit reporting,Credit reporting,0.9972
+7562708,Mortgage,Mortgage,0.8916
+8466430,Credit reporting,Credit reporting,0.9999
+7784170,Credit reporting,Credit reporting,0.9976
+7818529,Credit reporting,Credit reporting,0.9956
+7557414,Credit reporting,Credit reporting,0.9981
+7989187,Credit reporting,Credit reporting,0.9989
+8192535,Credit reporting,Credit reporting,0.6274
+7651220,Credit reporting,Credit reporting,0.9562
+7997979,Credit reporting,Credit reporting,0.99
+7782570,Credit reporting,Credit reporting,0.5103
+8335849,Credit reporting,Credit reporting,0.9868
+7549230,Credit reporting,Credit reporting,0.9758
+8229166,Credit reporting,Credit reporting,0.9988
+7983215,Credit reporting,Credit reporting,0.9781
+8422274,Debt collection,Debt collection,0.9322
+8433008,Cards,Cards,0.812
+7922214,Credit reporting,Credit reporting,0.997
+8158965,Credit reporting,Credit reporting,0.998
+7767333,Bank and transfers,Bank and transfers,0.9629
+8430847,Debt collection,Debt collection,0.9126
+7883155,Credit reporting,Credit reporting,0.9932
+7801177,Credit reporting,Credit reporting,0.9935
+7719161,Credit reporting,Credit reporting,0.9969
+7729588,Credit reporting,Credit reporting,0.9726
+7620213,Credit reporting,Credit reporting,0.9981
+8218778,Cards,Cards,0.93
+8580773,Credit reporting,Credit reporting,0.9978
+7837011,Cards,Cards,0.697
+8540669,Credit reporting,Credit reporting,0.9181
+7674071,Debt collection,Bank and transfers,0.7563
+7699998,Credit reporting,Credit reporting,0.6193
+8019430,Credit reporting,Credit reporting,0.7965
+7713284,Credit reporting,Credit reporting,0.8865
+8637977,Credit reporting,Credit reporting,0.9975
+7964865,Credit reporting,Credit reporting,0.995
+8626480,Credit reporting,Credit reporting,0.9984
+7796426,Credit reporting,Credit reporting,0.9974
+8197703,Bank and transfers,Bank and transfers,0.9917
+8084193,Debt collection,Debt collection,0.966
+8068637,Credit reporting,Credit reporting,0.5471
+8134025,Cards,Credit reporting,0.9351
+8177527,Cards,Cards,0.3712
+8438503,Debt collection,Debt collection,0.4971
+8593054,Credit reporting,Credit reporting,0.644
+8119960,Credit reporting,Credit reporting,0.9833
+8277128,Cards,Cards,0.4284
+8099666,Credit reporting,Credit reporting,0.9583
+8511162,Other lending,Credit reporting,0.4146
+7920010,Cards,Cards,0.9745
+8322705,Credit reporting,Credit reporting,0.9958
+8297923,Debt collection,Debt collection,0.9263
+7665663,Credit reporting,Credit reporting,0.9974
+7595099,Debt collection,Credit reporting,0.9021
+7971031,Vehicle loan,Bank and transfers,0.5005
+7962158,Credit reporting,Credit reporting,0.9996
+7934578,Credit reporting,Credit reporting,0.9619
+8156527,Credit reporting,Credit reporting,0.9973
+7805400,Bank and transfers,Bank and transfers,0.8712
+8056088,Credit reporting,Credit reporting,0.7429
+7974007,Credit reporting,Credit reporting,0.6514
+8419344,Credit reporting,Credit reporting,0.9972
+7967137,Credit reporting,Credit reporting,0.9586
+7832466,Credit reporting,Credit reporting,0.8295
+7867293,Credit reporting,Credit reporting,0.9903
+7931950,Debt collection,Credit reporting,0.4514
+8102167,Credit reporting,Credit reporting,0.9998
+7788962,Credit reporting,Credit reporting,0.9849
+7833680,Credit reporting,Credit reporting,0.9553
+8109816,Cards,Credit reporting,0.9943
+8579283,Credit reporting,Credit reporting,0.9831
+7942290,Credit reporting,Credit reporting,0.9966
+8514544,Debt collection,Debt collection,0.9542
+8015825,Credit reporting,Credit reporting,0.9962
+7551607,Cards,Bank and transfers,0.2978
+7769188,Student loan,Student loan,0.9528
+7950039,Cards,Cards,0.7925
+7658812,Bank and transfers,Bank and transfers,0.7456
+7894876,Credit reporting,Credit reporting,0.9992
+8211410,Cards,Cards,0.8625
+7999047,Credit reporting,Credit reporting,0.9987
+8264703,Bank and transfers,Bank and transfers,0.8017
+8220071,Cards,Credit reporting,0.4941
+8321157,Debt collection,Credit reporting,0.4956
+8637115,Mortgage,Credit reporting,0.5146
+8257992,Credit reporting,Credit reporting,0.9986
+7699903,Credit reporting,Credit reporting,0.9988
+7621368,Credit reporting,Credit reporting,0.9939
+8418688,Cards,Cards,0.6912
+8610493,Cards,Credit reporting,0.9863
+7918042,Credit reporting,Credit reporting,0.9976
+8464110,Credit reporting,Credit reporting,0.9974
+8116115,Credit reporting,Credit reporting,0.9998
+8097553,Credit reporting,Credit reporting,0.9954
+8085748,Mortgage,Credit reporting,0.8018
+7631380,Credit reporting,Credit reporting,0.9933
+8570709,Debt collection,Debt collection,0.696
+8424393,Credit reporting,Credit reporting,0.7516
+7806824,Credit reporting,Credit reporting,0.7233
+7983577,Credit reporting,Credit reporting,0.7936
+7826029,Vehicle loan,Vehicle loan,0.8569
+7741169,Cards,Cards,0.3661
+8609981,Bank and transfers,Bank and transfers,0.9417
+7763218,Credit reporting,Credit reporting,0.9603
+8296998,Mortgage,Mortgage,0.9253
+7843580,Credit reporting,Credit reporting,0.9894
+7820829,Credit reporting,Credit reporting,0.9013
+7553971,Credit reporting,Credit reporting,0.9905
+7761748,Bank and transfers,Bank and transfers,0.9176
+7524746,Credit reporting,Credit reporting,0.9968
+8043833,Credit reporting,Credit reporting,0.9985
+7704717,Credit reporting,Credit reporting,0.9693
+7795332,Bank and transfers,Bank and transfers,0.3693
+8648991,Debt collection,Debt collection,0.7909
+7988648,Credit reporting,Credit reporting,0.9976
+7491076,Credit reporting,Credit reporting,0.9989
+8207819,Credit reporting,Credit reporting,0.9959
+8206831,Bank and transfers,Bank and transfers,0.8124
+8618730,Credit reporting,Credit reporting,0.9326
+8556978,Debt collection,Credit reporting,0.7546
+8348485,Credit reporting,Credit reporting,0.9944
+8186487,Other lending,Other lending,0.2817
+7664768,Credit reporting,Credit reporting,0.977
+7776996,Credit reporting,Credit reporting,0.731
+8257824,Credit reporting,Credit reporting,0.9043
+8074510,Credit reporting,Credit reporting,0.9881
+8655123,Credit reporting,Credit reporting,0.9977
+8063769,Credit reporting,Credit reporting,0.9928
+7881463,Credit reporting,Credit reporting,0.9928
+8380035,Debt collection,Debt collection,0.6259
+7758716,Credit reporting,Credit reporting,0.9987
+8457506,Student loan,Credit reporting,0.3876
+7817239,Bank and transfers,Credit reporting,0.7285
+7624801,Credit reporting,Credit reporting,0.9985
+7590718,Credit reporting,Debt collection,0.5561
+8165087,Bank and transfers,Bank and transfers,0.9867
+7634293,Mortgage,Mortgage,0.511
+8240786,Credit reporting,Credit reporting,0.9868
+8560592,Debt collection,Debt collection,0.9212
+7576943,Bank and transfers,Cards,0.4384
+8106266,Debt collection,Debt collection,0.942
+7756502,Bank and transfers,Cards,0.4799
+8383765,Debt collection,Credit reporting,0.8373
+8455337,Credit reporting,Credit reporting,0.9985
+7739187,Debt collection,Credit reporting,0.9012
+8032501,Debt collection,Debt collection,0.9396
+8433081,Credit reporting,Credit reporting,0.8879
+8415848,Debt collection,Debt collection,0.6447
+8232829,Bank and transfers,Bank and transfers,0.9885
+8434910,Credit reporting,Credit reporting,0.9918
+7616303,Credit reporting,Credit reporting,0.9976
+8090638,Cards,Cards,0.8688
+8173403,Credit reporting,Credit reporting,0.9945
+7524409,Credit reporting,Credit reporting,0.9819
+7753345,Mortgage,Mortgage,0.6026
+8389786,Credit reporting,Credit reporting,0.9778
+7589639,Credit reporting,Credit reporting,0.9933
+7741241,Debt collection,Credit reporting,0.8276
+8622692,Credit reporting,Credit reporting,0.9518
+7661000,Cards,Cards,0.9804
+8170898,Debt collection,Debt collection,0.9434
+8206073,Credit reporting,Credit reporting,0.945
+7831359,Credit reporting,Credit reporting,0.9481
+8107533,Mortgage,Mortgage,0.7376
+7804805,Bank and transfers,Bank and transfers,0.9954
+7616657,Bank and transfers,Bank and transfers,0.643
+8628842,Credit reporting,Credit reporting,0.9918
+7670507,Credit reporting,Credit reporting,0.9996
+8213144,Credit reporting,Credit reporting,0.901
+8151422,Credit reporting,Credit reporting,0.9483
+8353712,Credit reporting,Credit reporting,0.8031
+8003585,Credit reporting,Credit reporting,0.9098
+8325622,Bank and transfers,Bank and transfers,0.7152
+7830849,Credit reporting,Credit reporting,0.9999
+7997388,Bank and transfers,Bank and transfers,0.2787
+7795803,Debt collection,Debt collection,0.7616
+8149919,Credit reporting,Credit reporting,0.9857
+7543733,Debt collection,Credit reporting,0.8212
+8364925,Credit reporting,Credit reporting,0.9983
+7649132,Credit reporting,Credit reporting,0.9995
+8086377,Credit reporting,Credit reporting,0.9594
+7662177,Debt collection,Debt collection,0.8128
+7965435,Debt collection,Credit reporting,0.8267
+7557121,Cards,Cards,0.8959
+7537803,Bank and transfers,Cards,0.5052
+8590076,Vehicle loan,Credit reporting,0.3292
+8661845,Credit reporting,Credit reporting,0.9371
+8429517,Debt collection,Credit reporting,0.5811
+8191093,Credit reporting,Credit reporting,0.9949
+7720671,Credit reporting,Credit reporting,0.9877
+8069706,Bank and transfers,Bank and transfers,0.9823
+7743310,Bank and transfers,Bank and transfers,0.9708
+7834109,Credit reporting,Credit reporting,0.8478
+8639291,Credit reporting,Vehicle loan,0.2745
+7930139,Credit reporting,Credit reporting,0.5259
+8607087,Debt collection,Debt collection,0.9603
+8474111,Cards,Cards,0.9624
+7563200,Credit reporting,Credit reporting,0.972
+7745171,Credit reporting,Credit reporting,0.9921
+7562789,Bank and transfers,Bank and transfers,0.7939
+8638484,Debt collection,Credit reporting,0.5222
+7920481,Credit reporting,Credit reporting,0.9703
+8604601,Bank and transfers,Bank and transfers,0.6253
+8486857,Credit reporting,Credit reporting,0.9966
+7690817,Credit reporting,Credit reporting,0.9849
+8040626,Bank and transfers,Bank and transfers,0.9892
+8174108,Credit reporting,Credit reporting,0.9809
+8460952,Bank and transfers,Bank and transfers,0.9902
+8577571,Credit reporting,Credit reporting,0.9981
+7941942,Credit reporting,Credit reporting,0.9996
+8073996,Debt collection,Debt collection,0.8598
+8383788,Credit reporting,Credit reporting,0.9918
+7774280,Credit reporting,Credit reporting,0.9889
+8499550,Debt collection,Debt collection,0.7236
+7757225,Debt collection,Debt collection,0.935
+8110981,Credit reporting,Credit reporting,0.9977
+8398852,Credit reporting,Credit reporting,0.857
+8236297,Debt collection,Credit reporting,0.8356
+7529037,Credit reporting,Credit reporting,0.7134
+7586704,Bank and transfers,Bank and transfers,0.9771
+8154991,Debt collection,Debt collection,0.5942
+8633265,Mortgage,Mortgage,0.9647
+7724019,Credit reporting,Credit reporting,0.9994
+7652142,Credit reporting,Credit reporting,0.9991
+8197871,Bank and transfers,Bank and transfers,0.564
+8304695,Credit reporting,Credit reporting,0.9883
+7619835,Credit reporting,Credit reporting,0.9979
+8114907,Cards,Cards,0.5484
+7804803,Debt collection,Debt collection,0.9602
+7873097,Cards,Bank and transfers,0.6246
+7699393,Debt collection,Credit reporting,0.6591
+8527564,Credit reporting,Credit reporting,0.9985
+7965210,Credit reporting,Credit reporting,0.992
+7697866,Credit reporting,Credit reporting,0.9928
+7872663,Cards,Credit reporting,0.8215
+8047481,Credit reporting,Credit reporting,0.8776
+7538448,Credit reporting,Debt collection,0.9138
+7571807,Credit reporting,Credit reporting,0.9977
+8522014,Credit reporting,Credit reporting,0.8032
+8207844,Bank and transfers,Bank and transfers,0.9938
+8386484,Credit reporting,Credit reporting,0.9997
+7668876,Vehicle loan,Vehicle loan,0.587
+7579714,Credit reporting,Credit reporting,0.9575
+8269545,Student loan,Student loan,0.9921
+7882830,Credit reporting,Credit reporting,0.4843
+7774507,Credit reporting,Credit reporting,0.996
+8399056,Student loan,Student loan,0.9968
+8016706,Credit reporting,Credit reporting,0.976
+8557994,Debt collection,Debt collection,0.9874
+7706549,Credit reporting,Credit reporting,0.9997
+7681944,Bank and transfers,Bank and transfers,0.7492
+8481974,Credit reporting,Credit reporting,0.9676
+7914041,Credit reporting,Credit reporting,0.9818
+8154103,Credit reporting,Credit reporting,0.9828
+7900084,Credit reporting,Credit reporting,0.998
+8015658,Credit reporting,Credit reporting,0.9016
+7998346,Credit reporting,Credit reporting,0.9339
+8093690,Credit reporting,Credit reporting,0.9982
+8489618,Cards,Cards,0.9525
+7622103,Credit reporting,Credit reporting,0.9996
+7811331,Credit reporting,Credit reporting,0.9988
+8606643,Debt collection,Credit reporting,0.7209
+7626497,Cards,Bank and transfers,0.3855
+7521893,Credit reporting,Credit reporting,0.9622
+8056687,Vehicle loan,Credit reporting,0.932
+7759249,Cards,Cards,0.467
+7901228,Mortgage,Mortgage,0.9605
+8528556,Credit reporting,Credit reporting,0.7462
+7762640,Bank and transfers,Bank and transfers,0.6499
+8618073,Credit reporting,Credit reporting,0.948
+8367974,Credit reporting,Credit reporting,0.8859
+7525829,Mortgage,Mortgage,0.7822
+7769918,Credit reporting,Debt collection,0.8487
+8096751,Credit reporting,Credit reporting,0.997
+7725727,Credit reporting,Credit reporting,0.9849
+8274430,Debt collection,Debt collection,0.9534
+8613261,Credit reporting,Credit reporting,0.998
+8313143,Credit reporting,Credit reporting,0.9165
+8054472,Bank and transfers,Bank and transfers,0.878
+7653499,Credit reporting,Credit reporting,0.9829
+8113964,Credit reporting,Credit reporting,0.9982
+7572780,Credit reporting,Credit reporting,0.9474
+7881685,Credit reporting,Credit reporting,0.9979
+7954986,Debt collection,Debt collection,0.9776
+8211763,Credit reporting,Credit reporting,0.9992
+8658386,Credit reporting,Credit reporting,0.9985
+8495281,Cards,Cards,0.9233
+7958686,Debt collection,Debt collection,0.6941
+8061220,Credit reporting,Credit reporting,0.9779
+7724741,Credit reporting,Debt collection,0.9662
+8423188,Other lending,Cards,0.3157
+7900424,Debt collection,Credit reporting,0.9701
+7831534,Credit reporting,Cards,0.7718
+8474673,Credit reporting,Credit reporting,0.9239
+7787536,Cards,Cards,0.8917
+8221279,Credit reporting,Credit reporting,0.9408
+7491596,Debt collection,Credit reporting,0.8921
+7650201,Credit reporting,Credit reporting,0.9947
+7725953,Credit reporting,Credit reporting,0.9773
+7706710,Credit reporting,Credit reporting,0.9923
+7492840,Credit reporting,Credit reporting,0.992
+8571778,Credit reporting,Credit reporting,0.8506
+7723445,Credit reporting,Credit reporting,0.9978
+8228151,Credit reporting,Credit reporting,0.9925
+7597273,Credit reporting,Credit reporting,0.9964
+7745257,Cards,Cards,0.8407
+8426965,Credit reporting,Credit reporting,0.9926
+8119022,Debt collection,Debt collection,0.4978
+7898176,Credit reporting,Credit reporting,0.878
+8022669,Bank and transfers,Bank and transfers,0.9324
+7977729,Credit reporting,Credit reporting,0.9985
+7517073,Credit reporting,Credit reporting,0.9722
+8166466,Credit reporting,Credit reporting,0.8984
+8201221,Credit reporting,Credit reporting,0.9889
+8183276,Credit reporting,Credit reporting,0.6994
+8603216,Debt collection,Debt collection,0.9794
+8442963,Credit reporting,Credit reporting,0.99
+8243248,Cards,Cards,0.7396
+7947918,Bank and transfers,Bank and transfers,0.7142
+8426575,Credit reporting,Credit reporting,0.9405
+8016744,Debt collection,Debt collection,0.7192
+8246905,Credit reporting,Credit reporting,0.9636
+7530564,Credit reporting,Credit reporting,0.9996
+7727185,Credit reporting,Credit reporting,0.9942
+8522680,Credit reporting,Credit reporting,0.8388
+8107589,Credit reporting,Credit reporting,0.9751
+7564914,Credit reporting,Credit reporting,0.9965
+7696302,Bank and transfers,Bank and transfers,0.9974
+8299450,Credit reporting,Credit reporting,0.9994
+7921233,Credit reporting,Credit reporting,0.844
+8165675,Credit reporting,Credit reporting,0.9893
+8424573,Cards,Cards,0.8457
+7713133,Vehicle loan,Other lending,0.2679
+8410862,Bank and transfers,Bank and transfers,0.5033
+7910736,Credit reporting,Credit reporting,0.9851
+7560970,Credit reporting,Credit reporting,0.9564
+7611270,Bank and transfers,Bank and transfers,0.9338
+7770959,Credit reporting,Credit reporting,0.7878
+8112030,Bank and transfers,Bank and transfers,0.9821
+8536495,Debt collection,Credit reporting,0.8407
+8618392,Credit reporting,Credit reporting,0.9999
+8035986,Bank and transfers,Credit reporting,0.4459
+7882876,Vehicle loan,Credit reporting,0.4504
+7876089,Credit reporting,Credit reporting,0.9784
+7665671,Credit reporting,Credit reporting,0.9995
+7912467,Cards,Cards,0.5626
+8497898,Bank and transfers,Bank and transfers,0.8766
+8030421,Debt collection,Debt collection,0.7015
+8368332,Credit reporting,Credit reporting,0.9817
+7726844,Cards,Bank and transfers,0.6287
+8359271,Credit reporting,Credit reporting,0.7624
+7857132,Debt collection,Credit reporting,0.5903
+7532190,Credit reporting,Credit reporting,0.9855
+8517686,Credit reporting,Credit reporting,0.9088
+8138002,Student loan,Student loan,0.224
+8011229,Bank and transfers,Bank and transfers,0.9643
+7687983,Credit reporting,Credit reporting,0.9919
+8627363,Credit reporting,Credit reporting,0.9251
+8458685,Vehicle loan,Vehicle loan,0.5139
+8010751,Credit reporting,Credit reporting,0.9899
+7839222,Credit reporting,Credit reporting,0.9497
+8293564,Mortgage,Mortgage,0.6842
+8172080,Credit reporting,Credit reporting,0.9947
+7549606,Debt collection,Debt collection,0.6544
+7830517,Credit reporting,Credit reporting,0.851
+7746171,Credit reporting,Credit reporting,0.9035
+7734949,Credit reporting,Credit reporting,0.8554
+8242436,Bank and transfers,Bank and transfers,0.8682
+7895905,Credit reporting,Credit reporting,0.9902
+7831860,Cards,Cards,0.6966
+7901152,Credit reporting,Credit reporting,0.827
+7664062,Credit reporting,Credit reporting,0.9312
+7676215,Credit reporting,Credit reporting,0.9957
+7706019,Cards,Debt collection,0.3198
+8605035,Credit reporting,Credit reporting,0.9984
+8581555,Credit reporting,Credit reporting,0.9783
+8654187,Mortgage,Mortgage,0.9161
+7563511,Mortgage,Mortgage,0.7368
+7832385,Credit reporting,Credit reporting,0.9773
+7963058,Credit reporting,Credit reporting,0.8462
+7860771,Credit reporting,Credit reporting,0.9983
+7636075,Bank and transfers,Bank and transfers,0.5345
+8301087,Debt collection,Debt collection,0.9851
+8040615,Credit reporting,Credit reporting,0.9988
+8342208,Credit reporting,Credit reporting,0.4374
+7602770,Credit reporting,Credit reporting,0.9622
+7730731,Credit reporting,Credit reporting,0.9161
+7510445,Debt collection,Debt collection,0.8292
+8599096,Credit reporting,Credit reporting,0.9953
+7575816,Credit reporting,Credit reporting,0.9895
+7649714,Credit reporting,Credit reporting,0.9993
+8659581,Other lending,Other lending,0.564
+7517053,Debt collection,Debt collection,0.8419
+7902708,Credit reporting,Credit reporting,0.9451
+8188940,Credit reporting,Debt collection,0.493
+7956892,Debt collection,Cards,0.3753
+7677571,Credit reporting,Credit reporting,0.4685
+7621850,Cards,Cards,0.6949
+8016689,Debt collection,Debt collection,0.6101
+7905825,Debt collection,Credit reporting,0.8089
+8208115,Debt collection,Credit reporting,0.4738
+7857263,Credit reporting,Credit reporting,0.8594
+7818536,Bank and transfers,Bank and transfers,0.8694
+7539035,Credit reporting,Credit reporting,0.615
+8264152,Bank and transfers,Cards,0.5378
+7983341,Credit reporting,Credit reporting,0.9829
+7603542,Credit reporting,Credit reporting,0.9193
+7649481,Bank and transfers,Bank and transfers,0.346
+7555492,Credit reporting,Credit reporting,0.9987
+7523495,Student loan,Student loan,0.7853
+8366976,Credit reporting,Credit reporting,0.5033
+8417053,Credit reporting,Debt collection,0.7363
+7509102,Credit reporting,Credit reporting,0.996
+8633502,Credit reporting,Credit reporting,0.9981
+8111094,Credit reporting,Credit reporting,0.8937
+8091268,Debt collection,Debt collection,0.7055
+7692628,Cards,Cards,0.6006
+8413633,Bank and transfers,Bank and transfers,0.9351
+8292583,Credit reporting,Credit reporting,0.9979
+7757473,Credit reporting,Credit reporting,0.9096
+8151265,Credit reporting,Credit reporting,0.9745
+7523689,Credit reporting,Credit reporting,0.9911
+8376381,Credit reporting,Credit reporting,0.9791
+8661328,Credit reporting,Credit reporting,0.9994
+8343600,Credit reporting,Credit reporting,0.9984
+7552388,Student loan,Credit reporting,0.9439
+8200044,Credit reporting,Credit reporting,0.9984
+8052797,Cards,Credit reporting,0.4143
+7995810,Credit reporting,Credit reporting,0.9726
+7639192,Credit reporting,Credit reporting,0.9982
+8182244,Cards,Cards,0.9976
+7767258,Credit reporting,Debt collection,0.9313
+8034656,Credit reporting,Credit reporting,0.9133
+7712803,Credit reporting,Credit reporting,0.9983
+8094049,Bank and transfers,Bank and transfers,0.9937
+7661459,Cards,Cards,0.978
+8129280,Cards,Cards,0.9878
+8516624,Mortgage,Mortgage,0.9426
+8455929,Credit reporting,Credit reporting,0.9482
+8593665,Credit reporting,Credit reporting,0.9991
+8418203,Credit reporting,Credit reporting,0.9175
+7524725,Credit reporting,Credit reporting,0.968
+7976278,Credit reporting,Credit reporting,0.9272
+7850782,Credit reporting,Credit reporting,0.9751
+8618974,Bank and transfers,Bank and transfers,0.815
+7725853,Credit reporting,Credit reporting,0.9966
+8505050,Credit reporting,Credit reporting,0.9851
+8085343,Credit reporting,Credit reporting,0.9997
+8546785,Credit reporting,Credit reporting,0.909
+8002988,Mortgage,Mortgage,0.7545
+7488538,Credit reporting,Credit reporting,0.9982
+8248412,Cards,Cards,0.9754
+7814934,Credit reporting,Credit reporting,0.9966
+8330938,Other lending,Credit reporting,0.3863
+8274958,Vehicle loan,Vehicle loan,0.8079
+7747828,Credit reporting,Credit reporting,0.9604
+8429103,Bank and transfers,Bank and transfers,0.9755
+8069935,Credit reporting,Credit reporting,0.9997
+7582969,Cards,Cards,0.8898
+8023146,Credit reporting,Credit reporting,0.963
+8300472,Bank and transfers,Bank and transfers,0.9849
+7934853,Credit reporting,Credit reporting,0.9942
+8605471,Credit reporting,Credit reporting,0.9972
+7490727,Credit reporting,Credit reporting,0.9968
+7499835,Credit reporting,Credit reporting,0.976
+8558989,Cards,Cards,0.3686
+8664903,Credit reporting,Credit reporting,0.9469
+8554070,Credit reporting,Credit reporting,0.9989
+7920118,Debt collection,Debt collection,0.7955
+8164012,Credit reporting,Credit reporting,0.9876
+8247262,Credit reporting,Credit reporting,0.5913
+7537369,Credit reporting,Credit reporting,0.9991
+8298547,Mortgage,Mortgage,0.9413
+7611700,Credit reporting,Credit reporting,0.9101
+8664529,Credit reporting,Credit reporting,0.9781
+8370765,Credit reporting,Credit reporting,0.9804
+8643911,Debt collection,Debt collection,0.9447
+8336650,Credit reporting,Credit reporting,0.702
+7581164,Credit reporting,Credit reporting,0.9997
+7613053,Credit reporting,Credit reporting,0.9939
+8637183,Credit reporting,Credit reporting,0.9958
+7719446,Bank and transfers,Bank and transfers,0.7155
+8523839,Debt collection,Credit reporting,0.8169
+8457631,Student loan,Student loan,0.5142
+8239591,Credit reporting,Credit reporting,0.7004
+8410541,Debt collection,Debt collection,0.7046
+7968200,Credit reporting,Credit reporting,0.7111
+7937160,Cards,Cards,0.8562
+8536975,Credit reporting,Debt collection,0.8749
+7676100,Credit reporting,Credit reporting,0.998
+7660659,Credit reporting,Credit reporting,0.9943
+7880707,Mortgage,Mortgage,0.8865
+8062867,Credit reporting,Credit reporting,0.9997
+7651609,Other lending,Debt collection,0.6021
+7517102,Bank and transfers,Bank and transfers,0.4171
+8588217,Credit reporting,Credit reporting,0.9465
+8547412,Credit reporting,Credit reporting,0.9927
+7821997,Credit reporting,Credit reporting,0.9825
+7666105,Credit reporting,Credit reporting,0.9993
+8516044,Cards,Cards,0.5564
+8183947,Bank and transfers,Bank and transfers,0.4983
+7823039,Credit reporting,Credit reporting,0.9849
+7896256,Debt collection,Debt collection,0.5685
+7899596,Cards,Credit reporting,0.2774
+8181014,Credit reporting,Credit reporting,0.9825
+7767995,Credit reporting,Credit reporting,0.9121
+8377235,Credit reporting,Credit reporting,0.9713
+8265961,Bank and transfers,Credit reporting,0.6777
+8393905,Bank and transfers,Bank and transfers,0.9041
+7672094,Credit reporting,Credit reporting,0.9731
+8051763,Credit reporting,Credit reporting,0.859
+7771798,Credit reporting,Credit reporting,0.992
+8618807,Cards,Cards,0.943
+8186565,Debt collection,Credit reporting,0.6827
+7844725,Credit reporting,Credit reporting,0.8083
+8425335,Bank and transfers,Bank and transfers,0.9346
+7895113,Credit reporting,Credit reporting,0.9998
+8496440,Credit reporting,Credit reporting,0.9989
+8574077,Mortgage,Mortgage,0.8348
+7546943,Credit reporting,Credit reporting,0.9925
+7744340,Bank and transfers,Bank and transfers,0.9845
+7610619,Credit reporting,Credit reporting,0.9817
+7664250,Debt collection,Debt collection,0.5858
+8631069,Credit reporting,Credit reporting,0.9896
+8035795,Debt collection,Debt collection,0.6788
+8177453,Debt collection,Debt collection,0.4928
+7748093,Credit reporting,Credit reporting,0.9974
+8283746,Credit reporting,Credit reporting,0.9977
+7545433,Credit reporting,Credit reporting,0.8091
+7511262,Cards,Cards,0.8493
+7901652,Credit reporting,Credit reporting,1.0
+8230809,Credit reporting,Credit reporting,0.9917
+8589492,Credit reporting,Credit reporting,0.9971
+8367283,Credit reporting,Credit reporting,0.9992
+7821562,Credit reporting,Credit reporting,0.9998
+7928881,Bank and transfers,Bank and transfers,0.981
+8613166,Credit reporting,Credit reporting,0.9627
+7761340,Credit reporting,Credit reporting,0.9588
+7654851,Credit reporting,Credit reporting,0.9954
+8568114,Debt collection,Credit reporting,0.6621
+8262667,Credit reporting,Credit reporting,0.9997
+7802506,Debt collection,Credit reporting,0.9945
+8570623,Credit reporting,Credit reporting,0.9662
+8315594,Mortgage,Mortgage,0.5959
+7616643,Bank and transfers,Bank and transfers,0.8026
+7495223,Credit reporting,Credit reporting,0.9793
+8345211,Mortgage,Mortgage,0.4735
+7990100,Credit reporting,Credit reporting,0.97
+7900212,Credit reporting,Credit reporting,0.984
+8657350,Credit reporting,Credit reporting,0.9613
+8218824,Credit reporting,Credit reporting,0.9676
+7659159,Credit reporting,Credit reporting,0.9986
+8620893,Credit reporting,Vehicle loan,0.9547
+8066995,Bank and transfers,Bank and transfers,0.941
+8452097,Credit reporting,Credit reporting,0.9968
+8106185,Debt collection,Debt collection,0.7436
+7601932,Credit reporting,Credit reporting,0.9892
+8075091,Cards,Cards,0.9714
+8223418,Bank and transfers,Credit reporting,0.4535
+7637297,Credit reporting,Credit reporting,0.9979
+8489730,Credit reporting,Credit reporting,0.9276
+8396339,Credit reporting,Credit reporting,0.9992
+8222754,Credit reporting,Credit reporting,0.9939
+7760344,Credit reporting,Credit reporting,0.7198
+7883781,Credit reporting,Credit reporting,0.9568
+7855289,Cards,Cards,0.8183
+8314997,Credit reporting,Credit reporting,0.9986
+7846122,Credit reporting,Credit reporting,0.8989
+7852992,Credit reporting,Credit reporting,0.9855
+8154100,Credit reporting,Credit reporting,0.9999
+8629430,Credit reporting,Credit reporting,0.916
+7677684,Credit reporting,Credit reporting,0.996
+7679800,Credit reporting,Credit reporting,0.9955
+8007189,Bank and transfers,Credit reporting,0.4554
+7948915,Credit reporting,Credit reporting,0.9133
+8660468,Credit reporting,Credit reporting,0.9868
+7975639,Credit reporting,Credit reporting,0.986
+7851332,Mortgage,Mortgage,0.317
+8428946,Credit reporting,Credit reporting,0.9934
+8021421,Vehicle loan,Vehicle loan,0.6677
+7691136,Cards,Cards,0.7854
+8594975,Credit reporting,Credit reporting,0.9971
+7508676,Credit reporting,Credit reporting,0.9973
+7625980,Credit reporting,Credit reporting,0.998
+7942492,Bank and transfers,Bank and transfers,0.921
+8460225,Credit reporting,Credit reporting,0.9146
+7782141,Bank and transfers,Bank and transfers,0.8117
+8607005,Credit reporting,Credit reporting,0.9561
+7855023,Credit reporting,Credit reporting,0.9585
+7589291,Credit reporting,Credit reporting,0.9885
+7595470,Credit reporting,Credit reporting,0.9784
+7619904,Credit reporting,Credit reporting,0.9798
+8197781,Cards,Cards,0.5939
+7701852,Cards,Cards,0.9679
+7875573,Credit reporting,Credit reporting,0.9884
+8612334,Credit reporting,Credit reporting,0.9845
+8026536,Credit reporting,Credit reporting,0.9981
+7860944,Credit reporting,Credit reporting,0.9998
+8155272,Cards,Cards,0.8325
+7776047,Bank and transfers,Cards,0.8289
+8522207,Credit reporting,Credit reporting,0.9848
+8045058,Credit reporting,Credit reporting,0.9968
+8039864,Debt collection,Debt collection,0.6337
+8528727,Credit reporting,Credit reporting,0.9991
+8580573,Credit reporting,Credit reporting,0.9064
+8200583,Student loan,Student loan,0.8102
+7802658,Credit reporting,Credit reporting,0.9765
+7922147,Credit reporting,Credit reporting,0.9756
+8530065,Debt collection,Debt collection,0.9141
+7601708,Credit reporting,Credit reporting,0.9186
+7889822,Credit reporting,Credit reporting,0.996
+7494080,Credit reporting,Credit reporting,0.9964
+8468875,Student loan,Student loan,0.9474
+8289126,Credit reporting,Credit reporting,0.9982
+8209466,Cards,Cards,0.9902
+7941404,Bank and transfers,Cards,0.491
+7747910,Credit reporting,Credit reporting,0.9751
+7655109,Credit reporting,Credit reporting,0.999
+7773282,Credit reporting,Credit reporting,0.9848
+7813374,Credit reporting,Credit reporting,0.7544
+7748798,Credit reporting,Credit reporting,0.838
+8540229,Cards,Cards,0.9816
+8523675,Credit reporting,Credit reporting,0.999
+8225775,Mortgage,Mortgage,0.4202
+8408928,Credit reporting,Credit reporting,0.9816
+8177181,Other lending,Credit reporting,0.5727
+7703946,Bank and transfers,Bank and transfers,0.9816
+8094425,Credit reporting,Credit reporting,0.5265
+7509249,Credit reporting,Bank and transfers,0.3694
+7935364,Cards,Bank and transfers,0.7614
+8034259,Other lending,Bank and transfers,0.4977
+7751343,Student loan,Student loan,0.5422
+7816979,Cards,Cards,0.9404
+8462731,Credit reporting,Credit reporting,0.9646
+8471528,Credit reporting,Credit reporting,0.9847
+8355806,Credit reporting,Credit reporting,0.9705
+8442271,Bank and transfers,Bank and transfers,0.8785
+8516365,Credit reporting,Credit reporting,0.989
+7793324,Credit reporting,Credit reporting,0.9964
+7794947,Credit reporting,Credit reporting,0.9966
+7865555,Bank and transfers,Bank and transfers,0.8382
+7522318,Debt collection,Debt collection,0.8029
+8484380,Credit reporting,Credit reporting,0.6341
+8189661,Bank and transfers,Bank and transfers,0.7381
+7631616,Credit reporting,Credit reporting,0.9915
+8267279,Cards,Cards,0.9397
+7772445,Credit reporting,Credit reporting,0.9897
+8497324,Credit reporting,Credit reporting,0.9951
+8431775,Bank and transfers,Bank and transfers,0.3707
+7810745,Cards,Cards,0.818
+7548599,Credit reporting,Credit reporting,0.9962
+7860501,Cards,Cards,0.8705
+8255522,Mortgage,Mortgage,0.622
+8403114,Student loan,Student loan,0.9967
+7979724,Credit reporting,Credit reporting,0.9999
+8420482,Credit reporting,Credit reporting,0.9972
+8598097,Credit reporting,Credit reporting,0.9567
+7598838,Credit reporting,Credit reporting,0.867
+8164828,Credit reporting,Credit reporting,0.9972
+8125602,Credit reporting,Credit reporting,0.9815
+7609839,Cards,Cards,0.8673
+8608342,Credit reporting,Credit reporting,0.9355
+7747229,Credit reporting,Credit reporting,0.999
+7975007,Cards,Bank and transfers,0.4263
+8256754,Credit reporting,Credit reporting,0.9951
+7644164,Bank and transfers,Bank and transfers,0.8764
+7645963,Debt collection,Debt collection,0.5696
+7639200,Credit reporting,Credit reporting,0.9398
+8401695,Credit reporting,Credit reporting,0.9221
+7506299,Cards,Cards,0.9398
+7534242,Credit reporting,Credit reporting,0.9997
+8134653,Credit reporting,Credit reporting,0.994
+7814766,Credit reporting,Credit reporting,0.9719
+8178274,Bank and transfers,Bank and transfers,0.9885
+7654181,Bank and transfers,Bank and transfers,0.7412
+8348322,Credit reporting,Credit reporting,0.8254
+7898078,Debt collection,Debt collection,0.9689
+8474369,Credit reporting,Credit reporting,0.9191
+8157219,Credit reporting,Credit reporting,0.9415
+7556138,Bank and transfers,Bank and transfers,0.6548
+8027647,Bank and transfers,Bank and transfers,0.9822
+8374729,Credit reporting,Credit reporting,1.0
+8196840,Credit reporting,Credit reporting,0.9962
+7513038,Credit reporting,Credit reporting,0.8682
+8286507,Mortgage,Mortgage,0.6981
+7845491,Bank and transfers,Bank and transfers,0.7984
+8062149,Credit reporting,Debt collection,0.3039
+8236031,Credit reporting,Credit reporting,0.9794
+8261761,Mortgage,Credit reporting,0.6761
+7892186,Credit reporting,Credit reporting,0.3703
+8639463,Credit reporting,Debt collection,0.5578
+8070802,Debt collection,Debt collection,0.6819
+8538023,Bank and transfers,Bank and transfers,0.9854
+8318346,Cards,Cards,0.7329
+7954066,Cards,Cards,0.9198
+7832022,Credit reporting,Credit reporting,0.999
+7562011,Credit reporting,Credit reporting,0.9953
+7937527,Credit reporting,Credit reporting,0.9198
+8157638,Credit reporting,Credit reporting,0.9047
+8099086,Credit reporting,Credit reporting,0.9984
+8270650,Credit reporting,Credit reporting,0.9892
+7744565,Credit reporting,Credit reporting,0.4185
+8587058,Credit reporting,Credit reporting,0.9932
+8047751,Credit reporting,Credit reporting,0.9953
+7515434,Mortgage,Credit reporting,0.8565
+8277715,Credit reporting,Credit reporting,0.999
+7564774,Credit reporting,Credit reporting,0.9985
+8523892,Credit reporting,Credit reporting,0.9997
+8624059,Other lending,Other lending,0.2413
+7960692,Bank and transfers,Bank and transfers,0.455
+7588922,Credit reporting,Credit reporting,0.6548
+8081491,Mortgage,Mortgage,0.982
+7608314,Credit reporting,Credit reporting,0.9969
+8402092,Credit reporting,Credit reporting,0.9688
+7555309,Bank and transfers,Bank and transfers,0.7802
+8336978,Credit reporting,Credit reporting,0.9895
+8188442,Credit reporting,Credit reporting,0.9582
+7920738,Credit reporting,Credit reporting,0.9759
+7898278,Credit reporting,Credit reporting,0.9645
+7600923,Credit reporting,Credit reporting,0.9604
+8078575,Debt collection,Debt collection,0.9682
+7990298,Credit reporting,Credit reporting,0.9977
+7521085,Cards,Bank and transfers,0.5069
+7956079,Debt collection,Credit reporting,0.5018
+8239680,Credit reporting,Credit reporting,0.9967
+7718505,Credit reporting,Credit reporting,0.9977
+7973189,Bank and transfers,Bank and transfers,0.8446
+7496933,Credit reporting,Credit reporting,0.9997
+7808862,Bank and transfers,Bank and transfers,0.9897
+8380969,Credit reporting,Credit reporting,0.9905
+7727259,Credit reporting,Credit reporting,0.9966
+8482553,Credit reporting,Credit reporting,0.7351
+8214454,Credit reporting,Debt collection,0.8371
+8545723,Credit reporting,Credit reporting,0.7185
+8543184,Credit reporting,Credit reporting,0.9995
+7509375,Credit reporting,Credit reporting,0.9926
+7983582,Credit reporting,Credit reporting,0.9876
+7868555,Bank and transfers,Bank and transfers,0.9945
+8525498,Bank and transfers,Bank and transfers,0.9569
+8486706,Bank and transfers,Bank and transfers,0.7884
+8419612,Credit reporting,Credit reporting,0.9929
+8503687,Bank and transfers,Bank and transfers,0.7524
+8299487,Other lending,Other lending,0.268
+8574150,Credit reporting,Credit reporting,0.7333
+8386407,Credit reporting,Credit reporting,0.8613
+7545511,Credit reporting,Credit reporting,0.9997
+7543587,Credit reporting,Credit reporting,0.931
+8048630,Student loan,Student loan,0.4571
+7633335,Credit reporting,Credit reporting,0.7309
+8625701,Credit reporting,Credit reporting,0.9925
+8374127,Debt collection,Debt collection,0.6084
+8627153,Credit reporting,Debt collection,0.9109
+7664414,Bank and transfers,Bank and transfers,0.9502
+7685766,Credit reporting,Credit reporting,0.9992
+8589821,Cards,Cards,0.4462
+8636934,Credit reporting,Credit reporting,0.9988
+7830893,Credit reporting,Credit reporting,0.996
+7622048,Credit reporting,Credit reporting,0.9997
+7810145,Credit reporting,Credit reporting,0.9236
+7555076,Debt collection,Debt collection,0.3141
+8192795,Credit reporting,Credit reporting,0.7549
+8189031,Bank and transfers,Bank and transfers,0.5793
+8462319,Credit reporting,Credit reporting,0.9164
+7654062,Credit reporting,Credit reporting,0.9933
+7980776,Credit reporting,Credit reporting,0.7913
+8621314,Credit reporting,Credit reporting,0.9979
+8055853,Credit reporting,Credit reporting,0.998
+8516176,Credit reporting,Credit reporting,0.9946
+8661686,Credit reporting,Credit reporting,0.9954
+8010780,Mortgage,Cards,0.4266
+8468421,Credit reporting,Credit reporting,0.9829
+7626707,Cards,Cards,0.8518
+8107994,Credit reporting,Credit reporting,0.9918
+8593401,Credit reporting,Credit reporting,0.9937
+8395023,Credit reporting,Credit reporting,0.9659
+7629017,Debt collection,Debt collection,0.8156
+8158278,Credit reporting,Credit reporting,0.5062
+7649726,Credit reporting,Credit reporting,0.5479
+7557537,Credit reporting,Credit reporting,0.847
+8543165,Credit reporting,Credit reporting,0.9984
+8114785,Credit reporting,Credit reporting,0.841
+8292873,Bank and transfers,Credit reporting,0.7406
+7905042,Credit reporting,Credit reporting,0.9879
+8280485,Credit reporting,Credit reporting,0.9987
+8210146,Credit reporting,Credit reporting,0.9785
+7956607,Credit reporting,Credit reporting,0.9935
+8396022,Credit reporting,Credit reporting,0.6922
+8101267,Credit reporting,Credit reporting,0.9997
+8065336,Credit reporting,Credit reporting,0.9612
+8032810,Credit reporting,Credit reporting,0.9938
+7574714,Credit reporting,Credit reporting,0.9987
+7579397,Credit reporting,Debt collection,0.4714
+7801340,Credit reporting,Credit reporting,0.9891
+7764409,Credit reporting,Credit reporting,0.7031
+7640364,Credit reporting,Credit reporting,0.9835
+7942952,Bank and transfers,Bank and transfers,0.5409
+8374327,Credit reporting,Credit reporting,0.9944
+8461992,Cards,Cards,0.9681
+7961051,Student loan,Student loan,0.6737
+7654500,Credit reporting,Credit reporting,0.9997
+8375866,Credit reporting,Credit reporting,0.9964
+8424795,Credit reporting,Credit reporting,0.9801
+7540021,Credit reporting,Credit reporting,0.9574
+8253112,Bank and transfers,Bank and transfers,0.3807
+8370462,Credit reporting,Credit reporting,0.9653
+7500754,Credit reporting,Credit reporting,0.9902
+7582570,Credit reporting,Credit reporting,0.9997
+8557991,Debt collection,Debt collection,0.9946
+8365929,Credit reporting,Vehicle loan,0.2947
+8322012,Credit reporting,Credit reporting,0.6083
+8005926,Cards,Cards,0.6916
+7989416,Cards,Bank and transfers,0.447
+8440554,Mortgage,Credit reporting,0.4892
+8604164,Student loan,Student loan,0.9705
+7531225,Credit reporting,Credit reporting,0.9921
+8183667,Vehicle loan,Debt collection,0.5796
+8386483,Credit reporting,Credit reporting,0.9922
+8619799,Credit reporting,Credit reporting,0.9688
+8038110,Credit reporting,Credit reporting,0.9815
+8624932,Credit reporting,Credit reporting,0.9846
+8035356,Vehicle loan,Vehicle loan,0.3953
+8357349,Debt collection,Credit reporting,0.8224
+8328673,Cards,Cards,0.9536
+8545532,Credit reporting,Credit reporting,0.9943
+8115055,Credit reporting,Credit reporting,0.9824
+7816944,Cards,Cards,0.7114
+7945932,Credit reporting,Credit reporting,0.9984
+8008313,Credit reporting,Credit reporting,0.8556
+8406217,Credit reporting,Credit reporting,0.98
+8232984,Credit reporting,Cards,0.8735
+8445758,Credit reporting,Debt collection,0.9722
+7658483,Credit reporting,Credit reporting,0.9981
+7541787,Debt collection,Credit reporting,0.8812
+7654041,Credit reporting,Credit reporting,0.9403
+8131205,Bank and transfers,Bank and transfers,0.9304
+8043117,Credit reporting,Credit reporting,0.9916
+8195829,Bank and transfers,Bank and transfers,0.9329
+8324914,Credit reporting,Credit reporting,0.9995
+8523520,Mortgage,Mortgage,0.9884
+8590697,Credit reporting,Credit reporting,0.9919
+8561281,Cards,Credit reporting,0.9771
+7885322,Debt collection,Debt collection,0.7509
+7540063,Student loan,Student loan,0.9538
+8650721,Mortgage,Mortgage,0.3159
+7932210,Student loan,Student loan,0.6803
+8498852,Debt collection,Debt collection,0.9849
+8547688,Credit reporting,Credit reporting,0.9589
+7670943,Credit reporting,Credit reporting,0.9994
+7762321,Credit reporting,Credit reporting,0.694
+7862688,Debt collection,Debt collection,0.6677
+8092465,Credit reporting,Credit reporting,0.9983
+7592807,Credit reporting,Credit reporting,0.7196
+8127920,Credit reporting,Credit reporting,0.9959
+8366489,Debt collection,Credit reporting,0.7138
+8649236,Credit reporting,Credit reporting,0.9474
+8028571,Cards,Bank and transfers,0.4976
+8354026,Credit reporting,Credit reporting,0.9992
+8093496,Credit reporting,Credit reporting,0.8213
+8258244,Credit reporting,Credit reporting,0.9798
+7710882,Bank and transfers,Bank and transfers,0.8413
+8079199,Credit reporting,Credit reporting,0.9935
+8079059,Bank and transfers,Bank and transfers,0.9071
+8165860,Debt collection,Debt collection,0.5529
+7597220,Credit reporting,Credit reporting,1.0
+8099823,Student loan,Student loan,0.8184
+8168420,Credit reporting,Credit reporting,0.7037
+7844749,Credit reporting,Credit reporting,0.8497
+8082226,Debt collection,Debt collection,0.9299
+8330689,Bank and transfers,Bank and transfers,0.929
+7497681,Bank and transfers,Mortgage,0.2448
+8117683,Debt collection,Credit reporting,0.7018
+8501344,Debt collection,Debt collection,0.8457
+7768754,Bank and transfers,Bank and transfers,0.9546
+7893365,Credit reporting,Credit reporting,0.99
+8227567,Credit reporting,Credit reporting,0.9994
+7599589,Credit reporting,Credit reporting,0.6256
+8087778,Credit reporting,Credit reporting,0.8905
+7803602,Credit reporting,Credit reporting,0.9589
+8291662,Credit reporting,Credit reporting,0.9889
+7625517,Credit reporting,Credit reporting,0.9993
+8068670,Credit reporting,Credit reporting,0.8652
+8081586,Other lending,Debt collection,0.2458
+7671560,Credit reporting,Credit reporting,0.9998
+7989085,Credit reporting,Credit reporting,0.998
+8347131,Credit reporting,Credit reporting,0.9916
+8655166,Bank and transfers,Bank and transfers,0.9554
+8151883,Credit reporting,Credit reporting,0.9708
+8465204,Credit reporting,Credit reporting,0.9777
+7579057,Credit reporting,Credit reporting,0.9607
+7926901,Credit reporting,Credit reporting,0.9905
+7781747,Credit reporting,Credit reporting,0.9808
+7538883,Credit reporting,Credit reporting,0.9993
+7865779,Cards,Cards,0.5942
+8236372,Bank and transfers,Bank and transfers,0.7878
+8343394,Credit reporting,Credit reporting,0.9721
+7520603,Credit reporting,Credit reporting,0.9967
+7492379,Credit reporting,Debt collection,0.9219
+8462457,Credit reporting,Credit reporting,0.9954
+8377543,Credit reporting,Credit reporting,0.9998
+7789693,Debt collection,Debt collection,0.9501
+7871994,Credit reporting,Credit reporting,0.9921
+8125038,Credit reporting,Credit reporting,0.9937
+7869357,Other lending,Other lending,0.2732
+8514913,Credit reporting,Credit reporting,0.899
+8361363,Debt collection,Debt collection,0.4984
+7719619,Credit reporting,Credit reporting,0.9827
+7941116,Cards,Cards,0.8464
+7630843,Credit reporting,Credit reporting,0.9966
+8599347,Credit reporting,Credit reporting,0.9829
+7955765,Mortgage,Mortgage,0.9388
+7968585,Credit reporting,Credit reporting,0.9984
+8012197,Bank and transfers,Bank and transfers,0.8832
+8016660,Credit reporting,Credit reporting,0.9172
+7570263,Student loan,Student loan,0.9929
+7859168,Credit reporting,Credit reporting,0.9986
+7845202,Student loan,Credit reporting,0.4427
+8532989,Debt collection,Credit reporting,0.8792
+8018821,Debt collection,Credit reporting,0.9672
+7536276,Cards,Cards,0.9919
+7743853,Credit reporting,Credit reporting,0.8806
+8515811,Credit reporting,Credit reporting,0.997
+8016696,Credit reporting,Credit reporting,0.9667
+7811407,Bank and transfers,Bank and transfers,0.8775
+7962199,Credit reporting,Credit reporting,0.8426
+7770184,Cards,Cards,0.7991
+7722152,Student loan,Student loan,0.9807
+7978582,Cards,Cards,0.5334
+8172538,Credit reporting,Credit reporting,0.6676
+7651470,Credit reporting,Credit reporting,0.9999
+7589351,Credit reporting,Credit reporting,0.9765
+8183006,Credit reporting,Credit reporting,0.997
+8530159,Credit reporting,Debt collection,0.4274
+7844487,Debt collection,Debt collection,0.9908
+8344141,Credit reporting,Credit reporting,0.9951
+8622848,Credit reporting,Credit reporting,0.9958
+7982767,Credit reporting,Credit reporting,0.5957
+7799781,Credit reporting,Credit reporting,0.9752
+7930735,Debt collection,Credit reporting,0.9741
+8164553,Credit reporting,Credit reporting,0.9905
+7912880,Credit reporting,Credit reporting,0.6095
+7871974,Credit reporting,Credit reporting,0.9985
+8299646,Debt collection,Debt collection,0.6292
+8441472,Debt collection,Credit reporting,0.81
+8075368,Cards,Cards,0.9962
+7567766,Credit reporting,Credit reporting,0.9982
+8556427,Credit reporting,Credit reporting,0.9983
+7737431,Credit reporting,Credit reporting,0.9628
+8088158,Credit reporting,Credit reporting,0.8568
+7543893,Credit reporting,Credit reporting,0.9397
+7812725,Credit reporting,Credit reporting,0.9936
+8158883,Bank and transfers,Bank and transfers,0.8207
+8403550,Cards,Cards,0.6919
+7858507,Other lending,Bank and transfers,0.5378
+8494354,Credit reporting,Bank and transfers,0.4557
+7998679,Debt collection,Debt collection,0.729
+7777272,Cards,Credit reporting,0.4239
+7801519,Credit reporting,Credit reporting,0.9444
+7922194,Credit reporting,Credit reporting,0.8635
+8566311,Debt collection,Debt collection,0.8027
+8314108,Credit reporting,Credit reporting,0.8554
+8651483,Vehicle loan,Credit reporting,0.2578
+8120108,Credit reporting,Credit reporting,0.9985
+8350858,Credit reporting,Credit reporting,0.9942
+7789271,Credit reporting,Credit reporting,0.9996
+7562321,Credit reporting,Credit reporting,0.9994
+8230294,Credit reporting,Credit reporting,0.9835
+8508307,Credit reporting,Credit reporting,0.9771
+8156463,Credit reporting,Credit reporting,0.9994
+7931484,Credit reporting,Credit reporting,0.9998
+8296144,Bank and transfers,Bank and transfers,0.892
+7719944,Student loan,Student loan,0.6672
+7802752,Credit reporting,Credit reporting,0.9634
+8155254,Credit reporting,Credit reporting,0.7919
+7588786,Credit reporting,Credit reporting,0.7555
+8319888,Credit reporting,Credit reporting,0.8965
+7676305,Debt collection,Credit reporting,0.8835
+7835187,Credit reporting,Credit reporting,0.8779
+8295351,Credit reporting,Credit reporting,0.991
+7500049,Credit reporting,Credit reporting,0.9828
+7786972,Bank and transfers,Bank and transfers,0.969
+7965529,Credit reporting,Credit reporting,0.7142
+8470302,Credit reporting,Credit reporting,0.9935
+7625081,Credit reporting,Credit reporting,0.9919
+7855725,Debt collection,Debt collection,0.9428
+7651958,Credit reporting,Credit reporting,0.9155
+8097200,Mortgage,Mortgage,0.8233
+8638757,Bank and transfers,Bank and transfers,0.8916
+8257400,Credit reporting,Credit reporting,0.9971
+7534454,Credit reporting,Credit reporting,0.9944
+8598694,Credit reporting,Credit reporting,0.9683
+8661048,Credit reporting,Credit reporting,0.992
+8265947,Vehicle loan,Credit reporting,0.2757
+7775321,Debt collection,Debt collection,0.9896
+8197522,Debt collection,Debt collection,0.9762
+7506880,Credit reporting,Credit reporting,0.9996
+7543542,Credit reporting,Credit reporting,0.9656
+8348588,Credit reporting,Credit reporting,0.9102
+8078289,Credit reporting,Credit reporting,0.9675
+7608915,Debt collection,Debt collection,0.5122
+7647756,Credit reporting,Credit reporting,0.9968
+8417114,Credit reporting,Credit reporting,0.9999
+7895014,Debt collection,Debt collection,0.7312
+8616092,Credit reporting,Credit reporting,0.9216
+8224447,Mortgage,Mortgage,0.9445
+7751254,Credit reporting,Credit reporting,0.9752
+7633307,Debt collection,Debt collection,0.3201
+8511310,Cards,Cards,0.7793
+8225998,Credit reporting,Credit reporting,0.9953
+8054945,Cards,Cards,0.5212
+7540918,Credit reporting,Credit reporting,0.9988
+8276227,Bank and transfers,Bank and transfers,0.6702
+8208072,Other lending,Other lending,0.3994
+8161216,Vehicle loan,Vehicle loan,0.5011
+8491909,Credit reporting,Credit reporting,0.9976
+8057844,Credit reporting,Credit reporting,0.8619
+7653613,Credit reporting,Cards,0.6715
+8085625,Credit reporting,Credit reporting,0.5805
+7878931,Debt collection,Debt collection,0.743
+8035048,Mortgage,Mortgage,0.6525
+8149573,Cards,Cards,0.9206
+7944145,Credit reporting,Credit reporting,0.9971
+8097778,Credit reporting,Credit reporting,0.7293
+8249903,Credit reporting,Credit reporting,0.9735
+8209447,Credit reporting,Credit reporting,0.9886
+8190937,Credit reporting,Credit reporting,0.9981
+8303015,Debt collection,Credit reporting,0.9677
+8278072,Credit reporting,Credit reporting,0.9975
+7853472,Credit reporting,Credit reporting,0.8628
+7580162,Bank and transfers,Bank and transfers,0.9953
+8116894,Credit reporting,Credit reporting,0.5011
+7769631,Bank and transfers,Bank and transfers,0.935
+8092395,Credit reporting,Credit reporting,0.9998
+7595142,Cards,Bank and transfers,0.9291
+7984694,Credit reporting,Credit reporting,0.9326
+7965091,Credit reporting,Credit reporting,0.9673
+8587618,Cards,Credit reporting,0.5271
+7706991,Debt collection,Debt collection,0.7963
+7659252,Credit reporting,Credit reporting,0.9997
+8040527,Cards,Cards,0.9853
+7657011,Credit reporting,Credit reporting,0.9927
+7980981,Credit reporting,Credit reporting,0.999
+7712406,Debt collection,Mortgage,0.4594
+8490525,Credit reporting,Credit reporting,0.9036
+8145252,Credit reporting,Credit reporting,0.985
+8568702,Bank and transfers,Bank and transfers,0.9425
+8283891,Credit reporting,Credit reporting,0.9844
+7597591,Bank and transfers,Bank and transfers,0.9044
+7908371,Student loan,Student loan,0.4265
+7534463,Student loan,Student loan,0.894
+7811612,Mortgage,Credit reporting,0.6071
+8090239,Credit reporting,Credit reporting,0.5714
+7826059,Bank and transfers,Bank and transfers,0.8973
+7768358,Cards,Cards,0.3696
+7783833,Debt collection,Credit reporting,0.9047
+8192489,Student loan,Student loan,0.8408
+8335523,Credit reporting,Credit reporting,0.8478
+8263210,Credit reporting,Credit reporting,0.9438
+8398709,Credit reporting,Credit reporting,0.9978
+8046097,Credit reporting,Credit reporting,0.9981
+8630386,Cards,Cards,0.8123
+8093831,Credit reporting,Credit reporting,0.9947
+7488178,Credit reporting,Credit reporting,0.9869
+7517554,Credit reporting,Credit reporting,0.9948
+8496095,Credit reporting,Credit reporting,0.5421
+8047717,Credit reporting,Credit reporting,0.9986
+8460155,Debt collection,Credit reporting,0.694
+8168188,Credit reporting,Credit reporting,0.7749
+8562052,Debt collection,Credit reporting,0.9932
+8550148,Credit reporting,Credit reporting,0.8473
+8460428,Credit reporting,Credit reporting,0.7676
+7997281,Credit reporting,Credit reporting,0.9993
+8027334,Vehicle loan,Cards,0.6245
+7931108,Bank and transfers,Cards,0.4731
+7632293,Credit reporting,Credit reporting,0.9985
+7684797,Credit reporting,Credit reporting,0.9976
+7858737,Credit reporting,Credit reporting,0.9239
+7619691,Credit reporting,Credit reporting,0.9893
+8221656,Mortgage,Mortgage,0.884
+7552730,Bank and transfers,Bank and transfers,0.7413
+8124202,Cards,Cards,0.5079
+7902301,Bank and transfers,Bank and transfers,0.8446
+7747827,Bank and transfers,Bank and transfers,0.9456
+8079166,Credit reporting,Credit reporting,0.9997
+8078524,Credit reporting,Credit reporting,0.9996
+7709053,Credit reporting,Credit reporting,0.9975
+7631419,Credit reporting,Credit reporting,0.9931
+8106388,Credit reporting,Credit reporting,0.9871
+7481980,Credit reporting,Credit reporting,0.996
+8433213,Bank and transfers,Bank and transfers,0.9572
+7754348,Debt collection,Debt collection,0.7761
+7678050,Cards,Cards,0.8151
+8394093,Credit reporting,Credit reporting,0.4681
+7906727,Mortgage,Mortgage,0.5767
+8462751,Credit reporting,Credit reporting,0.9917
+7847596,Credit reporting,Credit reporting,0.9982
+7855054,Credit reporting,Credit reporting,0.7502
+7783277,Credit reporting,Credit reporting,1.0
+8013983,Credit reporting,Credit reporting,0.9983
+8306095,Debt collection,Debt collection,0.8802
+7880741,Credit reporting,Credit reporting,0.8973
+7655287,Bank and transfers,Bank and transfers,0.9711
+7631712,Bank and transfers,Bank and transfers,0.984
+7936747,Debt collection,Debt collection,0.6019
+8212585,Credit reporting,Credit reporting,0.9981
+8592367,Cards,Cards,0.8874
+7692851,Other lending,Debt collection,0.6011
+8292137,Cards,Cards,0.9811
+8552263,Cards,Cards,0.9678
+7810202,Cards,Bank and transfers,0.6952
+7609394,Vehicle loan,Vehicle loan,0.7137
+8059393,Credit reporting,Credit reporting,0.9989
+7767928,Vehicle loan,Vehicle loan,0.6474
+8571246,Credit reporting,Credit reporting,0.9867
+7624224,Credit reporting,Credit reporting,0.9882
+8463485,Debt collection,Credit reporting,0.9139
+8224952,Bank and transfers,Bank and transfers,0.9356
+7548204,Credit reporting,Credit reporting,0.9931
+8218224,Vehicle loan,Cards,0.4118
+8193636,Credit reporting,Credit reporting,0.979
+7666200,Credit reporting,Credit reporting,0.9994
+7943955,Credit reporting,Credit reporting,0.9587
+8339813,Credit reporting,Credit reporting,0.423
+7789669,Debt collection,Credit reporting,0.8059
+7956017,Credit reporting,Credit reporting,0.9025
+7688300,Student loan,Student loan,0.9806
+7839015,Credit reporting,Credit reporting,0.9587
+8048707,Bank and transfers,Bank and transfers,0.9045
+8265978,Credit reporting,Credit reporting,0.9999
+7480448,Credit reporting,Credit reporting,0.9176
+8298663,Credit reporting,Credit reporting,0.9987
+7617846,Vehicle loan,Vehicle loan,0.7519
+7596144,Credit reporting,Credit reporting,0.9849
+8562428,Bank and transfers,Bank and transfers,0.9641
+7618901,Debt collection,Debt collection,0.3155
+7826028,Credit reporting,Bank and transfers,0.7175
+7978053,Mortgage,Mortgage,0.5757
+7522141,Credit reporting,Credit reporting,0.9775
+7865772,Credit reporting,Credit reporting,0.9646
+8598538,Credit reporting,Credit reporting,0.9931
+8086823,Credit reporting,Credit reporting,0.9694
+7848170,Credit reporting,Credit reporting,0.9976
+8089363,Credit reporting,Credit reporting,0.9963
+8018822,Debt collection,Credit reporting,0.5272
+8087932,Credit reporting,Credit reporting,0.9987
+8556050,Credit reporting,Credit reporting,0.9924
+8624452,Mortgage,Mortgage,0.7399
+8656837,Cards,Cards,0.7017
+8423657,Credit reporting,Credit reporting,0.998
+7939153,Credit reporting,Credit reporting,0.9762
+7720536,Credit reporting,Credit reporting,0.4567
+7680583,Bank and transfers,Bank and transfers,0.8784
+8603824,Bank and transfers,Bank and transfers,0.9587
+7506878,Credit reporting,Credit reporting,0.9888
+8574593,Credit reporting,Credit reporting,0.9919
+8485623,Credit reporting,Credit reporting,0.6874
+7945175,Credit reporting,Credit reporting,0.9481
+7706814,Credit reporting,Credit reporting,0.9983
+7807670,Credit reporting,Credit reporting,0.9857
+8106635,Credit reporting,Credit reporting,0.9988
+8459480,Debt collection,Credit reporting,0.8156
+8015973,Credit reporting,Credit reporting,0.9994
+8060294,Credit reporting,Cards,0.9039
+7612707,Mortgage,Mortgage,0.7581
+7833629,Cards,Cards,0.9606
+8577940,Debt collection,Credit reporting,0.4227
+8287472,Credit reporting,Credit reporting,0.9811
+8498030,Vehicle loan,Credit reporting,0.5195
+8656840,Cards,Bank and transfers,0.9839
+7528373,Cards,Credit reporting,0.4517
+8522111,Credit reporting,Credit reporting,0.372
+8349714,Credit reporting,Credit reporting,0.9989
+7581926,Credit reporting,Credit reporting,0.99
+8570472,Credit reporting,Credit reporting,0.9629
+7845879,Bank and transfers,Bank and transfers,0.8147
+8568748,Bank and transfers,Bank and transfers,0.9123
+8664921,Credit reporting,Credit reporting,0.9861
+7982824,Debt collection,Debt collection,0.8633
+7805461,Student loan,Credit reporting,0.7503
+8563031,Debt collection,Debt collection,0.9174
+8242120,Credit reporting,Credit reporting,0.9627
+7481943,Credit reporting,Credit reporting,0.9836
+8622624,Cards,Cards,0.4726
+7520686,Credit reporting,Credit reporting,0.9754
+7990302,Student loan,Student loan,0.7468
+8473087,Credit reporting,Credit reporting,0.979
+7680740,Debt collection,Debt collection,0.7933
+8365661,Credit reporting,Credit reporting,0.7305
+7970617,Credit reporting,Credit reporting,0.9363
+8356953,Credit reporting,Credit reporting,0.9835
+7978264,Cards,Cards,0.9485
+7695921,Credit reporting,Credit reporting,0.9936
+7784264,Student loan,Student loan,0.9845
+8665170,Credit reporting,Credit reporting,0.9995
+7951755,Credit reporting,Credit reporting,0.9906
+7687731,Credit reporting,Credit reporting,0.9695
+7889659,Credit reporting,Credit reporting,0.9408
+7758103,Bank and transfers,Bank and transfers,0.982
+7705758,Credit reporting,Credit reporting,0.9359
+7511251,Debt collection,Debt collection,0.5578
+8344229,Credit reporting,Credit reporting,0.9193
+8054075,Credit reporting,Credit reporting,0.8966
+7907849,Student loan,Student loan,0.807
+7778411,Credit reporting,Credit reporting,0.7802
+7630804,Credit reporting,Credit reporting,0.9986
+8424623,Debt collection,Debt collection,0.8199
+7765854,Credit reporting,Credit reporting,0.9994
+8139828,Bank and transfers,Bank and transfers,0.9988
+7521147,Credit reporting,Credit reporting,0.9894
+8252430,Student loan,Student loan,0.5782
+8522066,Credit reporting,Credit reporting,0.9386
+8277516,Credit reporting,Credit reporting,0.7208
+8446307,Cards,Cards,0.9354
+8050071,Credit reporting,Credit reporting,0.9984
+8361790,Bank and transfers,Bank and transfers,0.9967
+8108685,Credit reporting,Credit reporting,0.9976
+8026832,Mortgage,Bank and transfers,0.4477
+8403368,Student loan,Student loan,0.7998
+8320070,Student loan,Student loan,0.8283
+8199352,Cards,Cards,0.678
+8601231,Other lending,Mortgage,0.4317
+7538275,Bank and transfers,Bank and transfers,0.7357
+7719869,Credit reporting,Credit reporting,0.982
+8594337,Credit reporting,Credit reporting,0.9964
+8384879,Credit reporting,Credit reporting,0.5665
+7695307,Credit reporting,Credit reporting,0.9991
+7836583,Bank and transfers,Bank and transfers,0.5257
+7784898,Credit reporting,Credit reporting,0.9192
+7785210,Bank and transfers,Bank and transfers,0.8378
+7574218,Debt collection,Bank and transfers,0.7389
+8570667,Credit reporting,Credit reporting,0.9847
+7699977,Debt collection,Credit reporting,0.8926
+8541726,Debt collection,Debt collection,0.5054
+7819255,Credit reporting,Credit reporting,0.9996
+8186925,Credit reporting,Credit reporting,0.993
+8363179,Credit reporting,Credit reporting,0.8997
+8646819,Credit reporting,Credit reporting,0.8615
+7830925,Bank and transfers,Bank and transfers,0.9931
+8095774,Debt collection,Debt collection,0.9116
+7497798,Credit reporting,Credit reporting,0.9954
+7633709,Credit reporting,Credit reporting,0.9984
+7731553,Debt collection,Cards,0.2829
+8432558,Debt collection,Credit reporting,0.3406
+8377323,Credit reporting,Credit reporting,0.9813
+8418807,Bank and transfers,Bank and transfers,0.9633
+7883273,Credit reporting,Credit reporting,0.9964
+7726255,Credit reporting,Credit reporting,0.9949
+7603053,Credit reporting,Credit reporting,0.9223
+8090700,Cards,Cards,0.897
+7884504,Credit reporting,Credit reporting,0.8464
+7611588,Credit reporting,Credit reporting,0.9984
+7958646,Credit reporting,Credit reporting,0.9551
+8514006,Debt collection,Credit reporting,0.9518
+8364765,Credit reporting,Credit reporting,0.9975
+8048844,Debt collection,Debt collection,0.5001
+8290526,Credit reporting,Credit reporting,0.9802
+7770387,Cards,Cards,0.8859
+7524132,Credit reporting,Credit reporting,0.9813
+8441431,Credit reporting,Credit reporting,0.9926
+7851951,Credit reporting,Credit reporting,0.9982
+8094955,Vehicle loan,Credit reporting,0.3058
+8434623,Credit reporting,Credit reporting,0.9991
+7529482,Credit reporting,Credit reporting,0.8815
+8281663,Cards,Cards,0.9215
+7603697,Credit reporting,Credit reporting,0.9751
+7507618,Credit reporting,Credit reporting,0.9996
+8115280,Cards,Cards,0.9089
+8195893,Cards,Cards,0.3777
+8132499,Credit reporting,Credit reporting,0.9983
+7649503,Debt collection,Credit reporting,0.9742
+7988285,Credit reporting,Credit reporting,0.9874
+8560356,Bank and transfers,Bank and transfers,0.4922
+7996167,Credit reporting,Credit reporting,0.9987
+8539852,Debt collection,Debt collection,0.782
+7501881,Mortgage,Mortgage,0.7422
+8236423,Cards,Cards,0.8686
+7518559,Credit reporting,Credit reporting,0.9226
+8364577,Bank and transfers,Cards,0.4763
+8258255,Credit reporting,Credit reporting,0.9786
+8376378,Cards,Cards,0.99
+7526679,Credit reporting,Credit reporting,0.9768
+7995836,Credit reporting,Credit reporting,0.8411
+7905569,Mortgage,Bank and transfers,0.329
+7524046,Credit reporting,Credit reporting,0.9879
+8482476,Credit reporting,Credit reporting,0.6141
+7989681,Bank and transfers,Bank and transfers,0.9678
+7682533,Credit reporting,Credit reporting,0.9801
+8436895,Debt collection,Debt collection,0.6985
+8172474,Credit reporting,Credit reporting,0.9932
+7777171,Cards,Cards,0.8949
+7564787,Credit reporting,Credit reporting,0.9933
+7956508,Credit reporting,Credit reporting,0.9995
+7718817,Credit reporting,Credit reporting,0.9798
+7797386,Bank and transfers,Bank and transfers,0.9342
+8430351,Credit reporting,Credit reporting,0.9756
+7929589,Credit reporting,Credit reporting,0.9973
+7853960,Cards,Cards,0.7534
+7602419,Other lending,Other lending,0.395
+8153844,Credit reporting,Credit reporting,0.993
+8298687,Credit reporting,Credit reporting,0.7054
+7602086,Credit reporting,Credit reporting,0.8928
+7574233,Student loan,Debt collection,0.4462
+8167595,Debt collection,Debt collection,0.5664
+7854438,Debt collection,Debt collection,0.7701
+7934213,Debt collection,Debt collection,0.9325
+8115947,Cards,Debt collection,0.3321
+8154065,Credit reporting,Credit reporting,0.9947
+7863074,Credit reporting,Credit reporting,0.9716
+8007180,Credit reporting,Credit reporting,0.989
+7497601,Cards,Bank and transfers,0.8059
+7983419,Credit reporting,Credit reporting,0.9974
+8412411,Credit reporting,Credit reporting,0.9565
+8430398,Vehicle loan,Bank and transfers,0.3661
+7885634,Credit reporting,Credit reporting,0.9873
+7820758,Credit reporting,Credit reporting,0.9587
+8457576,Mortgage,Mortgage,0.9427
+7594247,Credit reporting,Credit reporting,0.9562
+7973794,Credit reporting,Credit reporting,0.7445
+7487802,Debt collection,Credit reporting,0.3497
+8139934,Credit reporting,Credit reporting,0.9966
+8266433,Debt collection,Debt collection,0.924
+7898035,Credit reporting,Credit reporting,0.5706
+8249887,Vehicle loan,Vehicle loan,0.6557
+7996511,Credit reporting,Credit reporting,0.9989
+8544762,Credit reporting,Credit reporting,0.9968
+7786510,Credit reporting,Credit reporting,0.9577
+8233367,Mortgage,Bank and transfers,0.5565
+8196962,Credit reporting,Credit reporting,0.9999
+8414920,Cards,Cards,0.9031
+7636940,Credit reporting,Credit reporting,0.9986
+8485043,Debt collection,Debt collection,0.6234
+7691875,Cards,Cards,0.9862
+8158268,Debt collection,Credit reporting,0.9912
+7590560,Debt collection,Debt collection,0.8624
+7968869,Student loan,Student loan,0.5924
+8473114,Bank and transfers,Bank and transfers,0.2819
+8129607,Credit reporting,Credit reporting,0.9958
+7792592,Credit reporting,Credit reporting,0.9991
+7974989,Bank and transfers,Bank and transfers,0.996
+7579826,Credit reporting,Credit reporting,0.9719
+7637438,Student loan,Student loan,0.9709
+8648046,Mortgage,Mortgage,0.6848
+7960676,Credit reporting,Credit reporting,0.8936
+8631016,Credit reporting,Credit reporting,0.9974
+7876115,Debt collection,Debt collection,0.5436
+7597293,Credit reporting,Credit reporting,0.8154
+7507799,Credit reporting,Credit reporting,0.672
+7745229,Student loan,Student loan,0.9369
+8220017,Debt collection,Credit reporting,0.7024
+8283982,Credit reporting,Credit reporting,0.9811
+8047285,Debt collection,Debt collection,0.4832
+7584617,Cards,Credit reporting,0.5228
+8512451,Debt collection,Debt collection,0.9452
+7982318,Credit reporting,Credit reporting,0.9156
+7524484,Credit reporting,Credit reporting,0.9996
+8080416,Credit reporting,Debt collection,0.7348
+7608178,Credit reporting,Credit reporting,0.986
+8534621,Credit reporting,Credit reporting,0.9945
+8238507,Credit reporting,Credit reporting,0.9938
+7957682,Mortgage,Mortgage,0.9933
+7872702,Cards,Cards,0.5648
+7616229,Debt collection,Debt collection,0.8133
+7667125,Debt collection,Cards,0.5705
+8011988,Credit reporting,Credit reporting,0.9716
+7490794,Cards,Credit reporting,0.3253
+7877969,Credit reporting,Credit reporting,0.9518
+7747919,Credit reporting,Debt collection,0.6721
+8188132,Cards,Cards,0.3884
+7776605,Bank and transfers,Bank and transfers,0.8835
+8262137,Credit reporting,Cards,0.6634
+8615598,Bank and transfers,Bank and transfers,0.8327
+8448713,Student loan,Student loan,0.6703
+8605493,Credit reporting,Student loan,0.6043
+8061753,Credit reporting,Credit reporting,0.9895
+8664985,Cards,Cards,0.6213
+7502517,Credit reporting,Credit reporting,0.9947
+7747577,Credit reporting,Credit reporting,0.9908
+7619893,Credit reporting,Credit reporting,0.9852
+7792865,Credit reporting,Credit reporting,0.9919
+7917080,Credit reporting,Credit reporting,0.999
+7535390,Credit reporting,Credit reporting,0.9978
+7558694,Bank and transfers,Bank and transfers,0.9948
+7979890,Debt collection,Debt collection,0.6167
+8420675,Credit reporting,Credit reporting,0.9811
+8059334,Credit reporting,Credit reporting,0.9975
+7891353,Credit reporting,Credit reporting,0.7105
+8417032,Credit reporting,Credit reporting,0.9877
+7858309,Credit reporting,Credit reporting,0.5226
+8319771,Debt collection,Cards,0.2972
+7507934,Credit reporting,Credit reporting,0.9653
+7829089,Credit reporting,Credit reporting,0.9996
+7653178,Credit reporting,Credit reporting,0.906
+8429905,Credit reporting,Credit reporting,0.7169
+8166031,Cards,Cards,0.5451
+7905722,Debt collection,Credit reporting,0.5567
+8155520,Credit reporting,Credit reporting,0.9754
+7743411,Credit reporting,Credit reporting,0.9202
+8652220,Credit reporting,Credit reporting,0.9978
+8643572,Other lending,Credit reporting,0.9765
+7671176,Credit reporting,Credit reporting,0.9962
+7586838,Bank and transfers,Bank and transfers,0.8291
+7591545,Credit reporting,Credit reporting,0.6595
+8290682,Credit reporting,Credit reporting,0.9143
+8348755,Credit reporting,Credit reporting,0.9978
+8553068,Bank and transfers,Bank and transfers,0.3819
+7683510,Debt collection,Cards,0.3791
+8516623,Credit reporting,Credit reporting,0.8201
+8640688,Credit reporting,Credit reporting,0.9526
+8389908,Credit reporting,Credit reporting,0.9991
+8006450,Credit reporting,Credit reporting,0.9756
+8652355,Credit reporting,Credit reporting,0.9328
+7722292,Cards,Cards,0.93
+8402140,Credit reporting,Credit reporting,0.9636
+7568479,Cards,Cards,0.8072
+8139843,Credit reporting,Credit reporting,0.9843
+7641345,Credit reporting,Credit reporting,0.6888
+8189039,Bank and transfers,Bank and transfers,0.9566
+8201245,Credit reporting,Credit reporting,0.995
+8217789,Credit reporting,Credit reporting,0.8107
+7975731,Credit reporting,Credit reporting,0.8957
+7880237,Credit reporting,Credit reporting,0.9943
+7968603,Mortgage,Student loan,0.5018
+8090168,Credit reporting,Credit reporting,0.9876
+8347298,Credit reporting,Credit reporting,0.98
+7842954,Debt collection,Debt collection,0.918
+7811533,Credit reporting,Credit reporting,0.9683
+7768715,Credit reporting,Credit reporting,0.9858
+8184458,Credit reporting,Credit reporting,0.4411
+7937307,Credit reporting,Credit reporting,0.9907
+7688292,Debt collection,Debt collection,0.5432
+7709817,Credit reporting,Credit reporting,0.9999
+8016032,Bank and transfers,Bank and transfers,0.7115
+8196440,Credit reporting,Credit reporting,0.9916
+8548312,Credit reporting,Credit reporting,0.9835
+7939168,Credit reporting,Credit reporting,0.9925
+8275497,Other lending,Bank and transfers,0.413
+8558465,Credit reporting,Credit reporting,0.9963
+7861387,Credit reporting,Credit reporting,0.9981
+8537358,Bank and transfers,Bank and transfers,0.945
+8128865,Credit reporting,Credit reporting,0.93
+8309619,Credit reporting,Credit reporting,0.9364
+8620280,Credit reporting,Credit reporting,0.9974
+8648798,Credit reporting,Credit reporting,0.9006
+7737920,Debt collection,Debt collection,0.6736
+7906529,Credit reporting,Credit reporting,0.9989
+7545422,Credit reporting,Credit reporting,0.942
+8284126,Credit reporting,Credit reporting,0.9848
+8530887,Bank and transfers,Bank and transfers,0.5449
+8050652,Credit reporting,Credit reporting,0.9969
+8134043,Credit reporting,Credit reporting,0.9527
+8401903,Credit reporting,Credit reporting,0.9989
+8467899,Vehicle loan,Vehicle loan,0.5971
+7798054,Credit reporting,Credit reporting,0.9408
+7946708,Credit reporting,Credit reporting,0.8984
+8017552,Bank and transfers,Bank and transfers,0.8158
+8083278,Credit reporting,Debt collection,0.9331
+8453673,Mortgage,Mortgage,0.717
+8543770,Credit reporting,Credit reporting,0.9983
+8059863,Credit reporting,Credit reporting,0.9402
+7996700,Credit reporting,Credit reporting,0.9657
+8305212,Credit reporting,Credit reporting,0.998
+7772205,Credit reporting,Credit reporting,0.9936
+8642420,Credit reporting,Credit reporting,0.941
+7837498,Credit reporting,Credit reporting,0.9775
+7535355,Credit reporting,Credit reporting,0.9993
+7938415,Credit reporting,Credit reporting,0.9937
+8552671,Bank and transfers,Bank and transfers,0.654
+7989039,Credit reporting,Credit reporting,0.9739
+7824703,Credit reporting,Credit reporting,0.8672
+8651789,Credit reporting,Credit reporting,0.9919
+8495455,Debt collection,Credit reporting,0.7371
+8185151,Cards,Cards,0.8993
+8243809,Credit reporting,Credit reporting,0.9997
+7714107,Credit reporting,Credit reporting,0.9989
+8117082,Cards,Cards,0.795
+7480358,Credit reporting,Credit reporting,0.9875
+8144826,Debt collection,Debt collection,0.5263
+8162065,Credit reporting,Credit reporting,0.9984
+8360754,Cards,Cards,0.8309
+7507486,Debt collection,Bank and transfers,0.3618
+7613878,Credit reporting,Credit reporting,0.9776
+8620912,Student loan,Student loan,0.9153
+7620669,Credit reporting,Credit reporting,0.9885
+7703965,Credit reporting,Credit reporting,0.9971
+8035032,Bank and transfers,Bank and transfers,0.706
+7651327,Bank and transfers,Bank and transfers,0.8553
+8302757,Credit reporting,Credit reporting,0.9946
+8580691,Credit reporting,Credit reporting,0.9978
+8615078,Credit reporting,Credit reporting,0.9976
+8290739,Credit reporting,Credit reporting,0.8819
+8094315,Student loan,Student loan,0.5717
+8128698,Debt collection,Debt collection,0.8505
+7491594,Credit reporting,Debt collection,0.5189
+7978300,Cards,Cards,0.8018
+7901681,Credit reporting,Credit reporting,0.9871
+7538674,Credit reporting,Credit reporting,0.9719
+8601228,Credit reporting,Credit reporting,0.991
+8125442,Credit reporting,Credit reporting,0.5456
+8620294,Credit reporting,Credit reporting,0.9334
+7912525,Debt collection,Debt collection,0.6223
+7514766,Credit reporting,Credit reporting,0.972
+8203667,Bank and transfers,Bank and transfers,0.9958
+8573977,Credit reporting,Debt collection,0.8845
+7616136,Credit reporting,Credit reporting,0.9895
+8640652,Credit reporting,Credit reporting,0.9425
+8650453,Debt collection,Credit reporting,0.5259
+8216559,Credit reporting,Credit reporting,0.9755
+8439164,Credit reporting,Credit reporting,0.8265
+7491857,Credit reporting,Credit reporting,0.9945
+8185624,Credit reporting,Credit reporting,0.9985
+7783470,Cards,Cards,0.8036
+8508351,Credit reporting,Credit reporting,0.9928
+8113781,Credit reporting,Credit reporting,0.9856
+8063854,Credit reporting,Credit reporting,0.9957
+8227686,Credit reporting,Credit reporting,0.9925
+7822592,Credit reporting,Credit reporting,0.9969
+7613381,Credit reporting,Credit reporting,0.9989
+7763346,Student loan,Debt collection,0.3996
+7861532,Credit reporting,Credit reporting,0.9972
+8379286,Credit reporting,Mortgage,0.4589
+8492028,Credit reporting,Credit reporting,0.9816
+8332404,Credit reporting,Cards,0.7998
+8058047,Credit reporting,Credit reporting,0.8803
+7984736,Credit reporting,Credit reporting,0.7529
+8076003,Credit reporting,Credit reporting,0.64
+8200288,Credit reporting,Credit reporting,0.9788
+8046672,Credit reporting,Credit reporting,0.9969
+8655028,Credit reporting,Credit reporting,0.9879
+7641544,Credit reporting,Credit reporting,0.9975
+7512432,Credit reporting,Credit reporting,0.9797
+7959909,Credit reporting,Credit reporting,0.9725
+7959910,Student loan,Student loan,0.8416
+8377777,Credit reporting,Credit reporting,0.9316
+8211058,Cards,Cards,0.4093
+8628070,Credit reporting,Credit reporting,0.999
+8271295,Credit reporting,Credit reporting,0.9996
+8643640,Credit reporting,Credit reporting,0.9942
+8665243,Student loan,Student loan,0.3093
+8525024,Cards,Cards,0.9652
+8280815,Debt collection,Debt collection,0.5386
+7958813,Credit reporting,Credit reporting,0.9992
+8659235,Mortgage,Mortgage,0.7143
+7521481,Bank and transfers,Bank and transfers,0.8313
+8337521,Credit reporting,Credit reporting,0.9995
+8400259,Credit reporting,Credit reporting,0.9382
+7997997,Credit reporting,Credit reporting,0.9799
+7962538,Credit reporting,Credit reporting,0.9975
+8336347,Credit reporting,Credit reporting,0.9768
+8542538,Credit reporting,Credit reporting,0.9993
+8245239,Credit reporting,Credit reporting,0.764
+8628186,Credit reporting,Credit reporting,0.8035
+8644951,Credit reporting,Credit reporting,0.9871
+8382146,Credit reporting,Credit reporting,0.9983
+8352615,Bank and transfers,Bank and transfers,0.9603
+8156321,Credit reporting,Credit reporting,0.9767
+7656201,Debt collection,Debt collection,0.5768
+8461049,Mortgage,Mortgage,0.7895
+7581247,Credit reporting,Credit reporting,0.9092
+7681143,Credit reporting,Credit reporting,0.9929
+7844069,Credit reporting,Credit reporting,0.7278
+7961799,Credit reporting,Credit reporting,0.9909
+8199525,Student loan,Student loan,0.9199
+8190306,Bank and transfers,Bank and transfers,0.8427
+8648540,Debt collection,Debt collection,0.8151
+7793588,Credit reporting,Credit reporting,0.9865
+7613138,Credit reporting,Credit reporting,0.9976
+8481410,Cards,Bank and transfers,0.77
+7549844,Credit reporting,Credit reporting,0.9786
+7710331,Mortgage,Mortgage,0.7913
+7515870,Credit reporting,Credit reporting,0.5627
+7584370,Mortgage,Mortgage,0.7546
+7640946,Vehicle loan,Cards,0.3239
+8027894,Credit reporting,Credit reporting,0.9241
+8205152,Credit reporting,Credit reporting,0.8787
+7809103,Credit reporting,Credit reporting,0.9539
+7730395,Debt collection,Credit reporting,0.8944
+7840377,Credit reporting,Credit reporting,0.9299
+7827734,Cards,Credit reporting,0.3769
+8319290,Credit reporting,Credit reporting,0.9756
+8051366,Bank and transfers,Bank and transfers,0.7389
+8618416,Credit reporting,Credit reporting,0.7678
+8556909,Credit reporting,Credit reporting,0.9311
+7701646,Bank and transfers,Credit reporting,0.3966
+7548023,Credit reporting,Credit reporting,0.9925
+7500923,Student loan,Student loan,0.6576
+8536059,Credit reporting,Credit reporting,0.976
+7691960,Credit reporting,Credit reporting,0.9803
+8531482,Debt collection,Debt collection,0.9821
+7508408,Credit reporting,Credit reporting,0.9997
+8280640,Credit reporting,Credit reporting,0.9976
+8306139,Credit reporting,Credit reporting,0.9165
+8356936,Debt collection,Debt collection,0.6938
+8458020,Vehicle loan,Vehicle loan,0.2994
+7627024,Credit reporting,Credit reporting,0.9989
+7871908,Credit reporting,Credit reporting,0.6991
+8423382,Cards,Bank and transfers,0.4203
+7696215,Cards,Cards,0.429
+8101435,Credit reporting,Credit reporting,0.9948
+8252694,Credit reporting,Credit reporting,0.9773
+8404693,Credit reporting,Credit reporting,0.9432
+8562440,Credit reporting,Credit reporting,0.4367
+7762429,Mortgage,Mortgage,0.568
+7525827,Credit reporting,Debt collection,0.7697
+7675894,Credit reporting,Credit reporting,0.9857
+7947202,Credit reporting,Credit reporting,0.9864
+8464659,Credit reporting,Credit reporting,0.5601
+8071222,Student loan,Debt collection,0.4057
+7639369,Credit reporting,Credit reporting,0.9926
+8176256,Debt collection,Debt collection,0.7793
+7643920,Credit reporting,Credit reporting,0.9978
+7988703,Cards,Cards,0.9786
+7725263,Credit reporting,Credit reporting,0.9982
+7502940,Bank and transfers,Bank and transfers,0.9985
+7480596,Credit reporting,Credit reporting,0.9859
+8088521,Credit reporting,Credit reporting,0.9989
+7875403,Credit reporting,Credit reporting,0.9353
+7793041,Credit reporting,Credit reporting,0.9892
+8402663,Credit reporting,Credit reporting,0.9977
+7830991,Debt collection,Debt collection,0.6108
+8388283,Credit reporting,Credit reporting,0.9991
+8619546,Credit reporting,Credit reporting,0.9536
+7698246,Credit reporting,Credit reporting,0.9956
+8221340,Debt collection,Debt collection,0.629
+8150766,Credit reporting,Credit reporting,0.9997
+7789486,Mortgage,Mortgage,0.9543
+8629901,Bank and transfers,Bank and transfers,0.9884
+8246818,Credit reporting,Credit reporting,0.9961
+8218461,Credit reporting,Credit reporting,0.8777
+8085747,Vehicle loan,Vehicle loan,0.3314
+7593753,Credit reporting,Credit reporting,0.9836
+8287772,Cards,Cards,0.9488
+7781763,Credit reporting,Credit reporting,0.9639
+8320804,Credit reporting,Credit reporting,0.998
+7985076,Cards,Cards,0.867
+7621510,Cards,Cards,0.9605
+8143764,Other lending,Credit reporting,0.2848
+8425497,Vehicle loan,Vehicle loan,0.8815
+7714231,Credit reporting,Credit reporting,0.9996
+7639563,Bank and transfers,Bank and transfers,0.97
+8042615,Student loan,Student loan,0.5098
+8059392,Credit reporting,Credit reporting,0.9985
+7988243,Debt collection,Credit reporting,0.9203
+7944477,Debt collection,Debt collection,0.8669
+8581618,Credit reporting,Credit reporting,0.9968
+8270444,Credit reporting,Credit reporting,0.98
+8338258,Credit reporting,Credit reporting,0.9622
+8238451,Debt collection,Credit reporting,0.8266
+7701339,Cards,Cards,0.9133
+7883995,Vehicle loan,Credit reporting,0.8621
+8312596,Credit reporting,Credit reporting,0.9037
+8646483,Credit reporting,Credit reporting,0.9556
+7519589,Credit reporting,Credit reporting,0.4222
+8135405,Debt collection,Debt collection,0.4983
+8259056,Debt collection,Credit reporting,0.3788
+8555209,Credit reporting,Credit reporting,0.9956
+8390758,Credit reporting,Credit reporting,0.9984
+7713009,Credit reporting,Credit reporting,0.9411
+7935309,Other lending,Credit reporting,0.3487
+8441408,Student loan,Student loan,0.4938
+7614327,Credit reporting,Credit reporting,0.9895
+8198622,Other lending,Bank and transfers,0.3521
+8050279,Mortgage,Mortgage,0.7345
+8309621,Credit reporting,Credit reporting,0.999
+8111720,Credit reporting,Credit reporting,0.9914
+8506436,Credit reporting,Credit reporting,0.9998
+8373589,Bank and transfers,Bank and transfers,0.6481
+8187017,Credit reporting,Credit reporting,0.9999
+7520302,Credit reporting,Credit reporting,0.9964
+7860772,Credit reporting,Credit reporting,0.9998
+8079017,Credit reporting,Credit reporting,0.9972
+8372620,Student loan,Student loan,0.656
+8219724,Credit reporting,Credit reporting,0.9964
+7562248,Credit reporting,Credit reporting,0.9825
+7670848,Debt collection,Debt collection,0.4079
+7507632,Credit reporting,Credit reporting,0.9996
+8529643,Credit reporting,Credit reporting,0.9912
+8118611,Debt collection,Debt collection,0.7574
+8182828,Credit reporting,Credit reporting,0.5185
+7741078,Credit reporting,Credit reporting,0.9945
+8068004,Credit reporting,Credit reporting,0.9233
+7833724,Credit reporting,Credit reporting,0.9887
+8167704,Credit reporting,Cards,0.7664
+8083374,Debt collection,Debt collection,0.9239
+8117516,Bank and transfers,Cards,0.2475
+8611456,Credit reporting,Credit reporting,0.998
+8002748,Debt collection,Debt collection,0.3123
+7955557,Credit reporting,Credit reporting,0.9225
+7884255,Credit reporting,Credit reporting,0.9966
+8348359,Credit reporting,Credit reporting,0.9962
+8389251,Debt collection,Credit reporting,0.9633
+8328510,Credit reporting,Credit reporting,0.9879
+7869533,Credit reporting,Credit reporting,0.9982
+7978174,Credit reporting,Credit reporting,0.92
+7768269,Bank and transfers,Bank and transfers,0.9075
+7738393,Credit reporting,Credit reporting,0.9285
+8287256,Credit reporting,Credit reporting,0.9923
+8293270,Credit reporting,Credit reporting,0.9916
+7709264,Debt collection,Debt collection,0.9419
+8571198,Debt collection,Credit reporting,0.9527
+7773823,Other lending,Other lending,0.5226
+8336762,Credit reporting,Credit reporting,0.9868
+7878668,Vehicle loan,Credit reporting,0.1774
+7730093,Credit reporting,Credit reporting,0.9791
+8612891,Credit reporting,Credit reporting,0.9967
+8195005,Credit reporting,Credit reporting,0.9364
+7649106,Credit reporting,Credit reporting,0.9976
+7631452,Credit reporting,Credit reporting,0.9754
+7620568,Cards,Cards,0.9511
+8377494,Credit reporting,Credit reporting,0.9982
+8424592,Bank and transfers,Bank and transfers,0.9541
+8513231,Bank and transfers,Bank and transfers,0.6259
+8581700,Credit reporting,Credit reporting,0.975
+7954808,Bank and transfers,Bank and transfers,0.9777
+8124367,Debt collection,Credit reporting,0.8204
+8042614,Vehicle loan,Vehicle loan,0.9328
+7658076,Bank and transfers,Cards,0.5795
+8483046,Credit reporting,Credit reporting,0.9847
+8620850,Other lending,Mortgage,0.3384
+8069854,Credit reporting,Credit reporting,0.6983
+8424284,Credit reporting,Credit reporting,0.9962
+8252270,Credit reporting,Credit reporting,0.9977
+7771020,Credit reporting,Credit reporting,0.9986
+8296472,Credit reporting,Credit reporting,0.93
+7550842,Credit reporting,Credit reporting,0.9994
+7722785,Bank and transfers,Bank and transfers,0.7613
+7770039,Credit reporting,Credit reporting,0.9828
+7748333,Credit reporting,Credit reporting,0.9991
+7798772,Credit reporting,Credit reporting,0.9992
+8218577,Credit reporting,Credit reporting,0.9888
+8571673,Credit reporting,Credit reporting,0.9772
+8032625,Credit reporting,Credit reporting,0.9775
+8151147,Credit reporting,Cards,0.9806
+8055209,Debt collection,Debt collection,0.9084
+7732709,Credit reporting,Credit reporting,0.997
+7694583,Debt collection,Credit reporting,0.8241
+7862642,Mortgage,Mortgage,0.9456
+7853420,Credit reporting,Credit reporting,0.7868
+7714463,Credit reporting,Credit reporting,0.9914
+7932029,Credit reporting,Credit reporting,0.8431
+8078475,Credit reporting,Credit reporting,0.9973
+7532365,Credit reporting,Credit reporting,0.995
+7916936,Mortgage,Debt collection,0.5718
+8661067,Student loan,Student loan,0.9322
+7880643,Vehicle loan,Vehicle loan,0.6099
+7761386,Student loan,Student loan,0.9439
+7861203,Debt collection,Debt collection,0.9714
+8350012,Credit reporting,Credit reporting,0.9531
+7734682,Debt collection,Debt collection,0.9927
+7648719,Credit reporting,Credit reporting,0.9913
+7829091,Credit reporting,Credit reporting,0.9213
+8236062,Mortgage,Mortgage,0.9073
+7951520,Credit reporting,Credit reporting,0.9983
+7513703,Vehicle loan,Vehicle loan,0.6483
+8392294,Cards,Cards,0.9818
+8662230,Credit reporting,Credit reporting,0.7763
+8006766,Credit reporting,Credit reporting,0.9989
+8377145,Credit reporting,Credit reporting,0.9962
+7580192,Credit reporting,Debt collection,0.7276
+7877523,Credit reporting,Credit reporting,0.8858
+8376340,Debt collection,Credit reporting,0.5107
+7884740,Student loan,Bank and transfers,0.4692
+7725694,Credit reporting,Credit reporting,0.9905
+7940099,Credit reporting,Credit reporting,0.9801
+7508340,Credit reporting,Credit reporting,0.9991
+8511043,Bank and transfers,Bank and transfers,0.854
+7582806,Credit reporting,Credit reporting,0.9997
+8238194,Credit reporting,Credit reporting,0.9734
+8515345,Debt collection,Debt collection,0.6712
+8404610,Credit reporting,Credit reporting,0.9446
+7846885,Credit reporting,Credit reporting,0.9959
+7669870,Other lending,Cards,0.9614
+8048312,Debt collection,Debt collection,0.611
+8166827,Credit reporting,Student loan,0.3684
+8661390,Cards,Cards,0.8913
+7677766,Credit reporting,Credit reporting,0.9963
+8102623,Credit reporting,Credit reporting,0.7313
+8243453,Credit reporting,Credit reporting,0.9989
+8050519,Credit reporting,Credit reporting,0.9986
+7864667,Debt collection,Debt collection,0.4948
+8579666,Credit reporting,Bank and transfers,0.5514
+8481954,Student loan,Student loan,0.4922
+7778982,Student loan,Student loan,0.9761
+8131357,Credit reporting,Credit reporting,0.9997
+8440454,Credit reporting,Credit reporting,0.9954
+7995151,Credit reporting,Credit reporting,0.8227
+8177917,Credit reporting,Credit reporting,0.9925
+8526308,Debt collection,Debt collection,0.9817
+7663531,Cards,Cards,0.6576
+8083054,Credit reporting,Credit reporting,0.9266
+7916293,Cards,Cards,0.9127
+7558642,Bank and transfers,Bank and transfers,0.8008
+7588949,Credit reporting,Credit reporting,0.9967
+8314460,Mortgage,Credit reporting,0.3681
+8311489,Credit reporting,Credit reporting,0.9378
+7945715,Debt collection,Credit reporting,0.5775
+8473730,Credit reporting,Credit reporting,0.7896
+7783837,Mortgage,Mortgage,0.4923
+7845999,Credit reporting,Credit reporting,0.9967
+7683416,Cards,Cards,0.6587
+8475222,Credit reporting,Credit reporting,0.9934
+8017278,Credit reporting,Credit reporting,0.9993
+8093124,Other lending,Debt collection,0.3053
+7599230,Cards,Cards,0.6689
+8554061,Credit reporting,Credit reporting,0.9914
+7626895,Bank and transfers,Credit reporting,0.951
+7834593,Credit reporting,Credit reporting,0.9968
+7969869,Vehicle loan,Credit reporting,0.6331
+8059783,Vehicle loan,Vehicle loan,0.5307
+8339054,Credit reporting,Credit reporting,0.994
+8035863,Bank and transfers,Bank and transfers,0.3763
+7828029,Vehicle loan,Credit reporting,0.6412
+8641203,Credit reporting,Credit reporting,0.9784
+7569658,Cards,Cards,0.8287
+8258604,Bank and transfers,Bank and transfers,0.5441
+7885815,Debt collection,Debt collection,0.5698
+8193322,Credit reporting,Credit reporting,0.9412
+8112631,Credit reporting,Credit reporting,0.9769
+8639230,Credit reporting,Credit reporting,0.5213
+8617301,Credit reporting,Cards,0.5127
+8422556,Credit reporting,Credit reporting,0.9976
+7616302,Credit reporting,Credit reporting,0.9989
+8243677,Credit reporting,Credit reporting,0.9959
+7543245,Cards,Bank and transfers,0.9467
+7508237,Credit reporting,Credit reporting,0.8819
+7833174,Credit reporting,Credit reporting,0.9091
+8637539,Credit reporting,Credit reporting,0.998
+8258128,Debt collection,Credit reporting,0.8186
+8664857,Credit reporting,Credit reporting,0.9923
+7853122,Cards,Credit reporting,0.8856
+8381587,Credit reporting,Credit reporting,0.9957
+8158978,Credit reporting,Credit reporting,0.9681
+7883038,Debt collection,Credit reporting,0.8931
+7971305,Debt collection,Debt collection,0.5972
+7992725,Credit reporting,Credit reporting,0.9962
+8080375,Cards,Cards,0.9305
+8478525,Credit reporting,Credit reporting,0.997
+8483732,Credit reporting,Credit reporting,0.9936
+7626662,Cards,Cards,0.6067
+7588877,Credit reporting,Credit reporting,0.9317
+7670962,Credit reporting,Credit reporting,0.9982
+8082738,Credit reporting,Credit reporting,0.9668
+8203435,Credit reporting,Credit reporting,0.9983
+8539834,Credit reporting,Credit reporting,0.7279
+7988011,Credit reporting,Debt collection,0.4026
+7549421,Credit reporting,Credit reporting,0.5388
+7908809,Credit reporting,Debt collection,0.7688
+8322910,Credit reporting,Credit reporting,0.8777
+7925377,Credit reporting,Credit reporting,0.9995
+7894951,Credit reporting,Credit reporting,0.9986
+7518923,Credit reporting,Credit reporting,0.7917
+8018083,Credit reporting,Credit reporting,0.9966
+7683423,Credit reporting,Credit reporting,0.9901
+8124695,Credit reporting,Credit reporting,0.9133
+8537944,Credit reporting,Credit reporting,0.7485
+8351276,Credit reporting,Credit reporting,0.9935
+7894804,Mortgage,Credit reporting,0.5113
+7713875,Credit reporting,Credit reporting,0.98
+8059721,Credit reporting,Credit reporting,0.9827
+8534331,Credit reporting,Credit reporting,0.9963
+7722417,Debt collection,Debt collection,0.9379
+7583120,Credit reporting,Credit reporting,0.9933
+8029983,Cards,Cards,0.8092
+7732592,Cards,Cards,0.4941
+8386639,Credit reporting,Credit reporting,0.9921
+8506275,Credit reporting,Credit reporting,0.9982
+7856651,Credit reporting,Credit reporting,0.999
+7745208,Student loan,Student loan,0.9108
+7858408,Bank and transfers,Bank and transfers,0.7581
+8126977,Vehicle loan,Credit reporting,0.478
+8577845,Credit reporting,Credit reporting,0.9978
+8544869,Credit reporting,Credit reporting,0.9949
+8424924,Credit reporting,Cards,0.489
+8274944,Bank and transfers,Bank and transfers,0.8537
+8423805,Credit reporting,Credit reporting,0.9901
+8504821,Credit reporting,Credit reporting,0.9654
+7920836,Credit reporting,Credit reporting,0.8559
+8392660,Credit reporting,Credit reporting,0.9971
+8284044,Credit reporting,Credit reporting,0.9996
+8662224,Credit reporting,Credit reporting,0.7557
+8193624,Credit reporting,Credit reporting,0.9665
+8627882,Credit reporting,Credit reporting,0.9317
+8131152,Credit reporting,Credit reporting,0.9991
+7637140,Credit reporting,Credit reporting,0.5045
+7859189,Credit reporting,Credit reporting,0.9092
+8228085,Credit reporting,Credit reporting,0.7629
+7688435,Credit reporting,Credit reporting,0.974
+8107670,Credit reporting,Credit reporting,0.984
+7749802,Credit reporting,Credit reporting,0.9985
+7676438,Cards,Cards,0.9485
+8635065,Credit reporting,Credit reporting,0.6455
+7803709,Debt collection,Credit reporting,0.4345
+8164136,Credit reporting,Debt collection,0.5207
+8515364,Credit reporting,Debt collection,0.7179
+8351692,Debt collection,Credit reporting,0.4374
+7874614,Credit reporting,Credit reporting,0.9976
+8297332,Credit reporting,Credit reporting,0.8382
+8150288,Credit reporting,Credit reporting,0.9652
+8390885,Bank and transfers,Bank and transfers,0.8236
+8200364,Credit reporting,Credit reporting,0.984
+7827848,Bank and transfers,Bank and transfers,0.9975
+8564113,Bank and transfers,Bank and transfers,0.384
+8195991,Credit reporting,Credit reporting,0.997
+8654450,Credit reporting,Credit reporting,0.999
+7609953,Bank and transfers,Bank and transfers,0.9054
+8406761,Credit reporting,Credit reporting,0.978
+8658832,Debt collection,Debt collection,0.9175
+7764352,Credit reporting,Credit reporting,0.9992
+7936543,Credit reporting,Credit reporting,0.7251
+7709104,Credit reporting,Credit reporting,0.9971
+7706591,Credit reporting,Credit reporting,0.9987
+8070119,Credit reporting,Credit reporting,0.9556
+8272974,Debt collection,Debt collection,0.4822
+8599311,Vehicle loan,Credit reporting,0.3467
+8133134,Credit reporting,Credit reporting,0.9868
+8606292,Vehicle loan,Vehicle loan,0.3862
+8182271,Credit reporting,Credit reporting,0.9987
+7659882,Cards,Cards,0.9301
+8594587,Student loan,Student loan,0.8155
+8433818,Credit reporting,Credit reporting,0.9769
+8300712,Debt collection,Credit reporting,0.851
+8573764,Credit reporting,Credit reporting,0.9621
+7510581,Credit reporting,Credit reporting,0.9983
+8454170,Mortgage,Mortgage,0.4644
+7596925,Credit reporting,Credit reporting,0.9913
+7920694,Credit reporting,Credit reporting,0.8675
+7873439,Credit reporting,Credit reporting,0.9913
+8282646,Credit reporting,Credit reporting,0.9726
+8152658,Bank and transfers,Bank and transfers,0.5391
+7575300,Debt collection,Debt collection,0.4113
+8214387,Credit reporting,Credit reporting,0.9906
+8538309,Bank and transfers,Cards,0.3907
+8367692,Student loan,Student loan,0.6921
+8046688,Credit reporting,Credit reporting,0.9969
+8344690,Debt collection,Cards,0.9617
+8421684,Debt collection,Credit reporting,0.9675
+7813405,Cards,Bank and transfers,0.7143
+7854578,Credit reporting,Credit reporting,0.5268
+7834567,Credit reporting,Credit reporting,0.8935
+7893354,Credit reporting,Credit reporting,0.9602
+8255509,Credit reporting,Credit reporting,0.9844
+7702954,Credit reporting,Credit reporting,0.9999
+8466748,Credit reporting,Debt collection,0.3314
+7521113,Debt collection,Debt collection,0.8309
+8447686,Credit reporting,Credit reporting,0.9995
+7488993,Credit reporting,Credit reporting,0.7743
+7727075,Credit reporting,Credit reporting,0.9976
+7843602,Credit reporting,Credit reporting,0.9978
+8105799,Cards,Cards,0.8801
+8251011,Bank and transfers,Bank and transfers,0.9485
+8560155,Credit reporting,Credit reporting,0.8098
+7930202,Cards,Bank and transfers,0.6828
+7729733,Debt collection,Cards,0.7821
+8047712,Credit reporting,Credit reporting,0.9728
+8227202,Credit reporting,Credit reporting,0.9859
+7530046,Credit reporting,Credit reporting,0.9958
+8413033,Credit reporting,Credit reporting,0.9801
+7762452,Credit reporting,Credit reporting,0.999
+7495294,Credit reporting,Credit reporting,0.9996
+7554453,Credit reporting,Credit reporting,0.928
+8161741,Credit reporting,Credit reporting,0.9986
+8203123,Credit reporting,Credit reporting,0.999
+8253631,Credit reporting,Credit reporting,0.9997
+8012994,Credit reporting,Credit reporting,0.9491
+7862236,Credit reporting,Credit reporting,0.9751
+8159474,Credit reporting,Credit reporting,0.9762
+7786864,Credit reporting,Credit reporting,0.8703
+7622663,Bank and transfers,Bank and transfers,0.8377
+8004328,Mortgage,Mortgage,0.9289
+8038831,Credit reporting,Credit reporting,0.9946
+7889149,Credit reporting,Credit reporting,0.9969
+8629112,Credit reporting,Credit reporting,0.9967
+7846007,Student loan,Bank and transfers,0.5758
+7839449,Credit reporting,Credit reporting,0.9713
+8131144,Credit reporting,Credit reporting,0.9986
+8377150,Credit reporting,Credit reporting,0.9989
+7955140,Bank and transfers,Bank and transfers,0.8215
+8638622,Debt collection,Debt collection,0.9663
+8019582,Credit reporting,Credit reporting,0.9992
+8141120,Credit reporting,Credit reporting,0.9886
+8331668,Credit reporting,Credit reporting,0.9569
+7641303,Credit reporting,Credit reporting,0.9991
+7604951,Mortgage,Debt collection,0.2932
+8226747,Debt collection,Credit reporting,0.6954
+7651992,Mortgage,Mortgage,0.9055
+8166743,Credit reporting,Credit reporting,0.9899
+7874630,Credit reporting,Credit reporting,0.9974
+8398115,Debt collection,Debt collection,0.6497
+7534392,Credit reporting,Credit reporting,0.9073
+7787999,Credit reporting,Credit reporting,0.9832
+8020298,Mortgage,Credit reporting,0.6291
+8170835,Bank and transfers,Bank and transfers,0.8619
+7968220,Cards,Cards,0.9266
+8288982,Credit reporting,Credit reporting,0.9971
+7896168,Credit reporting,Credit reporting,0.9952
+8223392,Bank and transfers,Bank and transfers,0.8784
+8367942,Credit reporting,Credit reporting,0.9556
+8447118,Bank and transfers,Bank and transfers,0.8253
+7990593,Cards,Cards,0.9412
+8432354,Cards,Cards,0.9817
+8181913,Cards,Cards,0.9708
+8284771,Credit reporting,Debt collection,0.8516
+8375887,Credit reporting,Credit reporting,0.999
+8275151,Credit reporting,Credit reporting,0.9968
+8562323,Credit reporting,Credit reporting,0.9899
+8041453,Cards,Bank and transfers,0.7003
+7955199,Credit reporting,Cards,0.573
+8275240,Bank and transfers,Bank and transfers,0.8273
+8020568,Student loan,Student loan,0.8655
+7604390,Credit reporting,Credit reporting,0.7771
+7913542,Credit reporting,Credit reporting,0.8633
+8389480,Debt collection,Credit reporting,0.9512
+8656188,Credit reporting,Credit reporting,0.9908
+7754603,Credit reporting,Credit reporting,0.9493
+7767933,Mortgage,Mortgage,0.7014
+8257937,Credit reporting,Credit reporting,0.9821
+8114371,Debt collection,Debt collection,0.7206
+8566589,Student loan,Credit reporting,0.8699
+7490725,Credit reporting,Credit reporting,0.9962
+8542871,Credit reporting,Credit reporting,0.9645
+8073041,Cards,Cards,0.4635
+7817962,Credit reporting,Credit reporting,0.5829
+7981924,Bank and transfers,Bank and transfers,0.9165
+8608390,Credit reporting,Credit reporting,0.9947
+7583082,Credit reporting,Credit reporting,0.9972
+8042182,Credit reporting,Credit reporting,0.9574
+7667598,Cards,Cards,0.8285
+7988045,Credit reporting,Credit reporting,0.9861
+8496599,Credit reporting,Credit reporting,0.9815
+8644491,Credit reporting,Credit reporting,0.9986
+7794812,Credit reporting,Credit reporting,0.9983
+7618887,Credit reporting,Credit reporting,0.9478
+7950049,Credit reporting,Credit reporting,0.9907
+8433136,Cards,Cards,0.8148
+7983653,Credit reporting,Credit reporting,0.9731
+8290944,Bank and transfers,Bank and transfers,0.9801
+7995332,Student loan,Debt collection,0.3053
+8018192,Credit reporting,Credit reporting,0.9984
+8060982,Debt collection,Credit reporting,0.5325
+7900604,Credit reporting,Credit reporting,0.9885
+7567922,Cards,Cards,0.9022
+7655554,Credit reporting,Credit reporting,0.9992
+8207578,Bank and transfers,Bank and transfers,0.6535
+8074675,Credit reporting,Credit reporting,0.9975
+8019313,Debt collection,Debt collection,0.9245
+7720201,Bank and transfers,Cards,0.5508
+8627871,Bank and transfers,Bank and transfers,0.8169
+8033357,Credit reporting,Credit reporting,0.9949
+8140946,Credit reporting,Credit reporting,0.7813
+7742601,Credit reporting,Credit reporting,0.993
+8172345,Credit reporting,Credit reporting,0.9831
+7618655,Credit reporting,Credit reporting,0.8768
+7594112,Credit reporting,Credit reporting,0.9772
+7693384,Credit reporting,Credit reporting,0.9806
+8401892,Cards,Cards,0.7015
+7497915,Credit reporting,Credit reporting,0.9972
+8317714,Credit reporting,Credit reporting,0.9618
+8372786,Debt collection,Credit reporting,0.944
+7666869,Credit reporting,Credit reporting,0.9931
+7720820,Bank and transfers,Bank and transfers,0.9946
+8468295,Student loan,Student loan,0.6471
+7918316,Mortgage,Mortgage,0.9584
+8248177,Student loan,Student loan,0.3991
+8355744,Credit reporting,Credit reporting,0.9642
+7903946,Credit reporting,Credit reporting,0.9962
+8613300,Credit reporting,Credit reporting,0.9994
+7566571,Mortgage,Mortgage,0.7001
+7702285,Credit reporting,Credit reporting,0.9968
+7928528,Debt collection,Debt collection,0.4773
+7624471,Credit reporting,Credit reporting,0.948
+7846417,Credit reporting,Credit reporting,0.7115
+7785292,Cards,Cards,0.5121
+8136259,Credit reporting,Credit reporting,0.9894
+7688986,Vehicle loan,Credit reporting,0.8443
+7723206,Credit reporting,Credit reporting,0.9936
+8342365,Debt collection,Debt collection,0.6316
+8210720,Bank and transfers,Bank and transfers,0.9947
+7939251,Credit reporting,Debt collection,0.6312
+7645756,Bank and transfers,Bank and transfers,0.9901
+8142015,Credit reporting,Credit reporting,0.9601
+8370869,Credit reporting,Credit reporting,0.9932
+7770263,Cards,Cards,0.9454
+8473996,Debt collection,Debt collection,0.8918
+7761103,Bank and transfers,Bank and transfers,0.9548
+7619097,Credit reporting,Credit reporting,0.9878
+7828195,Cards,Cards,0.8945
+8118745,Other lending,Credit reporting,0.4454
+7710076,Credit reporting,Credit reporting,0.9992
+8568582,Credit reporting,Credit reporting,0.9956
+8080920,Credit reporting,Credit reporting,0.9932
+8473256,Debt collection,Credit reporting,0.5742
+7705555,Credit reporting,Credit reporting,0.9725
+7851556,Credit reporting,Credit reporting,0.6686
+7723332,Mortgage,Mortgage,0.8614
+7542604,Bank and transfers,Mortgage,0.26
+7921212,Credit reporting,Credit reporting,0.9757
+8105812,Credit reporting,Credit reporting,0.9321
+7752770,Debt collection,Debt collection,0.7162
+8612951,Cards,Cards,0.2959
+8245271,Bank and transfers,Bank and transfers,0.7531
+8660645,Credit reporting,Credit reporting,0.9916
+7783693,Student loan,Student loan,0.8591
+7896304,Credit reporting,Credit reporting,0.9992
+8132746,Debt collection,Credit reporting,0.5164
+8044674,Bank and transfers,Bank and transfers,0.9736
+8085192,Cards,Credit reporting,0.545
+8383073,Credit reporting,Credit reporting,0.9946
+7769537,Credit reporting,Credit reporting,0.996
+7980485,Credit reporting,Credit reporting,0.9638
+7620628,Cards,Cards,0.9532
+8376757,Credit reporting,Credit reporting,0.9717
+8122911,Credit reporting,Credit reporting,0.9981
+8635904,Bank and transfers,Bank and transfers,0.9202
+7687623,Credit reporting,Credit reporting,0.9963
+8260352,Credit reporting,Credit reporting,0.9869
+8383762,Cards,Credit reporting,0.4093
+7981666,Cards,Credit reporting,0.3375
+8260147,Credit reporting,Credit reporting,0.9885
+8547854,Credit reporting,Credit reporting,0.9993
+8120107,Credit reporting,Credit reporting,0.997
+8378392,Credit reporting,Credit reporting,0.9955
+7665044,Credit reporting,Credit reporting,0.9992
+7714724,Debt collection,Debt collection,0.9187
+8534792,Credit reporting,Credit reporting,0.9982
+7519312,Credit reporting,Credit reporting,0.8794
+7729940,Student loan,Student loan,0.8313
+8558971,Credit reporting,Credit reporting,0.6572
+8293465,Cards,Cards,0.8599
+8112724,Student loan,Student loan,0.9976
+7661389,Credit reporting,Credit reporting,0.9984
+8283242,Credit reporting,Credit reporting,0.9708
+7864414,Debt collection,Credit reporting,0.9492
+8491201,Debt collection,Debt collection,0.8934
+8424382,Bank and transfers,Bank and transfers,0.9535
+8429434,Credit reporting,Credit reporting,0.9729
+7841233,Other lending,Credit reporting,0.8296
+7882115,Credit reporting,Credit reporting,0.9943
+8606250,Bank and transfers,Bank and transfers,0.9913
+8102700,Credit reporting,Credit reporting,0.5985
+7992838,Credit reporting,Credit reporting,0.9882
+7640107,Bank and transfers,Bank and transfers,0.9314
+8119183,Other lending,Credit reporting,0.3608
+8608940,Credit reporting,Credit reporting,0.9302
+8532536,Credit reporting,Credit reporting,0.7267
+8581649,Credit reporting,Credit reporting,0.9631
+7894845,Bank and transfers,Bank and transfers,0.9615
+8582038,Mortgage,Mortgage,0.6533
+7892249,Credit reporting,Credit reporting,0.8944
+8455257,Cards,Cards,0.5276
+8054619,Bank and transfers,Debt collection,0.5814
+7959064,Cards,Credit reporting,0.9586
+8180706,Cards,Credit reporting,0.2838
+7612522,Cards,Cards,0.9653
+8092288,Credit reporting,Credit reporting,0.9025
+7742443,Debt collection,Debt collection,0.9164
+8621864,Bank and transfers,Bank and transfers,0.4304
+8178428,Credit reporting,Credit reporting,0.9738
+8390997,Cards,Cards,0.421
+8619140,Credit reporting,Credit reporting,0.9983
+7594676,Credit reporting,Credit reporting,0.9929
+7866388,Vehicle loan,Credit reporting,0.8322
+8082405,Debt collection,Credit reporting,0.5441
+8010075,Cards,Cards,0.8296
+7980157,Credit reporting,Credit reporting,0.9996
+8463049,Credit reporting,Credit reporting,0.9972
+8294011,Credit reporting,Credit reporting,0.9993
+7743206,Vehicle loan,Cards,0.4075
+8281392,Credit reporting,Credit reporting,0.9958
+7796579,Credit reporting,Credit reporting,0.5353
+7686373,Credit reporting,Credit reporting,0.9054
+7659901,Cards,Cards,0.5545
+8120419,Bank and transfers,Cards,0.5226
+8250086,Credit reporting,Credit reporting,0.7838
+8168969,Credit reporting,Credit reporting,0.9946
+7770448,Credit reporting,Credit reporting,0.9534
+7545191,Bank and transfers,Cards,0.6911
+8070536,Credit reporting,Credit reporting,0.9044
+7588743,Credit reporting,Credit reporting,0.998
+7851092,Credit reporting,Credit reporting,0.9942
+8639164,Mortgage,Credit reporting,0.4965
+8173044,Credit reporting,Credit reporting,0.9711
+7920012,Credit reporting,Credit reporting,0.9967
+7606941,Credit reporting,Credit reporting,0.989
+8274764,Credit reporting,Credit reporting,0.999
+7924697,Cards,Cards,0.8183
+8194193,Credit reporting,Credit reporting,0.9931
+7584843,Credit reporting,Credit reporting,0.9077
+7601952,Debt collection,Debt collection,0.9327
+7950189,Bank and transfers,Bank and transfers,0.6694
+8480407,Cards,Cards,0.9702
+8188590,Credit reporting,Credit reporting,0.9963
+8503666,Credit reporting,Credit reporting,0.9966
+7723787,Credit reporting,Credit reporting,0.9981
+7682009,Bank and transfers,Bank and transfers,0.9614
+8144714,Other lending,Credit reporting,0.9179
+7492311,Credit reporting,Credit reporting,0.9303
+7704454,Credit reporting,Credit reporting,0.9778
+7827915,Credit reporting,Credit reporting,0.9609
+8054171,Debt collection,Debt collection,0.9658
+7517110,Debt collection,Debt collection,0.9522
+7807857,Mortgage,Mortgage,0.7362
+7573634,Cards,Cards,0.9461
+7665391,Credit reporting,Credit reporting,0.9963
+8441708,Debt collection,Debt collection,0.9785
+8101976,Credit reporting,Credit reporting,0.9886
+7961803,Credit reporting,Credit reporting,0.9673
+7799773,Credit reporting,Credit reporting,0.9881
+7597332,Credit reporting,Credit reporting,0.9939
+8385820,Credit reporting,Credit reporting,0.9981
+7972670,Credit reporting,Credit reporting,0.8601
+7582516,Credit reporting,Credit reporting,0.9308
+7720374,Credit reporting,Credit reporting,0.9725
+8026678,Credit reporting,Credit reporting,0.9198
+7491348,Credit reporting,Vehicle loan,0.8329
+7497562,Credit reporting,Credit reporting,0.9995
+7603901,Other lending,Bank and transfers,0.5224
+7694020,Credit reporting,Credit reporting,0.9971
+8188163,Credit reporting,Credit reporting,0.7612
+8370162,Cards,Cards,0.8851
+7729530,Bank and transfers,Bank and transfers,0.93
+8315048,Credit reporting,Credit reporting,0.9893
+8463243,Student loan,Student loan,0.3705
+8308291,Credit reporting,Credit reporting,0.9985
+8048346,Debt collection,Debt collection,0.8368
+7928266,Vehicle loan,Vehicle loan,0.3961
+7793354,Mortgage,Mortgage,0.9151
+8141761,Credit reporting,Credit reporting,0.9862
+7509410,Credit reporting,Credit reporting,0.8686
+7902623,Credit reporting,Credit reporting,0.9912
+8465265,Credit reporting,Credit reporting,0.9966
+8310815,Credit reporting,Credit reporting,0.7715
+8083034,Cards,Cards,0.998
+8616044,Bank and transfers,Bank and transfers,0.974
+7700930,Cards,Cards,0.5025
+7743706,Credit reporting,Credit reporting,0.9678
+8148449,Credit reporting,Credit reporting,0.9993
+7723775,Credit reporting,Credit reporting,0.996
+7902871,Credit reporting,Credit reporting,0.9817
+8531091,Mortgage,Mortgage,0.6523
+7595447,Student loan,Student loan,0.9489
+8424156,Bank and transfers,Cards,0.6086
+8019782,Mortgage,Mortgage,0.6234
+8439561,Credit reporting,Credit reporting,0.999
+8555985,Credit reporting,Credit reporting,0.9947
+7938002,Credit reporting,Credit reporting,0.8015
+8508436,Credit reporting,Credit reporting,0.7252
+7696974,Credit reporting,Bank and transfers,0.2483
+8418589,Bank and transfers,Bank and transfers,0.3553
+8275675,Credit reporting,Credit reporting,0.9994
+7521440,Other lending,Other lending,0.4242
+8360663,Credit reporting,Credit reporting,0.9161
+7620595,Credit reporting,Credit reporting,0.998
+8460313,Credit reporting,Credit reporting,0.9566
+7918941,Debt collection,Debt collection,0.8936
+8121383,Credit reporting,Credit reporting,0.9997
+7792078,Credit reporting,Credit reporting,0.9852
+8462754,Credit reporting,Mortgage,0.8973
+7928686,Credit reporting,Credit reporting,0.7497
+8280989,Debt collection,Debt collection,0.7838
+7929612,Other lending,Credit reporting,0.9921
+8124427,Credit reporting,Credit reporting,0.9816
+7914601,Credit reporting,Credit reporting,0.9954
+7670871,Cards,Cards,0.7794
+7952408,Mortgage,Credit reporting,0.5815
+7880513,Debt collection,Credit reporting,0.991
+8156234,Debt collection,Credit reporting,0.6267
+7767463,Student loan,Student loan,0.9519
+8661967,Vehicle loan,Cards,0.2179
+8494389,Cards,Cards,0.8018
+8312453,Credit reporting,Credit reporting,0.9969
+7503224,Credit reporting,Credit reporting,0.9981
+7914371,Debt collection,Credit reporting,0.9292
+7783145,Debt collection,Debt collection,0.5137
+7823743,Bank and transfers,Bank and transfers,0.916
+8178597,Credit reporting,Debt collection,0.5865
+8076588,Credit reporting,Credit reporting,0.8928
+8126923,Credit reporting,Credit reporting,0.9891
+7622360,Credit reporting,Credit reporting,0.9997
+7969621,Bank and transfers,Bank and transfers,0.9493
+7535462,Credit reporting,Credit reporting,0.9996
+7949949,Bank and transfers,Bank and transfers,0.9961
+8061695,Credit reporting,Credit reporting,0.9767
+8578695,Credit reporting,Credit reporting,0.8426
+8603604,Cards,Cards,0.7994
+7514290,Credit reporting,Credit reporting,0.9007
+7790959,Cards,Cards,0.6318
+7732752,Credit reporting,Credit reporting,0.9994
+8533722,Credit reporting,Credit reporting,0.9993
+7810787,Debt collection,Debt collection,0.8605
+7899582,Credit reporting,Credit reporting,0.9977
+7493557,Credit reporting,Credit reporting,0.9966
+8125682,Credit reporting,Credit reporting,0.7443
+7608112,Student loan,Credit reporting,0.3057
+8158492,Credit reporting,Credit reporting,0.9959
+7856472,Credit reporting,Credit reporting,0.8659
+8412226,Cards,Credit reporting,0.8819
+8495995,Credit reporting,Credit reporting,0.991
+7720708,Other lending,Cards,0.506
+8418256,Debt collection,Debt collection,0.9552
+7498280,Vehicle loan,Credit reporting,0.5581
+8649709,Credit reporting,Credit reporting,0.9571
+7939725,Credit reporting,Credit reporting,0.9314
+8265618,Bank and transfers,Bank and transfers,0.7026
+8613305,Credit reporting,Credit reporting,0.9975
+8469259,Credit reporting,Credit reporting,0.8978
+7549407,Credit reporting,Credit reporting,0.9999
+8023851,Cards,Cards,0.3698
+8104346,Cards,Cards,0.8196
+8164708,Debt collection,Debt collection,0.9643
+7493703,Credit reporting,Credit reporting,0.7866
+7742962,Cards,Bank and transfers,0.6603
+8422999,Debt collection,Credit reporting,0.7728
+8541592,Mortgage,Mortgage,0.4796
+8277217,Credit reporting,Credit reporting,0.7279
+8657595,Credit reporting,Credit reporting,0.9542
+8154723,Credit reporting,Credit reporting,0.9818
+7498225,Credit reporting,Credit reporting,0.9986
+8344671,Credit reporting,Credit reporting,0.9962
+7513337,Bank and transfers,Bank and transfers,0.7481
+7799170,Credit reporting,Credit reporting,0.9988
+8422731,Debt collection,Debt collection,0.8771
+7702586,Credit reporting,Credit reporting,0.9998
+8201855,Credit reporting,Credit reporting,0.9926
+7494371,Credit reporting,Credit reporting,0.996
+7821976,Credit reporting,Credit reporting,0.992
+7972934,Credit reporting,Credit reporting,0.9035
+8548258,Bank and transfers,Bank and transfers,0.7129
+7941440,Credit reporting,Credit reporting,0.9325
+7810800,Cards,Bank and transfers,0.4339
+8239560,Cards,Cards,0.7685
+7485269,Other lending,Credit reporting,0.3792
+8186214,Other lending,Other lending,0.3102
+7578269,Credit reporting,Credit reporting,0.7009
+8246995,Credit reporting,Credit reporting,0.9993
+8137202,Credit reporting,Credit reporting,0.9572
+7965936,Credit reporting,Credit reporting,0.4646
+7919344,Credit reporting,Debt collection,0.6345
+8421443,Debt collection,Debt collection,0.9692
+8079319,Cards,Credit reporting,0.6314
+8535382,Bank and transfers,Credit reporting,0.4942
+7635694,Bank and transfers,Cards,0.5677
+8279677,Credit reporting,Credit reporting,0.4894
+7793228,Credit reporting,Credit reporting,0.9996
+7701695,Debt collection,Credit reporting,0.8679
+7588941,Credit reporting,Credit reporting,0.9711
+8054788,Bank and transfers,Bank and transfers,0.9337
+7848036,Credit reporting,Credit reporting,0.9994
+8158995,Credit reporting,Credit reporting,0.9976
+7545461,Credit reporting,Credit reporting,0.9942
+8641639,Credit reporting,Credit reporting,0.9976
+7939304,Credit reporting,Credit reporting,0.5108
+7788569,Credit reporting,Credit reporting,0.9949
+8125618,Credit reporting,Credit reporting,0.9646
+7703055,Credit reporting,Credit reporting,0.9978
+8465110,Bank and transfers,Bank and transfers,0.9709
+8267851,Cards,Cards,0.931
+7827050,Credit reporting,Credit reporting,0.9735
+8582370,Student loan,Student loan,0.9084
+8237172,Cards,Cards,0.9584
+7744590,Credit reporting,Credit reporting,0.9685
+8093253,Credit reporting,Credit reporting,0.9975
+8352750,Credit reporting,Credit reporting,0.3786
+8282652,Debt collection,Debt collection,0.7365
+7656252,Credit reporting,Credit reporting,0.9224
+8293366,Cards,Cards,0.6513
+8246531,Debt collection,Credit reporting,0.9314
+7576314,Credit reporting,Credit reporting,0.8846
+8236125,Debt collection,Debt collection,0.843
+8297763,Credit reporting,Credit reporting,0.993
+7705358,Credit reporting,Credit reporting,0.9997
+8620367,Credit reporting,Credit reporting,0.8398
+7821391,Credit reporting,Credit reporting,0.9938
+8046463,Cards,Cards,0.7212
+7706067,Vehicle loan,Vehicle loan,0.5798
+7987943,Credit reporting,Credit reporting,0.9829
+7782879,Credit reporting,Debt collection,0.8187
+8009645,Credit reporting,Credit reporting,0.8445
+7676990,Student loan,Student loan,0.9777
+8185401,Credit reporting,Credit reporting,0.9977
+7566080,Credit reporting,Credit reporting,0.9927
+8536195,Debt collection,Debt collection,0.9857
+8648911,Bank and transfers,Bank and transfers,0.7796
+7809247,Credit reporting,Credit reporting,0.9904
+8377662,Credit reporting,Debt collection,0.5409
+8352999,Bank and transfers,Bank and transfers,0.9795
+7647821,Credit reporting,Credit reporting,0.9642
+7505370,Credit reporting,Credit reporting,0.9957
+8350261,Credit reporting,Credit reporting,0.9947
+7765200,Student loan,Student loan,0.8888
+8150541,Bank and transfers,Bank and transfers,0.9853
+8296925,Cards,Cards,0.3177
+8383052,Credit reporting,Credit reporting,0.9933
+7827637,Cards,Bank and transfers,0.4784
+7939575,Credit reporting,Debt collection,0.7027
+8338220,Cards,Cards,0.8955
+7533028,Credit reporting,Credit reporting,0.9662
+7514089,Bank and transfers,Bank and transfers,0.9346
+7779332,Credit reporting,Credit reporting,0.9991
+7738286,Bank and transfers,Bank and transfers,0.7361
+7698706,Cards,Cards,0.6008
+7740144,Cards,Cards,0.8664
+7555330,Credit reporting,Credit reporting,0.9929
+7740298,Debt collection,Debt collection,0.9379
+8543355,Credit reporting,Credit reporting,0.9457
+8501850,Cards,Cards,0.881
+7926895,Credit reporting,Credit reporting,0.9976
+7654962,Credit reporting,Credit reporting,0.9911
+8085163,Bank and transfers,Credit reporting,0.4632
+8577182,Credit reporting,Credit reporting,0.9984
+8662667,Debt collection,Debt collection,0.993
+7945606,Credit reporting,Credit reporting,0.9998
+7645888,Credit reporting,Credit reporting,0.9983
+8391904,Debt collection,Debt collection,0.8338
+7772640,Credit reporting,Credit reporting,0.992
+7801967,Credit reporting,Credit reporting,0.8785
+7840502,Cards,Cards,0.7976
+8319902,Debt collection,Debt collection,0.9361
+8423638,Credit reporting,Credit reporting,0.4951
+8033491,Cards,Cards,0.5699
+7822158,Credit reporting,Credit reporting,0.9952
+8068974,Debt collection,Debt collection,0.9273
+7558281,Credit reporting,Credit reporting,0.4637
+8199724,Other lending,Cards,0.8243
+8194175,Other lending,Cards,0.4913
+8263409,Bank and transfers,Bank and transfers,0.981
+7784816,Credit reporting,Credit reporting,0.9893
+7637814,Bank and transfers,Bank and transfers,0.9286
+7859599,Other lending,Mortgage,0.4116
+7803011,Credit reporting,Credit reporting,0.9989
+8548923,Debt collection,Debt collection,0.8048
+8310969,Cards,Credit reporting,0.4139
+8247170,Credit reporting,Credit reporting,0.9965
+8650557,Credit reporting,Credit reporting,0.9952
+8570026,Credit reporting,Credit reporting,0.9885
+8009072,Bank and transfers,Bank and transfers,0.9468
+8662801,Credit reporting,Credit reporting,0.969
+7645802,Credit reporting,Credit reporting,0.8586
+7910445,Credit reporting,Credit reporting,0.997
+8061340,Cards,Cards,0.5951
+8377257,Credit reporting,Credit reporting,0.9964
+7968375,Credit reporting,Credit reporting,0.7549
+8057142,Cards,Cards,0.9154
+8401557,Credit reporting,Credit reporting,0.9947
+8540809,Debt collection,Debt collection,0.876
+8525142,Debt collection,Debt collection,0.9459
+8035141,Cards,Cards,0.5078
+8298111,Credit reporting,Credit reporting,0.999
+7504678,Mortgage,Mortgage,0.8665
+8110777,Credit reporting,Credit reporting,0.9381
+8514114,Credit reporting,Credit reporting,0.9927
+8508598,Bank and transfers,Cards,0.908
+8651438,Credit reporting,Credit reporting,0.9981
+7813481,Bank and transfers,Cards,0.4382
+8093823,Credit reporting,Credit reporting,0.9119
+8148990,Student loan,Student loan,0.7976
+8185064,Debt collection,Debt collection,0.9672
+7579908,Credit reporting,Credit reporting,0.9807
+7783558,Cards,Cards,0.8591
+8352801,Bank and transfers,Bank and transfers,0.9938
+7871406,Credit reporting,Credit reporting,0.993
+8048295,Debt collection,Debt collection,0.9065
+8311702,Credit reporting,Credit reporting,0.949
+7521699,Credit reporting,Credit reporting,0.9806
+7912551,Cards,Credit reporting,0.8219
+8164813,Credit reporting,Credit reporting,0.9962
+7682244,Credit reporting,Credit reporting,0.9985
+8140284,Student loan,Student loan,0.9674
+7519404,Mortgage,Mortgage,0.5317
+8483681,Cards,Cards,0.833
+7603018,Bank and transfers,Bank and transfers,0.6353
+7649546,Credit reporting,Credit reporting,0.9299
+8584503,Credit reporting,Credit reporting,0.997
+8442112,Mortgage,Mortgage,0.3585
+8429866,Cards,Cards,0.634
+7565320,Debt collection,Credit reporting,0.5981
+7849635,Student loan,Student loan,0.9809
+7774871,Credit reporting,Credit reporting,0.9907
+8499491,Credit reporting,Credit reporting,0.9981
+7490221,Debt collection,Debt collection,0.898
+8019284,Credit reporting,Credit reporting,0.9924
+8195859,Cards,Bank and transfers,0.4803
+8138575,Credit reporting,Credit reporting,0.998
+8556049,Credit reporting,Credit reporting,0.9979
+7934721,Mortgage,Mortgage,0.7662
+8127712,Credit reporting,Credit reporting,0.9964
+8095028,Debt collection,Debt collection,0.8913
+7904598,Credit reporting,Credit reporting,0.992
+8190164,Credit reporting,Credit reporting,0.6465
+8510674,Credit reporting,Credit reporting,0.9999
+7762822,Credit reporting,Credit reporting,0.9819
+8173300,Bank and transfers,Bank and transfers,0.6242
+8164466,Credit reporting,Credit reporting,0.9326
+8648579,Credit reporting,Credit reporting,0.9801
+7626446,Credit reporting,Credit reporting,0.9966
+8551589,Mortgage,Mortgage,0.2581
+8654811,Credit reporting,Credit reporting,0.9137
+8351405,Debt collection,Cards,0.6255
+8570074,Credit reporting,Credit reporting,0.9984
+8599894,Debt collection,Debt collection,0.9583
+7557270,Bank and transfers,Bank and transfers,0.9909
+8237753,Credit reporting,Credit reporting,0.9935
+8477305,Credit reporting,Credit reporting,0.6125
+7656599,Credit reporting,Credit reporting,0.9987
+8275010,Debt collection,Debt collection,0.9677
+8391774,Credit reporting,Credit reporting,0.9834
+8457203,Credit reporting,Credit reporting,0.9932
+7777172,Vehicle loan,Cards,0.9736
+8184353,Credit reporting,Credit reporting,0.9615
+7657992,Credit reporting,Credit reporting,0.9907
+7916612,Bank and transfers,Bank and transfers,0.5162
+8197578,Credit reporting,Credit reporting,0.9973
+7900722,Vehicle loan,Vehicle loan,0.3882
+8483387,Credit reporting,Credit reporting,0.6181
+7734479,Credit reporting,Credit reporting,0.9724
+8172567,Credit reporting,Credit reporting,0.987
+8253506,Debt collection,Credit reporting,0.6197
+8533085,Credit reporting,Credit reporting,0.9692
+8257665,Bank and transfers,Bank and transfers,0.9953
+7959313,Student loan,Student loan,0.2835
+8323483,Debt collection,Debt collection,0.48
+7702349,Credit reporting,Credit reporting,0.8049
+8390701,Credit reporting,Credit reporting,0.9946
+7617448,Credit reporting,Credit reporting,0.8262
+7945543,Credit reporting,Credit reporting,0.9966
+8356291,Bank and transfers,Bank and transfers,0.7001
+8463270,Bank and transfers,Bank and transfers,0.8932
+7782011,Credit reporting,Credit reporting,0.9895
+7781224,Credit reporting,Credit reporting,0.9983
+7649852,Debt collection,Debt collection,0.9228
+7580857,Vehicle loan,Cards,0.316
+7624443,Credit reporting,Credit reporting,0.9988
+8001528,Cards,Cards,0.9927
+7532503,Credit reporting,Credit reporting,0.896
+8265412,Credit reporting,Credit reporting,0.999
+8245634,Cards,Cards,0.4328
+8472972,Debt collection,Credit reporting,0.8559
+7778481,Bank and transfers,Bank and transfers,0.9959
+7583025,Credit reporting,Credit reporting,0.9541
+7574598,Debt collection,Credit reporting,0.934
+8217126,Bank and transfers,Bank and transfers,0.6163
+8038219,Credit reporting,Credit reporting,0.9771
+8537304,Credit reporting,Credit reporting,0.9293
+8469084,Credit reporting,Credit reporting,0.9952
+8419663,Credit reporting,Cards,0.4478
+8291772,Credit reporting,Credit reporting,0.9859
+8091626,Credit reporting,Credit reporting,0.9868
+7495563,Credit reporting,Credit reporting,0.9992
+8489512,Credit reporting,Cards,0.4969
+7784167,Vehicle loan,Credit reporting,0.4966
+7764335,Credit reporting,Credit reporting,0.9475
+8338287,Bank and transfers,Bank and transfers,0.6745
+7675338,Credit reporting,Credit reporting,0.9921
+8117161,Credit reporting,Credit reporting,0.8992
+8103450,Cards,Cards,0.868
+7858603,Debt collection,Credit reporting,0.946
+7725233,Credit reporting,Credit reporting,0.9992
+8331436,Credit reporting,Credit reporting,0.4104
+7663901,Vehicle loan,Bank and transfers,0.6659
+8655659,Debt collection,Mortgage,0.3231
+7756136,Credit reporting,Credit reporting,0.6859
+7994405,Credit reporting,Credit reporting,0.9988
+8425164,Credit reporting,Credit reporting,0.9736
+8408001,Credit reporting,Credit reporting,0.9835
+8463501,Bank and transfers,Bank and transfers,0.6201
+7844957,Credit reporting,Credit reporting,0.9993
+7554306,Credit reporting,Credit reporting,0.9879
+8190327,Credit reporting,Cards,0.3431
+8454998,Credit reporting,Credit reporting,0.9913
+8530891,Bank and transfers,Bank and transfers,0.9681
+8248465,Credit reporting,Credit reporting,0.9987
+8163752,Credit reporting,Credit reporting,0.9986
+8314954,Debt collection,Debt collection,0.5036
+7606210,Credit reporting,Credit reporting,0.9983
+7960216,Debt collection,Debt collection,0.982
+8254296,Credit reporting,Credit reporting,0.9975
+8051812,Other lending,Other lending,0.6174
+8070648,Debt collection,Debt collection,0.8994
+8120256,Mortgage,Mortgage,0.9943
+7625933,Credit reporting,Credit reporting,0.8877
+7499685,Credit reporting,Credit reporting,0.9916
+7624207,Debt collection,Debt collection,0.8038
+8161633,Credit reporting,Credit reporting,0.9979
+8424276,Credit reporting,Credit reporting,0.9924
+8178020,Credit reporting,Credit reporting,0.9774
+7579021,Credit reporting,Credit reporting,0.9805
+7782646,Credit reporting,Credit reporting,0.9895
+8071589,Credit reporting,Credit reporting,0.9831
+7884547,Credit reporting,Bank and transfers,0.3907
+8020301,Credit reporting,Credit reporting,0.6809
+8393295,Bank and transfers,Bank and transfers,0.9349
+8044719,Credit reporting,Credit reporting,0.8787
+7747324,Credit reporting,Credit reporting,0.9966
+8221691,Bank and transfers,Bank and transfers,0.7681
+8426818,Credit reporting,Credit reporting,0.4358
+8516930,Credit reporting,Credit reporting,0.9645
+8372761,Credit reporting,Credit reporting,0.9934
+8293884,Bank and transfers,Bank and transfers,0.9823
+7978415,Bank and transfers,Bank and transfers,0.9512
+8064710,Mortgage,Mortgage,0.9877
+7502449,Credit reporting,Credit reporting,0.9997
+7740145,Debt collection,Debt collection,0.8754
+8151262,Vehicle loan,Vehicle loan,0.9498
+8506911,Credit reporting,Credit reporting,0.9617
+8200700,Vehicle loan,Credit reporting,0.8584
+7772724,Credit reporting,Credit reporting,0.9829
+8659753,Bank and transfers,Bank and transfers,0.9693
+7675820,Debt collection,Credit reporting,0.6867
+8136803,Debt collection,Debt collection,0.9509
+8153890,Credit reporting,Credit reporting,0.9961
+8082174,Credit reporting,Credit reporting,0.5907
+7595248,Credit reporting,Debt collection,0.7723
+8006678,Credit reporting,Credit reporting,0.9869
+8099299,Cards,Cards,0.6246
+8520422,Other lending,Other lending,0.4871
+8470357,Debt collection,Debt collection,0.9926
+7544014,Credit reporting,Credit reporting,0.9948
+7822462,Credit reporting,Credit reporting,0.9516
+8387040,Credit reporting,Credit reporting,0.9332
+8132419,Credit reporting,Credit reporting,0.8268
+8549448,Mortgage,Credit reporting,0.3654
+8126444,Bank and transfers,Bank and transfers,0.8951
+8265855,Bank and transfers,Debt collection,0.3417
+7966323,Student loan,Student loan,0.8741
+7953545,Credit reporting,Credit reporting,0.9898
+7833948,Credit reporting,Credit reporting,0.8024
+8568813,Credit reporting,Credit reporting,0.939
+8504639,Credit reporting,Credit reporting,0.5853
+8155773,Debt collection,Credit reporting,0.5999
+8088909,Credit reporting,Credit reporting,0.4492
+8383053,Credit reporting,Debt collection,0.8405
+8391207,Credit reporting,Credit reporting,0.9963
+8074357,Student loan,Credit reporting,0.8108
+8136518,Credit reporting,Credit reporting,0.9876
+7905634,Credit reporting,Credit reporting,0.9575
+8265564,Credit reporting,Credit reporting,0.9979
+8224642,Credit reporting,Credit reporting,0.9961
+8521168,Credit reporting,Credit reporting,0.9972
+7587385,Cards,Cards,0.5003
+7747161,Bank and transfers,Bank and transfers,0.7523
+7758474,Cards,Cards,0.9973
+8128832,Debt collection,Credit reporting,0.8538
+7830896,Debt collection,Debt collection,0.7517
+8302315,Credit reporting,Credit reporting,0.859
+7588470,Cards,Bank and transfers,0.3406
+7652193,Credit reporting,Credit reporting,0.3388
+8163670,Credit reporting,Credit reporting,0.9917
+7504453,Cards,Cards,0.6317
+8408363,Mortgage,Mortgage,0.4355
+8391206,Credit reporting,Credit reporting,0.6741
+7732637,Credit reporting,Credit reporting,0.9453
+8596067,Mortgage,Mortgage,0.7768
+7992260,Credit reporting,Cards,0.4589
+8662076,Credit reporting,Credit reporting,0.9967
+7939706,Credit reporting,Credit reporting,0.9818
+8453680,Debt collection,Debt collection,0.8344
+7963733,Debt collection,Credit reporting,0.7086
+8362147,Debt collection,Debt collection,0.8658
+8335775,Credit reporting,Credit reporting,0.9985
+8373280,Credit reporting,Cards,0.4557
+8312007,Bank and transfers,Bank and transfers,0.9953
+8632865,Mortgage,Mortgage,0.9153
+7493165,Credit reporting,Credit reporting,0.9998
+7989417,Bank and transfers,Bank and transfers,0.3954
+7948177,Credit reporting,Credit reporting,0.98
+8321568,Credit reporting,Credit reporting,0.9284
+7877982,Cards,Cards,0.9116
+7586773,Bank and transfers,Bank and transfers,0.8763
+8175320,Bank and transfers,Bank and transfers,0.9902
+8502088,Credit reporting,Credit reporting,0.9932
+8258663,Student loan,Student loan,0.9811
+7845159,Credit reporting,Credit reporting,0.9941
+8432255,Cards,Cards,0.8992
+7921247,Credit reporting,Credit reporting,0.9994
+8489829,Student loan,Student loan,0.9752
+7904137,Cards,Cards,0.9984
+8368841,Credit reporting,Credit reporting,0.9813
+8258817,Debt collection,Credit reporting,0.9901
+7491563,Student loan,Cards,0.3084
+7774718,Credit reporting,Credit reporting,0.9716
+7945740,Credit reporting,Credit reporting,0.869
+8177809,Student loan,Student loan,0.9373
+8280587,Credit reporting,Credit reporting,0.9996
+7532836,Credit reporting,Credit reporting,0.9921
+7965371,Debt collection,Debt collection,0.7959
+8114376,Credit reporting,Credit reporting,0.9619
+7591958,Student loan,Student loan,0.5723
+8243669,Credit reporting,Credit reporting,0.9998
+7641360,Credit reporting,Credit reporting,0.9995
+8252042,Debt collection,Debt collection,0.7673
+8229688,Credit reporting,Credit reporting,0.9998
+8095661,Vehicle loan,Vehicle loan,0.4617
+8040779,Credit reporting,Credit reporting,0.9983
+7515025,Credit reporting,Credit reporting,0.9865
+7984864,Bank and transfers,Cards,0.3815
+8032450,Credit reporting,Credit reporting,0.9984
+8434349,Bank and transfers,Bank and transfers,0.7739
+8091886,Credit reporting,Credit reporting,0.9851
+7788445,Credit reporting,Credit reporting,0.996
+8047996,Credit reporting,Credit reporting,0.9984
+8081893,Cards,Cards,0.7521
+8474605,Credit reporting,Credit reporting,0.9877
+8154641,Credit reporting,Credit reporting,0.9967
