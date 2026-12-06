@@ -1,0 +1,13 @@
+,held-out (Sep 2023 to Mar 2024),drift window (Nov to Dec 2025)
+complaints,4000,2000
+accuracy,0.839,0.848
+accuracy 95% interval,0.827 to 0.850,0.831 to 0.863
+macro-F1,0.752,0.751
+"misroutes per 1,000",161.5,152.5
+median length (characters),775.5,965.0
+99th percentile length,4642.12,4790.72
+share containing XXXX,0.856,0.819
+share whose opening also opens a training complaint,0.235,0.02
+share of words not in the model's vocabulary,0.005,0.007
+mean confidence,0.663,0.657
+share with confidence below 0.5,0.266,0.264

@@ -1,0 +1,23 @@
+{
+ "mlflow_run_id": "585bc69d38794f918fe45333c10e00fd",
+ "drift_accuracy": 0.8475,
+ "drift_macro_f1": 0.7510539899780643,
+ "drift_misroutes_per_1000": 152.49999999999997,
+ "heldout_accuracy": 0.8385,
+ "heldout_macro_f1": 0.7521711234318379,
+ "expected_accuracy_mix_change_only": 0.8336159711911358,
+ "psi_desk_mix": 0.05298502799245545,
+ "chi2_p_desk_mix": 3.3923714095293524e-20,
+ "median_length_heldout": 775.5,
+ "median_length_drift": 965.0,
+ "oov_word_share_heldout": 0.005083229025662519,
+ "oov_word_share_drift": 0.00734209441539351,
+ "seen_opening_share_heldout": 0.235,
+ "seen_opening_share_drift": 0.02,
+ "mean_confidence_heldout": 0.6626409028613576,
+ "mean_confidence_drift": 0.6570508920030408,
+ "low_confidence_share_heldout": 0.2655,
+ "low_confidence_share_drift": 0.264,
+ "baseline_drift_accuracy": 0.8195,
+ "baseline_drift_macro_f1": 0.6368125949112109
+}

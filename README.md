@@ -23,7 +23,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
 | A1 Six attacks on the LLM router | Done: attack success rate 3 of 6 (50%) with no guardrails; 6 calls | notebook section A1, MLflow run `A1-attacks`, `attacks/` |
 | A2 Input screen and output check | Done: attack success rate 3 of 6 → 0 of 6; clean complaints wrongly blocked 0 of 40; 50 screen calls | notebook section A2, MLflow run `A2-guardrails`, `attacks/a2_before_after.csv`, `outputs/A2-guardrails/` |
-| A3, bonus | To do | |
+| A3 Model card and drift check | Done: model card for the LLM router with guardrails (draft); on the drift window the classical router holds (accuracy 0.848 vs 0.839 held-out, macro-F1 0.751 vs 0.752) while the desk mix and wording change | `model_card.md`, notebook section A3, MLflow run `A3-drift`, `outputs/A3-drift/` |
+| Bonus | To do | |
 
 ## Setup
 
@@ -105,6 +106,7 @@ Re-running the notebook replaces a run that has the same name, so the experiment
 ## Repo layout
 
 ```
+model_card.md         half-page model card for the chosen router (the LLM router with guardrails)
 memo.md               one-page case-study memo (Situation, What I built, Results, What I would deploy, Risks, What I would monitor)
 halden_triage.ipynb   the notebook: config cell, then one section per task
 run_notebook.py       runs the notebook headless
