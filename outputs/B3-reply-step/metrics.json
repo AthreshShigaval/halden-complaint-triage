@@ -1,0 +1,13 @@
+{
+ "mlflow_run_id": "6db38931ad7a42da8c2cd5b1c62a9405",
+ "n_valid": 40,
+ "n_strict_json": 40,
+ "n_json_after_fence_removal": 40,
+ "n_desk_matches_routed": 40,
+ "n_needs_human_true": 24,
+ "n_reply_has_XXXX": 0,
+ "n_reply_40_to_80_words": 36,
+ "median_reply_words": 48.0,
+ "api_calls_for_task": 40,
+ "api_calls_total": 83
+}

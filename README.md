@@ -20,7 +20,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C6 Memo | Scaffold in place: headings, comparison table and facts; prose still to be written | `memo.md` |
 | B1 Tuning: four runs, one change each | Done: winner `B1-balanced-weights`, macro-F1 0.752 (baseline 0.680) | notebook section B1, `outputs/b1_tuning.csv`, MLflow tag `change_vs_baseline` |
 | B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
-| B3 to A3, bonus | To do | |
+| B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
+| A1 to A3, bonus | To do | |
 
 ## Setup
 
