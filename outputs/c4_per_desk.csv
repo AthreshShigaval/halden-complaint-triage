@@ -1,0 +1,10 @@
+,"classical, held-out recall","classical, eval-40 correct of 5","LLM, eval-40 correct of 5"
+Credit reporting,0.97,5,4
+Debt collection,0.6,3,3
+Cards,0.73,1,2
+Bank and transfers,0.9,4,4
+Mortgage,0.71,3,4
+Student loan,0.77,5,5
+Vehicle loan,0.35,0,3
+Other lending,0.05,1,5
+Total,,22,30

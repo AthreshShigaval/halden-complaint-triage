@@ -1,0 +1,4 @@
+router,scored on,n,accuracy,accuracy 95% interval,macro-F1,"misroutes per 1,000"
+Classical: TF-IDF + logistic regression,held-out split (natural desk mix),4000,0.859,0.85 to 0.87,0.68,141
+Classical: TF-IDF + logistic regression,eval-40 (5 per desk),40,0.55,0.40 to 0.69,0.528,450
+"LLM: gemini-3.5-flash-lite, prompt v1",eval-40 (5 per desk),40,0.75,0.60 to 0.86,0.754,250

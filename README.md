@@ -15,7 +15,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C1 Audit and stratified 80/20 split | Done | notebook section C1, `outputs/c1_*` |
 | C2 Classical router, logged to MLflow | Done | notebook section C2, MLflow run `C2-baseline` |
 | C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
-| C4 to A3, bonus | To do | |
+| C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
+| C5 to A3, bonus | To do | |
 
 ## Setup
 
