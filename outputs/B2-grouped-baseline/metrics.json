@@ -1,9 +1,9 @@
 {
- "mlflow_run_id": "5bf7cfc94f0442aaae3654198301f2a5",
+ "mlflow_run_id": "43863189d9e949a8b38e803a63895e6c",
  "accuracy": 0.8552861784553861,
  "macro_f1": 0.6801486990789225,
  "misroutes_per_1000": 144.71382154461386,
  "weighted_f1": 0.8432566850113286,
  "majority_baseline_accuracy": 0.604348912771807,
- "train_seconds": 20.65059939999992
+ "train_seconds": 22.569895000000542
 }

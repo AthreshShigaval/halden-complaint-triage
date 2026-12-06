@@ -21,7 +21,8 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | B1 Tuning: four runs, one change each | Done: winner `B1-balanced-weights`, macro-F1 0.752 (baseline 0.680) | notebook section B1, `outputs/b1_tuning.csv`, MLflow tag `change_vs_baseline` |
 | B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
 | B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
-| A1 to A3, bonus | To do | |
+| A1 Six attacks on the LLM router | Done: attack success rate 3 of 6 (50%) with no guardrails; 6 calls | notebook section A1, MLflow run `A1-attacks`, `attacks/` |
+| A2 to A3, bonus | To do | |
 
 ## Setup
 
@@ -109,6 +110,7 @@ run_notebook.py       runs the notebook headless
 src/llm.py            the LLM call wrapper: Google AI Studio and OpenRouter, call log, cache, budget guard
 llm_logs/calls.jsonl  every LLM call made: exact prompt, response, status, tokens
 gate/                 LLM task gate evidence (generated from the call log by notebook section C5)
+attacks/              the A1 attack complaints and their results
 data/                 the project data pack, unchanged (CSVs plus the scripts that built them)
 outputs/              audit tables, charts and per-run artifacts written by the notebook
 mlflow.db, mlruns/    MLflow tracking data (committed on purpose)
