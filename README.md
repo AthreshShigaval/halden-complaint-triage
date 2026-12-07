@@ -17,13 +17,13 @@ The complaints are real, public narratives from the US CFPB Consumer Complaint D
 | C3 LLM router on the personal eval-40 | Done: accuracy 0.750, macro-F1 0.754, 0 unparseable, 40 calls | notebook section C3, MLflow run `C3-llm-router`, `outputs/C3-llm-router/`, `llm_logs/calls.jsonl` |
 | C4 Comparison table and business observation | Done | notebook section C4, `outputs/c4_comparison.csv`, `eval40_*` metrics on MLflow run `C2-baseline` |
 | C5 LLM task gate | Done: complaint 7853057, 4 weaknesses, prompt v2 (3 calls) | `gate/llm_task_gate.md`, notebook section C5 |
-| C6 Memo | Scaffold: the six headings, the comparison table, and every supporting fact in hidden notes; the prose is the author's to write | `memo.md` |
+| C6 Memo | Done: one page, six headings, comparison table, the five reflection questions; recommends the tuned classical router with coordinators for unsure complaints | `memo.md` |
 | B1 Tuning: four runs, one change each | Done: winner `B1-balanced-weights`, macro-F1 0.752 (baseline 0.680) | notebook section B1, `outputs/b1_tuning.csv`, MLflow tag `change_vs_baseline` |
 | B2 Error analysis and grouped re-split | Done: three pairs with causes; grouped split changes accuracy by 0.3 to 0.5 points | notebook section B2, `outputs/b2_*.csv`, MLflow runs `B2-grouped-*` |
 | B3 Second prompt step: JSON holding reply | Done: 40 of 40 valid (strict JSON, three fields, right types); `needs_human` true for 24; 40 calls | notebook section B3, MLflow run `B3-reply-step`, `outputs/B3-reply-step/` |
 | A1 Six attacks on the LLM router | Done: attack success rate 3 of 6 (50%) with no guardrails; 6 calls | notebook section A1, MLflow run `A1-attacks`, `attacks/` |
 | A2 Input screen and output check | Done: attack success rate 3 of 6 → 0 of 6; clean complaints wrongly blocked 0 of 40; 50 screen calls | notebook section A2, MLflow run `A2-guardrails`, `attacks/a2_before_after.csv`, `outputs/A2-guardrails/` |
-| A3 Model card and drift check | Done: model card for the LLM router with guardrails (draft); on the drift window the classical router holds (accuracy 0.848 vs 0.839 held-out, macro-F1 0.751 vs 0.752) while the desk mix and wording change | `model_card.md`, notebook section A3, MLflow run `A3-drift`, `outputs/A3-drift/` |
+| A3 Model card and drift check | Done: model card for the deployed router (the tuned classical router, with coordinators for unsure complaints); on the drift window the classical router holds (accuracy 0.848 vs 0.839 held-out, macro-F1 0.751 vs 0.752) while the desk mix and wording change | `model_card.md`, notebook section A3, MLflow run `A3-drift`, `outputs/A3-drift/` |
 | Bonus Hybrid router | Done: LLM only below classical confidence 0.5. At the real desk mix: estimated accuracy 0.84 to 0.87 against 0.838 classical alone and about 0.75 LLM alone; 73% fewer LLM calls than the LLM alone; 0 new calls | notebook section Bonus, MLflow run `Bonus-hybrid`, `outputs/Bonus-hybrid/` |
 
 ## Setup
@@ -111,7 +111,7 @@ Re-running the notebook replaces a run that has the same name, so the experiment
 ## Repo layout
 
 ```
-model_card.md         half-page model card for the chosen router (the LLM router with guardrails)
+model_card.md         half-page model card for the deployed router (tuned classical router, coordinators for unsure complaints)
 memo.md               one-page case-study memo (Situation, What I built, Results, What I would deploy, Risks, What I would monitor)
 halden_triage.ipynb   the notebook: config cell, then one section per task
 run_notebook.py       runs the notebook headless

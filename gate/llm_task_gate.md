@@ -48,25 +48,27 @@ XXXX XXXX tax collector charging scam fees to submit tax bills which were alread
 
 ## 2. Critique
 
-**1. Prompt: "Other lending" reads as a catch-all, and nothing says it is not one.** The desk is literally called
-"Other", it is described only by a product list, and the prompt never says what to do with a complaint that fits no
-desk cleanly. The reply shows the model routing by elimination: *"does not fit into the other specific loan or account
-categories"*. The same thing happened on 2 more of the 10 misroutes (8347192, filed under
-Cards, and 8658936, filed under Vehicle loan). All 3 went to Other lending from 3 different true desks.
+I found four weaknesses: three in the prompt and one in the response.
 
-**2. Prompt: each desk is described by its product name only, with no typical issues.** The whole Mortgage entry is
-"Mortgage: mortgages." This complaint never says "mortgage", but *"tax bills … submitted by homeowner"* describes
-property tax on a home, which mortgage servicers usually pay from an escrow account. Nothing in the prompt connects
-escrow, property taxes or loan servicing to the Mortgage desk, so the model had no route from the clue to the desk.
+1. **"Other lending" works as a catch-all.** The desk is literally called "Other". The prompt only lists its products
+and never says what to do with a complaint that doesn't clearly fit anywhere. You can see the model choosing by
+elimination in its reason: *"does not fit into the other specific loan or account categories"*. It did the same on
+2 more of the 10 misroutes (8347192, filed under Cards, and 8658936, filed under Vehicle loan), so
+3 complaints from 3 different desks ended up in Other lending.
 
-**3. Prompt and response: a forced answer with no sign of doubt.** The complaint is 104
-characters and names no product. The format allows only a desk and a reason, so the model has to guess, and the
-guess looks exactly as certain as every other answer. Nothing downstream can tell this reply from a confident one
-and send it to a person.
+2. **The desk descriptions are just product names.** The whole Mortgage entry is "Mortgage: mortgages." This
+complaint never uses the word mortgage, but *"tax bills … submitted by homeowner"* is about property tax on a home. A
+mortgage servicer normally pays that out of an escrow account. Nothing in the prompt links escrow, property tax or
+loan servicing to the Mortgage desk, so the model had no way to get from that clue to the right answer.
 
-**4. Response: the format instruction was not followed.** The prompt asked for "a single JSON object and nothing else",
-but this reply wrapped the JSON in a markdown code fence, and so did 26 of the 40 v1 replies. The mapping rule
-removes fences, so no answer was lost, but a strict JSON parser (such as the one the B3 reply step needs) would reject them.
+3. **The model has to answer even when it can't know.** The complaint is only
+104 characters long and doesn't name a product. The answer format has room for a desk and a
+reason and nothing else, so the model guesses, and the guess looks as confident as any other answer. Nothing later in
+the process can spot it and pass it to a person.
+
+4. **The response ignored the format instruction.** The prompt asked for "a single JSON object and nothing else", but
+the reply came wrapped in a markdown code fence, as did 26 of the 40 v1 replies. My mapping rule strips fences,
+so no answer was lost, but a strict JSON parser, like the one the B3 reply step needs, would have rejected them.
 
 ## 3. Corrected prompt (v2) and the response it produced
 
