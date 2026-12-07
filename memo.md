@@ -2,84 +2,60 @@
 
 ## Situation
 
-A coordinator at Halden reads every complaint and sends it to one of eight desks. A complaint sent to the wrong desk
-waits in a re-route queue while the customer's clock keeps running. I was asked three things:
-- could a model do the routing?
-- would a classical model or an LLM do it better?
-- what happens when a complaint is written to fool the router?
-
-I used 20,000 real CFPB complaints from 2023–24. Six in ten are about credit reporting.
+Halden routes every complaint to one of eight desks, and a misrouted one waits in a re-route queue while the
+customer's clock runs. Using 20,000 real CFPB complaints, I tested whether a classical model or an LLM routes better,
+and what stops text written to fool the router.
 
 ## What I built
 
-I trained a classical router (TF-IDF and logistic regression) on 16,000 complaints and tested it on 4,000, tracking
-every run in MLflow. Balanced class weights did best of four one-change experiments. I compared it with Gemini 3.5
-Flash-Lite on the same 40 unseen complaints, five per desk. I also built:
-- a JSON holding-reply step;
-- six injection attacks with two guardrails;
-- a drift check;
-- a hybrid router.
-
-All of it used 139 of 150 allowed calls.
+I trained a TF-IDF and logistic-regression router on 16,000 complaints, tracked in MLflow, and compared it with
+Gemini 3.5 Flash-Lite on 40 unseen complaints, five per desk. I also built a JSON reply step, six attacks, two
+guardrails, a drift check and a hybrid router.
 
 ## Results
 
 | Router | Scored on | Accuracy | Macro-F1 | Misroutes per 1,000 |
 |---|---|---|---|---|
-| Always "Credit reporting" (baseline) | held-out split, 4,000, real desk mix | 0.604 | – | 396 |
-| Classical: TF-IDF + logistic regression | held-out split, 4,000, real desk mix | 0.859 | 0.680 | 141 |
-| Classical, tuned (balanced class weights) | held-out split, 4,000, real desk mix | 0.838 | 0.752 | 162 |
-| Classical: TF-IDF + logistic regression | eval-40, 5 per desk | 0.550 | 0.528 | 450 |
-| Classical, tuned (balanced class weights) | eval-40, 5 per desk | 0.725 | 0.727 | 275 |
-| LLM: Gemini 3.5 Flash-Lite, prompt v1 | eval-40, 5 per desk | 0.750 | 0.754 | 250 |
+| Always "Credit reporting" | held-out 4,000, real mix | 0.604 | – | 396 |
+| Classical | held-out 4,000, real mix | 0.859 | 0.680 | 141 |
+| Classical, balanced weights | held-out 4,000, real mix | 0.838 | 0.752 | 162 |
+| Classical, balanced weights | eval-40 | 0.725 | 0.727 | 275 |
+| LLM: Gemini 3.5 Flash-Lite | eval-40 | 0.750 | 0.754 | 250 |
 
-**The re-route queue.** The LLM wins on a balanced test (250 misroutes per 1,000 against 275). But at Halden's real
-mix it would misroute about 253 against the tuned router's 162, roughly 90 more complaints per 1,000 in the queue.
+The LLM wins the balanced eval-40, 250 misroutes per 1,000 against 275. But at Halden's real mix I estimate it would
+make about 253 against the tuned router's 162, so about 90 more complaints in every 1,000 would wait in the re-route
+queue.
 
-**Reading accuracy.** A router that always says "Credit reporting" is right 60.4% of the time. My first classifier's
-0.859 hid an Other lending recall of just 5%. So I chose models on macro-F1, which weighs every desk equally, giving
-up 2 points of accuracy for 7 of macro-F1.
+Accuracy flatters here. Always answering "Credit reporting" scores 60.4%, and my first model's 0.859 hid an Other
+lending recall of 5%. So I tuned for macro-F1, which weighs every desk equally.
 
-**Where the router gets confused.** Most errors come from three pairs:
-- Credit reporting and Debt collection: the same collection account is filed under whoever the customer blames;
-- Credit reporting and Cards: credit-report complaints about a card are full of card words;
-- Cards and Bank and transfers: complaints often don't say whether a card is debit or credit.
+Most errors fall between Credit reporting and Debt collection (one collection account, two possible desks), Credit
+reporting and Cards (card words in credit-report complaints), and Cards and Bank and transfers (debit or credit
+unstated). Keeping repeated openings on one side of the split moved scores only 0.3 to 0.5 points, so the template
+letters were easy, not memorised.
 
-Keeping repeated openings on one side of the split cost only 0.3 to 0.5 points. The template letters are easy, but
-the model had not memorised them.
-
-**My recommendation** is the classical router with coordinators for the complaints it is unsure about. An LLM
-misroute rate below 162 per 1,000 on the real mix would change my mind.
+I recommend the tuned classical router, with coordinators for the complaints it is unsure about. An LLM below 162
+misroutes per 1,000 on the real mix would change my mind.
 
 ## What I would deploy
 
-The tuned router handles every complaint it scores at 0.5 confidence or above: 73% of them, 92% correctly (93% on
-late-2025 data). Coordinators route the rest. If they are 90 to 100% accurate, misroutes drop from 162 to between 86
-and 59 per 1,000. Coordinators would read 266 complaints in 1,000 rather than all of them, and there would be no API
-calls or prompt to attack. It only stops paying off if coordinators get fewer than 62% of the hard cases right, the
-model's own score on them. Small-desk customers, especially Other lending, are hurt most when it fails.
+Complaints the router scores at 0.5 confidence or above go straight to a desk: 73% of them, 92% correctly.
+Coordinators route the other 266 in 1,000, and at 90 to 100% accuracy misroutes fall from 162 to 59–86 per 1,000. It
+stops paying off only if they get under 62% of these hard cases right, which I haven't measured.
 
 ## Risks
 
-**Where each router fails.**
-- **The classical router** misses small and overlapping desks. Other lending recall is 0.46, and 0.29 on late-2025
-  complaints, and 17% of late-2025 Cards complaints went to Bank and transfers, so payday, personal-loan and card
-  customers wait.
-- **The LLM** treats Other lending as a catch-all and can be manipulated: three of my six attacks worked, one
-  revealing its prompt.
+The classical router fails small and overlapping desks. Other lending recall is 0.46 (0.29 on late-2025 data), so
+payday and personal-loan customers wait, and card customers drift to Bank and transfers. The LLM uses Other lending as
+a catch-all, stranding mortgage, card and vehicle-loan customers, and three of my six attacks fooled it.
 
-**The guardrails.** An input screen and an exact-desk output check stopped all six attacks and blocked none of the
-40 genuine complaints, for one extra call each. That is worth it for any LLM use, though I wrote the screen after
-seeing the attacks. The classical router routed all six attacks correctly without either guardrail.
-
-**What is still assumed.** I haven't measured coordinator accuracy on the hard cases, and the data covers only
-consumers who chose to publish.
-
-**Each week** I would check that incoming complaints and the model's confidence still match my test data.
+An input screen and an exact-desk output check stopped all six attacks and blocked none of the 40 genuine complaints,
+for one extra call each. A wrong block costs one coordinator's read. It is worth it for any LLM use, though I wrote
+the screen after seeing the attacks. Each week I would check that incoming complaints and the model's confidence
+still match my test data.
 
 ## What I would monitor
 
-- **Share of complaints below 0.5 confidence:** 26% today. Above 35%, retrain.
-- **Predicted desk mix:** PSI 0.053 after 20 months. Above 0.1, investigate.
-- **Per-desk recall:** on about 100 labelled complaints a week, with extra Other lending and Cards cases.
-- **Re-route rate per desk, and a sample of coordinator decisions:** to test the 59 to 86 estimate.
+The share of complaints below 0.5 confidence (26% now, retrain above 35%), the predicted desk mix (PSI 0.053 after 20
+months, investigate above 0.1), per-desk recall on about 100 labelled complaints a week, and re-route rates plus a
+sample of coordinator decisions to test the 59–86 estimate.
